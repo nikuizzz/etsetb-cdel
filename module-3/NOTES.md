@@ -24,8 +24,8 @@ Files: `keypad_de2_i1.vhd` (top), `part2c.vhd` (copy of part2b + code change), `
 - Analysis & synthesis OK in Quartus 9.1 (no latches). Not simulated and not tested on the board yet.
 
 ## Pending (split decided with the lab partner)
-- Code change + cursor: `part2b`, `LCD_int`, top-level (us).
-- RS-232: `serial_com.vhd` + separate file (partner). Proposed interface:
+- Code change + cursor: `part2b`, `LCD_int`, top-level (lab mate; code change first draft in `keypad_de2_i1`).
+- RS-232: `serial_com.vhd` + separate file (the owner of this repo). Proposed interface:
   `clk, nrst : in; message : in integer range 0 to 5; digits : in std_logic_vector(15 downto 0); UART_TXD : out`.
   `message` range is now 0 to 9 (see improvement 1).
 - Work on branches, merge into main when done.
