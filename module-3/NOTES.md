@@ -15,9 +15,17 @@ Other revisions in the .qpf (`keypad`, `cdel-module-3`) are inherited from modul
 - LCD shows the typed digits on line 2: `LCD_int` has new ports `run2` (request, falling-edge handshake like `run`) and `digits(15 downto 0)` (F = empty -> space). New FSM states `addr1/addr2` set the DDRAM address 0x40. The top-level handshake handles `run` and `run2`.
 - Top-level switch port is named `DPDT_SW` (not `SW`): it must match the names in `DE2_pin_assignments.csv` / .qsf, otherwise the switches get no pins.
 
+## Improvement 1: change of code from the keypad (revision `keypad_de2_i1`)
+Files: `keypad_de2_i1.vhd` (top), `part2c.vhd` (copy of part2b + code change), `LCD_int_i1.vhd` (copy of LCD_int + 4 messages). Base revision `keypad_de2` is untouched.
+- Sequence: `*` old_code `A` (= ENTER) new_code `#` new_code `#`. Typed digits are shown on LCD line 2 as usual; the line is cleared at each phase change.
+- If the old code is wrong, `A` behaves like `#` with a wrong code (error counter, LEDs, "Wrong Code!", lock after 3).
+- `part2c`: new FSM states `cfgnew, cfgcnf, cfgok, cfgko`; new output `clr` (clear digits: `*` or phase change; the top-level uses it instead of testing key `*` itself); secret code now lives in a register `code_reg`: loaded from SW15..0 (synchronised) whenever a switch moves, overwritten by a successful change (last one wins).
+- **LCD messages grow to 0..9** (`msg` / `message` ports are now `integer range 0 to 9`): 6 "Enter new code", 7 "Confirm new code", 8 "Code changed!", 9 "Codes differ!". `serial_com` must accept `message` 0 to 9 and send these texts too.
+- Analysis & synthesis OK in Quartus 9.1 (no latches). Not simulated and not tested on the board yet.
+
 ## Pending (split decided with the lab partner)
 - Code change + cursor: `part2b`, `LCD_int`, top-level (us).
 - RS-232: `serial_com.vhd` + separate file (partner). Proposed interface:
   `clk, nrst : in; message : in integer range 0 to 5; digits : in std_logic_vector(15 downto 0); UART_TXD : out`.
-  If new LCD messages are added, `message` range must grow: tell each other.
+  `message` range is now 0 to 9 (see improvement 1).
 - Work on branches, merge into main when done.

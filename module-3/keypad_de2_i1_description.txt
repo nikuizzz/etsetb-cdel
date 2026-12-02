@@ -1,0 +1,4 @@
+Revision name:      keypad_de2_i1
+Created on:         Wednesday, December 2, 2026
+Based on :          keypad_de2
+Improvement:        change of the secret code from the keypad (<*> old <A=ENTER> new <#> new <#>), new LCD messages 6..9
