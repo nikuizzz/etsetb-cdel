@@ -23,9 +23,16 @@ Files: `keypad_de2_i1.vhd` (top), `part2c.vhd` (copy of part2b + code change), `
 - **LCD messages grow to 0..9** (`msg` / `message` ports are now `integer range 0 to 9`): 6 "Enter new code", 7 "Confirm new code", 8 "Code changed!", 9 "Codes differ!". `serial_com` must accept `message` 0 to 9 and send these texts too.
 - Analysis & synthesis OK in Quartus 9.1 (no latches). Not simulated and not tested on the board yet.
 
+## Improvement 2: RS-232 serial_com (revision `keypad_de2_i2`)
+Files: `serial_com.vhd`, `keypad_de2_i2.vhd` (= `keypad_de2` + `serial_com` instance + `UART_TXD` port; the pin is already in the .qsf). Based on `keypad_de2`, independent of i1 (merge both in a later revision).
+- Entity: `serial_com(clk, nrst, message 0..9, digits(15..0), UART_TXD)`, generic `CLKDIV = 5208` (50 MHz / 9600 baud). Instantiated with `clk => OSC_50`, `message => msg`, `digits => num`.
+- Format: 9600 baud, 8 data bits, no parity, 1 start, 1 stop. When the message changes: `text CR LF`. When the digits change: `CR digits` (line rewritten while it grows; `CR LF` is added before the next message if a digits line is open). Empty digits (all F) send nothing. Message texts = LCD_int texts, incl. messages 6..9 of i1.
+- `message`/`digits` come from the sclk domain: 2-FF synchroniser + they must be unchanged for 16 cycles of clk before being used.
+- Simulated (Quartus functional simulation of `serial_com` alone, CLKDIV = 2): output decoded = `Press * to start CRLF, Enter PIN Code CRLF, CR1 CR12 CR124 CR1248, CRLF Right Code! CRLF, Press * to start CRLF`. Analysis & synthesis of the top level OK. Not tested on the board yet (PC: 9600 8N1, any terminal on the COM port).
+
 ## Pending (split decided with the lab partner)
 - Code change + cursor: `part2b`, `LCD_int`, top-level (lab mate; code change first draft in `keypad_de2_i1`).
-- RS-232: `serial_com.vhd` + separate file (the owner of this repo). Proposed interface:
-  `clk, nrst : in; message : in integer range 0 to 5; digits : in std_logic_vector(15 downto 0); UART_TXD : out`.
+- RS-232: `serial_com.vhd` (the owner of this repo; first version done, see improvement 2). Interface:
+  `clk, nrst : in; message : in integer range 0 to 9; digits : in std_logic_vector(15 downto 0); UART_TXD : out`.
   `message` range is now 0 to 9 (see improvement 1).
 - Work on branches, merge into main when done.

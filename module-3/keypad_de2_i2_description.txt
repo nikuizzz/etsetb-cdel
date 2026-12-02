@@ -1,0 +1,4 @@
+Revision name:      keypad_de2_i2
+Created on:         Wednesday, December 2, 2026
+Based on :          keypad_de2
+Improvement:        RS-232 serial_com (message + digits sent to the PC, 9600 baud 8N1)

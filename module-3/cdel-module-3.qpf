@@ -27,6 +27,7 @@ DATE = "16:39:08  November 23, 2026"
 
 # Revisions
 
+PROJECT_REVISION = "keypad_de2_i2"
 PROJECT_REVISION = "keypad_de2_i1"
 PROJECT_REVISION = "keypad_de2"
 PROJECT_REVISION = "cdel-module-3"
