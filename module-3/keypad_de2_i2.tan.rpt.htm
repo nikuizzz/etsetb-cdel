@@ -1,0 +1,4864 @@
+<HTML>
+
+<HEAD>
+<TITLE>Classic Timing Analyzer report for keypad_de2_i2</TITLE>
+</HEAD>
+
+<BODY>
+
+<A NAME="top"></A>
+
+<CENTER>
+<H1>Classic Timing Analyzer report for keypad_de2_i2</H1>
+<H3>Mon Nov 23 16:38:57 2026<BR>
+Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition</H3>
+</CENTER>
+
+<P><HR></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Table of Contents</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<OL>
+<LI><A HREF="#1">Legal Notice</A></LI>
+<LI><A HREF="#2">Timing Analyzer Summary</A></LI>
+<LI><A HREF="#3">Timing Analyzer Settings</A></LI>
+<LI><A HREF="#4">Clock Settings Summary</A></LI>
+<LI><A HREF="#5">Parallel Compilation</A></LI>
+<LI><A HREF="#6">Clock Setup: 'OSC_50'</A></LI>
+<LI><A HREF="#7">tsu</A></LI>
+<LI><A HREF="#8">tco</A></LI>
+<LI><A HREF="#9">th</A></LI>
+<LI><A HREF="#10">Timing Analyzer Messages</A></LI>
+</OL>
+
+<P><A NAME="1"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Legal Notice</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<PRE>Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+</PRE>
+
+<P><A NAME="2"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Timing Analyzer Summary</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Type</TH>
+<TH>Slack</TH>
+<TH>Required Time</TH>
+<TH>Actual Time</TH>
+<TH>From</TH>
+<TH>To</TH>
+<TH>From Clock</TH>
+<TH>To Clock</TH>
+<TH>Failed Paths</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Worst-case tsu</TD>
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.097 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">--</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Worst-case tco</TD>
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.840 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">--</TD>
+<TD ALIGN="LEFT">0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Worst-case th</TD>
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.334 ns</TD>
+<TD ALIGN="LEFT">COL[0]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">--</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Clock Setup: 'OSC_50'</TD>
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">170.47 MHz ( period = 5.866 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total number of failed paths</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">0</TD>
+</TR>
+</TABLE>
+<P><A NAME="3"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Timing Analyzer Settings</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Option</TH>
+<TH>Setting</TH>
+<TH>From</TH>
+<TH>To</TH>
+<TH>Entity Name</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Device Name</TD>
+<TD ALIGN="LEFT">EP2C35F672C6</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Timing Models</TD>
+<TD ALIGN="LEFT">Final</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Default hold multicycle</TD>
+<TD ALIGN="LEFT">Same as Multicycle</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Cut paths between unrelated clock domains</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Cut off read during write signal paths</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Cut off feedback from I/O pins</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Report Combined Fast/Slow Timing</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Ignore Clock Settings</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Analyze latches as synchronous elements</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Enable Recovery/Removal analysis</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Enable Clock Latency</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Use TimeQuest Timing Analyzer</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Minimum Core Junction Temperature</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Maximum Core Junction Temperature</TD>
+<TD ALIGN="LEFT">85</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Number of source nodes to report per destination node</TD>
+<TD ALIGN="LEFT">10</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Number of destination nodes to report</TD>
+<TD ALIGN="LEFT">10</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Number of paths to report</TD>
+<TD ALIGN="LEFT">200</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Report Minimum Timing Checks</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Use Fast Timing Models</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Report IO Paths Separately</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Perform Multicorner Analysis</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Reports the worst-case path for each clock domain and analysis</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Reports worst-case timing paths for each clock domain and analysis</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Specifies the maximum number of worst-case timing paths to report for each clock domain and analysis</TD>
+<TD ALIGN="LEFT">100</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Removes common clock path pessimism (CCPP) during slack computation</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Output I/O Timing Endpoint</TD>
+<TD ALIGN="LEFT">Near End</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+</TABLE>
+<P><A NAME="4"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Clock Settings Summary</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Clock Node Name</TH>
+<TH>Clock Setting Name</TH>
+<TH>Type</TH>
+<TH>Fmax Requirement</TH>
+<TH>Early Latency</TH>
+<TH>Late Latency</TH>
+<TH>Based on</TH>
+<TH>Multiply Base Fmax by</TH>
+<TH>Divide Base Fmax by</TH>
+<TH>Offset</TH>
+<TH>Phase offset</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">User Pin</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.000 ns</TD>
+<TD ALIGN="LEFT">0.000 ns</TD>
+<TD ALIGN="LEFT">--</TD>
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+</TABLE>
+<P><A NAME="5"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Parallel Compilation</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.<br>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Processors</TH>
+<TH>Number</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Number detected on machine</TD>
+<TD ALIGN="LEFT">12</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Maximum allowed</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+</TABLE>
+<P><A NAME="6"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Clock Setup: 'OSC_50'</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Slack</TH>
+<TH>Actual fmax (period)</TH>
+<TH>From</TH>
+<TH>To</TH>
+<TH>From Clock</TH>
+<TH>To Clock</TH>
+<TH>Required Setup Relationship</TH>
+<TH>Required Longest P2P Time</TH>
+<TH>Actual Longest P2P Time</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">170.47 MHz ( period = 5.866 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.651 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">170.47 MHz ( period = 5.866 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.651 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">170.47 MHz ( period = 5.866 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.651 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">170.47 MHz ( period = 5.866 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.651 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">174.64 MHz ( period = 5.726 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.510 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">174.64 MHz ( period = 5.726 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.510 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">174.64 MHz ( period = 5.726 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.510 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">174.64 MHz ( period = 5.726 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.510 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">176.90 MHz ( period = 5.653 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.445 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">176.90 MHz ( period = 5.653 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.445 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">176.90 MHz ( period = 5.653 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.445 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">176.90 MHz ( period = 5.653 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.445 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">178.54 MHz ( period = 5.601 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.385 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">178.54 MHz ( period = 5.601 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.385 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">178.54 MHz ( period = 5.601 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.385 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">178.54 MHz ( period = 5.601 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.385 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">182.55 MHz ( period = 5.478 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.525 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">184.57 MHz ( period = 5.418 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.495 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">184.77 MHz ( period = 5.412 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.492 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">186.53 MHz ( period = 5.361 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.148 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">186.57 MHz ( period = 5.360 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.157 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">187.34 MHz ( period = 5.338 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.455 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">187.55 MHz ( period = 5.332 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.452 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">188.54 MHz ( period = 5.304 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.084 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">188.57 MHz ( period = 5.303 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.093 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">188.68 MHz ( period = 5.300 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.079 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">188.71 MHz ( period = 5.299 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.088 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.18 MHz ( period = 5.286 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.check1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.421 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.57 MHz ( period = 5.275 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.068 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.68 MHz ( period = 5.272 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.414 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.83 MHz ( period = 5.268 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.047 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">189.86 MHz ( period = 5.267 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">5.056 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">190.19 MHz ( period = 5.258 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.415 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">190.40 MHz ( period = 5.252 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.412 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">193.27 MHz ( period = 5.174 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now4ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.953 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.14 MHz ( period = 5.151 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.930 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.25 MHz ( period = 5.148 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.360 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.48 MHz ( period = 5.142 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.357 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.63 MHz ( period = 5.138 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.929 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">194.74 MHz ( period = 5.135 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.927 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">195.24 MHz ( period = 5.122 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.907 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">195.24 MHz ( period = 5.122 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.907 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">195.24 MHz ( period = 5.122 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.907 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">195.24 MHz ( period = 5.122 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.907 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">196.04 MHz ( period = 5.101 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.886 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">196.04 MHz ( period = 5.101 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.886 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">196.54 MHz ( period = 5.088 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.886 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.20 MHz ( period = 5.071 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.869 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.55 MHz ( period = 5.062 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.862 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">197.94 MHz ( period = 5.052 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.839 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">198.02 MHz ( period = 5.050 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.840 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">198.18 MHz ( period = 5.046 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.309 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">198.77 MHz ( period = 5.031 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.822 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">198.93 MHz ( period = 5.027 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.817 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.20 MHz ( period = 5.020 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.800 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.32 MHz ( period = 5.017 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.797 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.44 MHz ( period = 5.014 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.805 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.800 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.60 MHz ( period = 5.010 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.802 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.92 MHz ( period = 5.002 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now1ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.781 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">199.96 MHz ( period = 5.001 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.780 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">200.16 MHz ( period = 4.996 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.775 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">200.20 MHz ( period = 4.995 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.775 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">200.20 MHz ( period = 4.995 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.785 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">200.36 MHz ( period = 4.991 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.770 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">200.88 MHz ( period = 4.978 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.768 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">201.65 MHz ( period = 4.959 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.738 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">202.06 MHz ( period = 4.949 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.747 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">202.39 MHz ( period = 4.941 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.732 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">202.51 MHz ( period = 4.938 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.729 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">202.76 MHz ( period = 4.932 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.712 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">203.25 MHz ( period = 4.920 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|good_i</TD>
+<TD ALIGN="LEFT">shown_msg[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.706 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">203.25 MHz ( period = 4.920 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|good_i</TD>
+<TD ALIGN="LEFT">shown_msg[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.706 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">203.25 MHz ( period = 4.920 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|good_i</TD>
+<TD ALIGN="LEFT">shown_msg[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.706 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">203.42 MHz ( period = 4.916 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.696 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">203.67 MHz ( period = 4.910 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.699 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">203.83 MHz ( period = 4.906 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.239 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">204.42 MHz ( period = 4.892 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.683 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">204.58 MHz ( period = 4.888 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.678 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">205.89 MHz ( period = 4.857 ns )</TD>
+<TD ALIGN="LEFT">run</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.670 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">205.93 MHz ( period = 4.856 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.646 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">205.97 MHz ( period = 4.855 ns )</TD>
+<TD ALIGN="LEFT">run</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.675 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.02 MHz ( period = 4.854 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.check1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.205 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.10 MHz ( period = 4.852 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.632 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.23 MHz ( period = 4.849 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.629 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.36 MHz ( period = 4.846 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.630 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.44 MHz ( period = 4.844 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.624 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.57 MHz ( period = 4.841 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.621 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.61 MHz ( period = 4.840 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.198 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.74 MHz ( period = 4.837 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.634 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.78 MHz ( period = 4.836 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.620 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">206.78 MHz ( period = 4.836 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.620 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">207.04 MHz ( period = 4.830 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.622 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">207.04 MHz ( period = 4.830 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.622 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">207.99 MHz ( period = 4.808 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.594 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">208.42 MHz ( period = 4.798 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait0</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.185 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">208.42 MHz ( period = 4.798 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">shown_msg[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.583 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">208.42 MHz ( period = 4.798 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">shown_msg[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.583 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">208.42 MHz ( period = 4.798 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">shown_msg[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.583 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">208.99 MHz ( period = 4.785 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.574 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">209.42 MHz ( period = 4.775 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.565 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">209.51 MHz ( period = 4.773 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.558 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">209.51 MHz ( period = 4.773 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.558 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">209.86 MHz ( period = 4.765 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now4ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.545 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">209.91 MHz ( period = 4.764 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.544 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.17 MHz ( period = 4.758 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.164 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.26 MHz ( period = 4.756 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.536 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.35 MHz ( period = 4.754 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[13]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.535 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.35 MHz ( period = 4.754 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[15]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.535 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.35 MHz ( period = 4.754 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[12]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.535 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.35 MHz ( period = 4.754 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">num[14]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.535 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.48 MHz ( period = 4.751 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.530 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">210.66 MHz ( period = 4.747 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.525 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">211.10 MHz ( period = 4.737 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.521 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">211.10 MHz ( period = 4.737 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.521 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">211.42 MHz ( period = 4.730 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.516 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">211.60 MHz ( period = 4.726 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|good_i</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.535 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">212.09 MHz ( period = 4.715 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.493 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">212.13 MHz ( period = 4.714 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.check1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.135 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">212.22 MHz ( period = 4.712 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">shown_msg[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.497 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">212.22 MHz ( period = 4.712 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">shown_msg[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.497 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">212.22 MHz ( period = 4.712 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">shown_msg[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.497 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">212.77 MHz ( period = 4.700 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.128 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">213.77 MHz ( period = 4.678 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.462 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">214.00 MHz ( period = 4.673 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.452 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">214.13 MHz ( period = 4.670 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.454 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">214.18 MHz ( period = 4.669 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.447 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">214.64 MHz ( period = 4.659 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.450 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">215.33 MHz ( period = 4.644 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.434 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">215.66 MHz ( period = 4.637 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.415 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">215.80 MHz ( period = 4.634 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.420 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">215.80 MHz ( period = 4.634 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.420 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">216.40 MHz ( period = 4.621 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.412 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">216.73 MHz ( period = 4.614 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[13]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.394 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">216.73 MHz ( period = 4.614 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[15]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.394 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">216.73 MHz ( period = 4.614 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[12]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.394 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">216.73 MHz ( period = 4.614 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">num[14]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.394 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">217.11 MHz ( period = 4.606 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.check1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.081 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">217.16 MHz ( period = 4.605 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.396 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">217.20 MHz ( period = 4.604 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.412 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">217.77 MHz ( period = 4.592 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.390 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">217.77 MHz ( period = 4.592 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.wait1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.074 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">218.34 MHz ( period = 4.580 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.075 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">219.11 MHz ( period = 4.564 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[1]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.344 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">219.25 MHz ( period = 4.561 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[1]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.341 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.22 MHz ( period = 4.541 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[13]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.329 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.22 MHz ( period = 4.541 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[15]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.329 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.22 MHz ( period = 4.541 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[12]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.329 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.22 MHz ( period = 4.541 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">num[14]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.329 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.51 MHz ( period = 4.535 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.326 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.321 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.70 MHz ( period = 4.531 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.324 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">220.80 MHz ( period = 4.529 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|key</TD>
+<TD ALIGN="LEFT">ndig[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.317 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">221.34 MHz ( period = 4.518 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.326 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">222.27 MHz ( period = 4.499 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.289 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">222.72 MHz ( period = 4.490 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.030 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">222.77 MHz ( period = 4.489 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[13]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.269 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">222.77 MHz ( period = 4.489 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[15]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.269 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">222.77 MHz ( period = 4.489 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[12]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.269 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">222.77 MHz ( period = 4.489 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">num[14]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.269 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">223.41 MHz ( period = 4.476 ns )</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[1]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.256 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">223.61 MHz ( period = 4.472 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">ndig[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.253 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">223.81 MHz ( period = 4.468 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">ndig[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.248 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">224.37 MHz ( period = 4.457 ns )</TD>
+<TD ALIGN="LEFT">part2b:p2|good_i</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.266 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">225.43 MHz ( period = 4.436 ns )</TD>
+<TD ALIGN="LEFT">part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">ndig[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.216 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Timing analysis restricted to 200 rows.</TD>
+<TD ALIGN="LEFT">To change the limit use Settings (Assignments menu)</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+</TABLE>
+<P><A NAME="7"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>tsu</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Slack</TH>
+<TH>Required tsu</TH>
+<TH>Actual tsu</TH>
+<TH>From</TH>
+<TH>To</TH>
+<TH>To Clock</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.097 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">4.095 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.645 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.645 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.645 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.645 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.499 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.360 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.360 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.360 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">3.360 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.832 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.830 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.788 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.380 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.380 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.380 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.380 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.234 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.095 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.095 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.095 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">2.095 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">1.086 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.waiting</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.978 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.420 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.418 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.415 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.024 ns</TD>
+<TD ALIGN="LEFT">COL[2]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.039 ns</TD>
+<TD ALIGN="LEFT">COL[1]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.042 ns</TD>
+<TD ALIGN="LEFT">COL[3]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.104 ns</TD>
+<TD ALIGN="LEFT">COL[0]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+</TABLE>
+<P><A NAME="8"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>tco</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Slack</TH>
+<TH>Required tco</TH>
+<TH>Actual tco</TH>
+<TH>From</TH>
+<TH>To</TH>
+<TH>From Clock</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.840 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.532 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.530 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.492 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.137 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.084 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.047 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.045 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.030 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.028 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.016 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">17.007 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.897 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.883 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.698 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.696 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.680 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.647 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.612 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.603 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.595 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.477 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.302 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.292 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.270 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char2</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.267 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.152 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.126 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.097 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char2</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">16.085 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.waiting</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.978 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.977 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.959 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.948 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.944 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff2</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.890 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.866 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.858 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.834 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.clear1</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.822 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.803 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.delay</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.740 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.738 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.682 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode2</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.565 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.539 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode1</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.518 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.463 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.407 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.394 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.clear2</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.384 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.334 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.240 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">15.124 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.996 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.956 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.923 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.set1</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.864 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char2</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.845 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.840 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.748 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char2</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.726 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.630 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.587 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.500 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.set2</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.494 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.459 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.set1</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.311 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.308 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.set2</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.257 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.175 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.clear1</TD>
+<TD ALIGN="LEFT">LCD_EN</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.163 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.set1</TD>
+<TD ALIGN="LEFT">LCD_EN</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.162 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.128 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff2</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.115 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">14.081 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff2</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.973 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.953 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.waiting</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.946 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.930 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_RW</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.892 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.892 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.866 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode2</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.860 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.waiting</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.848 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.848 ns</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">HEX2[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.827 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode1</TD>
+<TD ALIGN="LEFT">LCD_EN</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.826 ns</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">HEX2[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.825 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.clear1</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.819 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode2</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.815 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.814 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff2</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.805 ns</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">HEX2[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.797 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff2</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.787 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char2</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.782 ns</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">HEX2[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.755 ns</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">HEX1[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.743 ns</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">HEX1[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.723 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode1</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.712 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.693 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">LCD_EN</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.683 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.waiting</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.681 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.delay</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.676 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode1</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.671 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.delay</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.662 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.659 ns</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">HEX2[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.646 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_RW</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.615 ns</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">HEX2[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.613 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.612 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.612 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.608 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.608 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.602 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.592 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.582 ns</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">HEX1[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.578 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.delay</TD>
+<TD ALIGN="LEFT">LCD_DATA[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.576 ns</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">HEX0[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.575 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.clear2</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.571 ns</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">HEX1[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.570 ns</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">HEX2[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.552 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode2</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.547 ns</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">HEX2[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.523 ns</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">HEX2[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.517 ns</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">HEX1[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.486 ns</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">HEX2[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.433 ns</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">HEX1[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.424 ns</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">HEX0[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.423 ns</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">HEX1[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.423 ns</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">HEX0[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.409 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.mode1</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.408 ns</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">HEX0[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.399 ns</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">HEX0[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.380 ns</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">HEX2[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.367 ns</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">HEX0[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.363 ns</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">HEX1[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.355 ns</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">HEX1[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.352 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">LCD_EN</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.348 ns</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">HEX0[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.332 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.set2</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.328 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.328 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.318 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.318 ns</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">HEX1[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.314 ns</TD>
+<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">HEX1[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.308 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">LCD_DATA[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.285 ns</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">HEX1[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.264 ns</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">HEX1[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.258 ns</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">HEX1[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.250 ns</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">HEX1[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.244 ns</TD>
+<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">HEX2[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.233 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.onoff2</TD>
+<TD ALIGN="LEFT">LCD_DATA[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.197 ns</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">HEX0[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.197 ns</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">HEX0[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.193 ns</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">HEX1[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.191 ns</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">HEX0[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.190 ns</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">HEX1[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.184 ns</TD>
+<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">HEX0[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.179 ns</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">HEX1[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.177 ns</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">HEX2[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.175 ns</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">HEX0[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.173 ns</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">HEX0[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.169 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.set1</TD>
+<TD ALIGN="LEFT">LCD_DATA[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.167 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">LCD_EN</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.155 ns</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">HEX2[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.135 ns</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">HEX0[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.124 ns</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">HEX1[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.117 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.clear2</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.107 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">LCD_RS</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.103 ns</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">HEX1[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.093 ns</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">HEX1[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.075 ns</TD>
+<TD ALIGN="LEFT">num[14]</TD>
+<TD ALIGN="LEFT">HEX3[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.060 ns</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">HEX0[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.054 ns</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.kra3</TD>
+<TD ALIGN="LEFT">ROW[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.051 ns</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">HEX0[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.048 ns</TD>
+<TD ALIGN="LEFT">num[15]</TD>
+<TD ALIGN="LEFT">HEX3[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.044 ns</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">HEX0[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.043 ns</TD>
+<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">HEX1[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.039 ns</TD>
+<TD ALIGN="LEFT">num[14]</TD>
+<TD ALIGN="LEFT">HEX3[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.033 ns</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">HEX0[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.023 ns</TD>
+<TD ALIGN="LEFT">num[14]</TD>
+<TD ALIGN="LEFT">HEX3[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.022 ns</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">HEX0[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">13.003 ns</TD>
+<TD ALIGN="LEFT">num[15]</TD>
+<TD ALIGN="LEFT">HEX3[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.997 ns</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.clear1</TD>
+<TD ALIGN="LEFT">LCD_DATA[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.995 ns</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">HEX1[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.992 ns</TD>
+<TD ALIGN="LEFT">num[15]</TD>
+<TD ALIGN="LEFT">HEX3[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.992 ns</TD>
+<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">HEX1[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.989 ns</TD>
+<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">HEX0[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.988 ns</TD>
+<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">HEX2[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.984 ns</TD>
+<TD ALIGN="LEFT">part1:p1|curr_st.check1</TD>
+<TD ALIGN="LEFT">ROW[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.948 ns</TD>
+<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">HEX2[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.927 ns</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">HEX0[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.925 ns</TD>
+<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">HEX2[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.924 ns</TD>
+<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">HEX0[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.921 ns</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">HEX1[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.921 ns</TD>
+<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">HEX1[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.913 ns</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">HEX0[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.906 ns</TD>
+<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">HEX0[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">12.897 ns</TD>
+<TD ALIGN="LEFT">num[12]</TD>
+<TD ALIGN="LEFT">HEX3[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Timing analysis restricted to 200 rows.</TD>
+<TD ALIGN="LEFT">To change the limit use Settings (Assignments menu)</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+</TABLE>
+<P><A NAME="9"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>th</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Minimum Slack</TH>
+<TH>Required th</TH>
+<TH>Actual th</TH>
+<TH>From</TH>
+<TH>To</TH>
+<TH>To Clock</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.334 ns</TD>
+<TD ALIGN="LEFT">COL[0]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.272 ns</TD>
+<TD ALIGN="LEFT">COL[3]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.269 ns</TD>
+<TD ALIGN="LEFT">COL[1]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">0.254 ns</TD>
+<TD ALIGN="LEFT">COL[2]</TD>
+<TD ALIGN="LEFT">part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.185 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.char1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.188 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read1</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.190 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.read2</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.748 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-0.856 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|lcd_st.waiting</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-1.865 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-1.865 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-1.865 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-1.865 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-1.950 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-2.004 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-2.150 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-2.150 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-2.150 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-2.150 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-2.600 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-2.602 ns</TD>
+<TD ALIGN="LEFT">LCD_DATA[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.130 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.130 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.130 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[5]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.130 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.269 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.415 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[0]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.415 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.415 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.415 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|counter[1]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.865 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[2]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">N/A</TD>
+<TD ALIGN="LEFT">None</TD>
+<TD ALIGN="LEFT">-3.867 ns</TD>
+<TD ALIGN="LEFT">KEY[0]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[3]</TD>
+<TD ALIGN="LEFT">OSC_50</TD>
+</TR>
+</TABLE>
+<P><A NAME="10"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Timing Analyzer Messages</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<PRE>
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+    Info: Processing started: Mon Nov 23 16:38:57 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off cdel-module-2 -c keypad_de2_i2 --timing_analysis_only
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "OSC_50" is an undefined clock
+Warning: Found 2 node(s) in clock paths which may be acting as ripple and/or gated clocks -- node(s) analyzed as buffer(s) resulting in clock skew
+    Info: Detected ripple clock "clock_div:cdiv|count[15]" as buffer
+    Info: Detected ripple clock "clock_div:cdiv|count[10]" as buffer
+Info: Clock "OSC_50" has Internal fmax of 170.47 MHz between source register "part1:p1|keycode[1]" and destination register "num[9]" (period= 5.866 ns)
+    Info: + Longest register to register delay is 5.651 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X37_Y24_N21; Fanout = 4; REG Node = 'part1:p1|keycode[1]'
+        Info: 2: + IC(1.865 ns) + CELL(0.275 ns) = 2.140 ns; Loc. = LCCOMB_X41_Y11_N26; Fanout = 16; COMB Node = 'part2b:p2|bcdind~0'
+        Info: 3: + IC(0.734 ns) + CELL(0.150 ns) = 3.024 ns; Loc. = LCCOMB_X41_Y9_N18; Fanout = 4; COMB Node = 'process_1~0'
+        Info: 4: + IC(0.455 ns) + CELL(0.149 ns) = 3.628 ns; Loc. = LCCOMB_X42_Y9_N22; Fanout = 16; COMB Node = 'num[12]~15'
+        Info: 5: + IC(1.363 ns) + CELL(0.660 ns) = 5.651 ns; Loc. = LCFF_X58_Y9_N31; Fanout = 8; REG Node = 'num[9]'
+        Info: Total cell delay = 1.234 ns ( 21.84 % )
+        Info: Total interconnect delay = 4.417 ns ( 78.16 % )
+    Info: - Smallest clock skew is -0.001 ns
+        Info: + Shortest clock path from clock "OSC_50" to destination register is 6.873 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+            Info: 2: + IC(1.353 ns) + CELL(0.787 ns) = 3.139 ns; Loc. = LCFF_X17_Y10_N21; Fanout = 3; REG Node = 'clock_div:cdiv|count[10]'
+            Info: 3: + IC(2.191 ns) + CELL(0.000 ns) = 5.330 ns; Loc. = CLKCTRL_G0; Fanout = 68; COMB Node = 'CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+            Info: 4: + IC(1.006 ns) + CELL(0.537 ns) = 6.873 ns; Loc. = LCFF_X58_Y9_N31; Fanout = 8; REG Node = 'num[9]'
+            Info: Total cell delay = 2.323 ns ( 33.80 % )
+            Info: Total interconnect delay = 4.550 ns ( 66.20 % )
+        Info: - Longest clock path from clock "OSC_50" to source register is 6.874 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+            Info: 2: + IC(1.353 ns) + CELL(0.787 ns) = 3.139 ns; Loc. = LCFF_X17_Y10_N21; Fanout = 3; REG Node = 'clock_div:cdiv|count[10]'
+            Info: 3: + IC(2.191 ns) + CELL(0.000 ns) = 5.330 ns; Loc. = CLKCTRL_G0; Fanout = 68; COMB Node = 'CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+            Info: 4: + IC(1.007 ns) + CELL(0.537 ns) = 6.874 ns; Loc. = LCFF_X37_Y24_N21; Fanout = 4; REG Node = 'part1:p1|keycode[1]'
+            Info: Total cell delay = 2.323 ns ( 33.79 % )
+            Info: Total interconnect delay = 4.551 ns ( 66.21 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Micro setup delay of destination is -0.036 ns
+Info: tsu for register "LCD_int:lcd|add[3]" (data pin = "KEY[0]", clock pin = "OSC_50") is 4.097 ns
+    Info: + Longest pin to register delay is 11.027 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.862 ns) = 0.862 ns; Loc. = PIN_G26; Fanout = 126; PIN Node = 'KEY[0]'
+        Info: 2: + IC(7.518 ns) + CELL(0.150 ns) = 8.530 ns; Loc. = LCCOMB_X19_Y11_N14; Fanout = 2; COMB Node = 'LCD_int:lcd|counter[3]~2'
+        Info: 3: + IC(0.409 ns) + CELL(0.438 ns) = 9.377 ns; Loc. = LCCOMB_X20_Y11_N14; Fanout = 7; COMB Node = 'LCD_int:lcd|add[0]~0'
+        Info: 4: + IC(0.990 ns) + CELL(0.660 ns) = 11.027 ns; Loc. = LCFF_X18_Y12_N1; Fanout = 23; REG Node = 'LCD_int:lcd|add[3]'
+        Info: Total cell delay = 2.110 ns ( 19.13 % )
+        Info: Total interconnect delay = 8.917 ns ( 80.87 % )
+    Info: + Micro setup delay of destination is -0.036 ns
+    Info: - Shortest clock path from clock "OSC_50" to destination register is 6.894 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+        Info: 2: + IC(1.353 ns) + CELL(0.787 ns) = 3.139 ns; Loc. = LCFF_X17_Y10_N31; Fanout = 2; REG Node = 'clock_div:cdiv|count[15]'
+        Info: 3: + IC(2.209 ns) + CELL(0.000 ns) = 5.348 ns; Loc. = CLKCTRL_G1; Fanout = 27; COMB Node = 'CLK_LOCK:clklk2|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+        Info: 4: + IC(1.009 ns) + CELL(0.537 ns) = 6.894 ns; Loc. = LCFF_X18_Y12_N1; Fanout = 23; REG Node = 'LCD_int:lcd|add[3]'
+        Info: Total cell delay = 2.323 ns ( 33.70 % )
+        Info: Total interconnect delay = 4.571 ns ( 66.30 % )
+Info: tco from clock "OSC_50" to destination pin "LCD_DATA[3]" through register "LCD_int:lcd|add[2]" is 17.840 ns
+    Info: + Longest clock path from clock "OSC_50" to source register is 6.901 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+        Info: 2: + IC(1.353 ns) + CELL(0.787 ns) = 3.139 ns; Loc. = LCFF_X17_Y10_N31; Fanout = 2; REG Node = 'clock_div:cdiv|count[15]'
+        Info: 3: + IC(2.209 ns) + CELL(0.000 ns) = 5.348 ns; Loc. = CLKCTRL_G1; Fanout = 27; COMB Node = 'CLK_LOCK:clklk2|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+        Info: 4: + IC(1.016 ns) + CELL(0.537 ns) = 6.901 ns; Loc. = LCFF_X18_Y13_N1; Fanout = 23; REG Node = 'LCD_int:lcd|add[2]'
+        Info: Total cell delay = 2.323 ns ( 33.66 % )
+        Info: Total interconnect delay = 4.578 ns ( 66.34 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Longest register to pin delay is 10.689 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X18_Y13_N1; Fanout = 23; REG Node = 'LCD_int:lcd|add[2]'
+        Info: 2: + IC(1.377 ns) + CELL(0.150 ns) = 1.527 ns; Loc. = LCCOMB_X20_Y13_N2; Fanout = 2; COMB Node = 'LCD_int:lcd|WideOr18~1'
+        Info: 3: + IC(0.253 ns) + CELL(0.419 ns) = 2.199 ns; Loc. = LCCOMB_X20_Y13_N30; Fanout = 1; COMB Node = 'LCD_int:lcd|WideOr18~3'
+        Info: 4: + IC(0.243 ns) + CELL(0.150 ns) = 2.592 ns; Loc. = LCCOMB_X20_Y13_N24; Fanout = 1; COMB Node = 'LCD_int:lcd|WideOr18~5'
+        Info: 5: + IC(0.683 ns) + CELL(0.437 ns) = 3.712 ns; Loc. = LCCOMB_X18_Y13_N26; Fanout = 1; COMB Node = 'LCD_int:lcd|Selector23~0'
+        Info: 6: + IC(0.951 ns) + CELL(0.149 ns) = 4.812 ns; Loc. = LCCOMB_X21_Y11_N10; Fanout = 1; COMB Node = 'LCD_int:lcd|Selector23~1'
+        Info: 7: + IC(3.225 ns) + CELL(2.652 ns) = 10.689 ns; Loc. = PIN_H2; Fanout = 0; PIN Node = 'LCD_DATA[3]'
+        Info: Total cell delay = 3.957 ns ( 37.02 % )
+        Info: Total interconnect delay = 6.732 ns ( 62.98 % )
+Info: th for register "part1:p1|colq[0]" (data pin = "COL[0]", clock pin = "OSC_50") is 0.334 ns
+    Info: + Longest clock path from clock "OSC_50" to destination register is 6.875 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+        Info: 2: + IC(1.353 ns) + CELL(0.787 ns) = 3.139 ns; Loc. = LCFF_X17_Y10_N21; Fanout = 3; REG Node = 'clock_div:cdiv|count[10]'
+        Info: 3: + IC(2.191 ns) + CELL(0.000 ns) = 5.330 ns; Loc. = CLKCTRL_G0; Fanout = 68; COMB Node = 'CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+        Info: 4: + IC(1.008 ns) + CELL(0.537 ns) = 6.875 ns; Loc. = LCFF_X38_Y24_N31; Fanout = 9; REG Node = 'part1:p1|colq[0]'
+        Info: Total cell delay = 2.323 ns ( 33.79 % )
+        Info: Total interconnect delay = 4.552 ns ( 66.21 % )
+    Info: + Micro hold delay of destination is 0.266 ns
+    Info: - Shortest pin to register delay is 6.807 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.832 ns) = 0.832 ns; Loc. = PIN_K22; Fanout = 1; PIN Node = 'COL[0]'
+        Info: 2: + IC(5.609 ns) + CELL(0.366 ns) = 6.807 ns; Loc. = LCFF_X38_Y24_N31; Fanout = 9; REG Node = 'part1:p1|colq[0]'
+        Info: Total cell delay = 1.198 ns ( 17.60 % )
+        Info: Total interconnect delay = 5.609 ns ( 82.40 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 182 megabytes
+    Info: Processing ended: Mon Nov 23 16:38:57 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+</PRE>
+<HR>
+
+<A HREF="#top">Top</A>
+
+</BODY>
+
+</HTML>
+

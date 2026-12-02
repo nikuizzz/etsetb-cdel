@@ -1,0 +1,27 @@
+Info: *******************************************************************
+Info: Running Quartus II Functional Simulation Netlist Generation
+    Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+    Info: Copyright (C) 1991-2010 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Mon Nov 23 16:04:02 2026
+Info: Command: quartus_map sim -c sim_i2 --generate_functional_sim_netlist
+Info: Found 2 design units, including 1 entities, in source file /users/nikit/studies/etsetb/cdel/etsetb-cdel/module-2/part2b.vhd
+    Info: Found design unit 1: part2b-arc
+    Info: Found entity 1: part2b
+Info: Elaborating entity "part2b" for the top level hierarchy
+Info: Quartus II Functional Simulation Netlist Generation was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 220 megabytes
+    Info: Processing ended: Mon Nov 23 16:04:03 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01

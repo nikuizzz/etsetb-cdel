@@ -45,7 +45,6 @@ set_global_assignment -name LAST_QUARTUS_VERSION "9.1 SP2"
 set_global_assignment -name USE_GENERATED_PHYSICAL_CONSTRAINTS OFF -section_id eda_blast_fpga
 set_global_assignment -name LL_ROOT_REGION ON -entity "cdel-module-2" -section_id "Root Region"
 set_global_assignment -name LL_MEMBER_STATE LOCKED -entity "cdel-module-2" -section_id "Root Region"
-set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE "part1-contact-bounce-simulation.vwf"
 set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
 set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
 set_global_assignment -name VHDL_FILE clock_div.vhd
@@ -493,3 +492,4 @@ set_location_assignment PIN_W23 -to GPIO_B[35]
 set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
 set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+set_global_assignment -name SIMULATION_MODE FUNCTIONAL

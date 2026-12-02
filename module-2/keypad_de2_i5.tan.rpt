@@ -1,0 +1,707 @@
+Classic Timing Analyzer report for keypad_de2_i5
+Sun Nov 22 15:10:15 2026
+Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. Clock Settings Summary
+  5. Parallel Compilation
+  6. Clock Setup: 'OSC_50'
+  7. tsu
+  8. tco
+  9. th
+ 10. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                                                                         ;
++------------------------------+-------+---------------+----------------------------------+-----------------------+------------------------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time                      ; From                  ; To                     ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+----------------------------------+-----------------------+------------------------+------------+----------+--------------+
+; Worst-case tsu               ; N/A   ; None          ; 4.301 ns                         ; KEY[0]                ; LCD_int_i5:lcd|add[3]  ; --         ; OSC_50   ; 0            ;
+; Worst-case tco               ; N/A   ; None          ; 19.493 ns                        ; LCD_int_i5:lcd|add[4] ; LCD_DATA[3]            ; OSC_50     ; --       ; 0            ;
+; Worst-case th                ; N/A   ; None          ; -0.929 ns                        ; COL[0]                ; part1:p1|colq[0]       ; --         ; OSC_50   ; 0            ;
+; Clock Setup: 'OSC_50'        ; N/A   ; None          ; 165.13 MHz ( period = 6.056 ns ) ; part1:p1|colq[3]      ; part1:p1|curr_st.wait0 ; OSC_50     ; OSC_50   ; 0            ;
+; Total number of failed paths ;       ;               ;                                  ;                       ;                        ;            ;          ; 0            ;
++------------------------------+-------+---------------+----------------------------------+-----------------------+------------------------+------------+----------+--------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                                                                            ;
++------------------------------------------------------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                                                               ; Setting            ; From ; To ; Entity Name ;
++------------------------------------------------------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                                                                          ; EP2C35F672C6       ;      ;    ;             ;
+; Timing Models                                                                                        ; Final              ;      ;    ;             ;
+; Default hold multicycle                                                                              ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains                                                            ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                                                               ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                                                                       ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                                                                     ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                                                                ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements                                                              ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                                                                     ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                                                                 ; Off                ;      ;    ;             ;
+; Use TimeQuest Timing Analyzer                                                                        ; Off                ;      ;    ;             ;
+; Minimum Core Junction Temperature                                                                    ; 0                  ;      ;    ;             ;
+; Maximum Core Junction Temperature                                                                    ; 85                 ;      ;    ;             ;
+; Number of source nodes to report per destination node                                                ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                                                                ; 10                 ;      ;    ;             ;
+; Number of paths to report                                                                            ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                                                                         ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                                                               ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                                                                           ; Off                ;      ;    ;             ;
+; Perform Multicorner Analysis                                                                         ; On                 ;      ;    ;             ;
+; Reports the worst-case path for each clock domain and analysis                                       ; Off                ;      ;    ;             ;
+; Reports worst-case timing paths for each clock domain and analysis                                   ; On                 ;      ;    ;             ;
+; Specifies the maximum number of worst-case timing paths to report for each clock domain and analysis ; 100                ;      ;    ;             ;
+; Removes common clock path pessimism (CCPP) during slack computation                                  ; Off                ;      ;    ;             ;
+; Output I/O Timing Endpoint                                                                           ; Near End           ;      ;    ;             ;
++------------------------------------------------------------------------------------------------------+--------------------+------+----+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Settings Summary                                                                                                                                                             ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; Clock Node Name ; Clock Setting Name ; Type     ; Fmax Requirement ; Early Latency ; Late Latency ; Based on ; Multiply Base Fmax by ; Divide Base Fmax by ; Offset ; Phase offset ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; OSC_50          ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 12     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Setup: 'OSC_50'                                                                                                                                                                                                                                                     ;
++-----------------------------------------+-----------------------------------------------------+-------------------------------+-------------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; Slack                                   ; Actual fmax (period)                                ; From                          ; To                            ; From Clock ; To Clock ; Required Setup Relationship ; Required Longest P2P Time ; Actual Longest P2P Time ;
++-----------------------------------------+-----------------------------------------------------+-------------------------------+-------------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; N/A                                     ; 165.13 MHz ( period = 6.056 ns )                    ; part1:p1|colq[3]              ; part1:p1|curr_st.wait0        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.814 ns                ;
+; N/A                                     ; 166.83 MHz ( period = 5.994 ns )                    ; part1:p1|colq[3]              ; part1:p1|keycode[3]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.783 ns                ;
+; N/A                                     ; 167.11 MHz ( period = 5.984 ns )                    ; part1:p1|colq[3]              ; part1:p1|keycode[2]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.778 ns                ;
+; N/A                                     ; 171.06 MHz ( period = 5.846 ns )                    ; part1:p1|colq[2]              ; part1:p1|keycode[3]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.709 ns                ;
+; N/A                                     ; 171.35 MHz ( period = 5.836 ns )                    ; part1:p1|colq[2]              ; part1:p1|keycode[2]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.704 ns                ;
+; N/A                                     ; 171.94 MHz ( period = 5.816 ns )                    ; part1:p1|colq[0]              ; part1:p1|curr_st.wait0        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.694 ns                ;
+; N/A                                     ; 173.67 MHz ( period = 5.758 ns )                    ; part1:p1|colq[2]              ; part1:p1|curr_st.wait0        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.665 ns                ;
+; N/A                                     ; 173.79 MHz ( period = 5.754 ns )                    ; part1:p1|colq[0]              ; part1:p1|keycode[3]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.663 ns                ;
+; N/A                                     ; 174.09 MHz ( period = 5.744 ns )                    ; part1:p1|colq[0]              ; part1:p1|keycode[2]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.658 ns                ;
+; N/A                                     ; 179.15 MHz ( period = 5.582 ns )                    ; part1:p1|colq[3]              ; part1:p1|curr_st.wait1        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.577 ns                ;
+; N/A                                     ; 187.20 MHz ( period = 5.342 ns )                    ; part1:p1|colq[0]              ; part1:p1|curr_st.wait1        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.457 ns                ;
+; N/A                                     ; 189.25 MHz ( period = 5.284 ns )                    ; part1:p1|colq[2]              ; part1:p1|curr_st.wait1        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.428 ns                ;
+; N/A                                     ; 189.90 MHz ( period = 5.266 ns )                    ; part1:p1|colq[1]              ; part1:p1|keycode[3]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.419 ns                ;
+; N/A                                     ; 190.26 MHz ( period = 5.256 ns )                    ; part1:p1|colq[1]              ; part1:p1|keycode[2]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.414 ns                ;
+; N/A                                     ; 192.20 MHz ( period = 5.203 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.989 ns                ;
+; N/A                                     ; 192.31 MHz ( period = 5.200 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.986 ns                ;
+; N/A                                     ; 193.46 MHz ( period = 5.169 ns )                    ; part2d:p2|seqdet.config2      ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.959 ns                ;
+; N/A                                     ; 195.66 MHz ( period = 5.111 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.897 ns                ;
+; N/A                                     ; 195.77 MHz ( period = 5.108 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.894 ns                ;
+; N/A                                     ; 196.35 MHz ( period = 5.093 ns )                    ; part1:p1|keycode[3]           ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.878 ns                ;
+; N/A                                     ; 197.63 MHz ( period = 5.060 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.846 ns                ;
+; N/A                                     ; 197.75 MHz ( period = 5.057 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.843 ns                ;
+; N/A                                     ; 198.02 MHz ( period = 5.050 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.836 ns                ;
+; N/A                                     ; 198.14 MHz ( period = 5.047 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.833 ns                ;
+; N/A                                     ; 198.26 MHz ( period = 5.044 ns )                    ; part1:p1|key                  ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.829 ns                ;
+; N/A                                     ; 199.32 MHz ( period = 5.017 ns )                    ; part1:p1|keycode[3]           ; num[3]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.804 ns                ;
+; N/A                                     ; 199.32 MHz ( period = 5.017 ns )                    ; part1:p1|keycode[3]           ; num[2]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.804 ns                ;
+; N/A                                     ; 200.32 MHz ( period = 4.992 ns )                    ; part1:p1|colq[3]              ; part1:p1|curr_st.check1       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.282 ns                ;
+; N/A                                     ; 200.76 MHz ( period = 4.981 ns )                    ; part1:p1|keycode[3]           ; num[0]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.768 ns                ;
+; N/A                                     ; 200.76 MHz ( period = 4.981 ns )                    ; part1:p1|keycode[3]           ; num[12]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.768 ns                ;
+; N/A                                     ; 201.05 MHz ( period = 4.974 ns )                    ; part1:p1|keycode[2]           ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.759 ns                ;
+; N/A                                     ; 201.94 MHz ( period = 4.952 ns )                    ; part1:p1|colq[1]              ; part1:p1|curr_st.wait0        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.262 ns                ;
+; N/A                                     ; 202.43 MHz ( period = 4.940 ns )                    ; part2d:p2|seqdet.config3      ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.730 ns                ;
+; N/A                                     ; 202.59 MHz ( period = 4.936 ns )                    ; part1:p1|keycode[3]           ; ndig[2]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.723 ns                ;
+; N/A                                     ; 202.63 MHz ( period = 4.935 ns )                    ; part2d:p2|seqdet.config1      ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.724 ns                ;
+; N/A                                     ; 203.33 MHz ( period = 4.918 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now4ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.704 ns                ;
+; N/A                                     ; 204.00 MHz ( period = 4.902 ns )                    ; part2d:p2|code1[2]            ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.688 ns                ;
+; N/A                                     ; 204.12 MHz ( period = 4.899 ns )                    ; part2d:p2|code1[2]            ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.685 ns                ;
+; N/A                                     ; 205.30 MHz ( period = 4.871 ns )                    ; part1:p1|keycode[2]           ; num[3]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.658 ns                ;
+; N/A                                     ; 205.30 MHz ( period = 4.871 ns )                    ; part1:p1|keycode[2]           ; num[2]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.658 ns                ;
+; N/A                                     ; 205.59 MHz ( period = 4.864 ns )                    ; part1:p1|keycode[1]           ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.650 ns                ;
+; N/A                                     ; 205.89 MHz ( period = 4.857 ns )                    ; part2d:p2|seqdet.config2      ; shown_msg[0]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.644 ns                ;
+; N/A                                     ; 205.89 MHz ( period = 4.857 ns )                    ; part2d:p2|seqdet.config2      ; shown_msg[1]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.644 ns                ;
+; N/A                                     ; 205.89 MHz ( period = 4.857 ns )                    ; part2d:p2|seqdet.config2      ; shown_msg[3]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.644 ns                ;
+; N/A                                     ; 205.89 MHz ( period = 4.857 ns )                    ; part2d:p2|seqdet.config2      ; shown_msg[2]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.644 ns                ;
+; N/A                                     ; 206.48 MHz ( period = 4.843 ns )                    ; part2d:p2|code3[2]            ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.627 ns                ;
+; N/A                                     ; 206.61 MHz ( period = 4.840 ns )                    ; part2d:p2|code3[2]            ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.624 ns                ;
+; N/A                                     ; 206.74 MHz ( period = 4.837 ns )                    ; part2d:p2|seqdet.config_start ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.626 ns                ;
+; N/A                                     ; 206.78 MHz ( period = 4.836 ns )                    ; part2d:p2|seqdet.config4      ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.626 ns                ;
+; N/A                                     ; 206.83 MHz ( period = 4.835 ns )                    ; part1:p1|keycode[2]           ; num[0]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.622 ns                ;
+; N/A                                     ; 206.83 MHz ( period = 4.835 ns )                    ; part1:p1|keycode[2]           ; num[12]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.622 ns                ;
+; N/A                                     ; 207.21 MHz ( period = 4.826 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now4ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.612 ns                ;
+; N/A                                     ; 207.99 MHz ( period = 4.808 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now1ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.594 ns                ;
+; N/A                                     ; 208.59 MHz ( period = 4.794 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now3ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.580 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now2ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[1]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[7]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[6]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[5]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[4]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[11]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[10]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[9]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[8]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[15]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[14]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.68 MHz ( period = 4.792 ns )                    ; part1:p1|keycode[3]           ; num[13]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.578 ns                ;
+; N/A                                     ; 208.72 MHz ( period = 4.791 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now4ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.577 ns                ;
+; N/A                                     ; 208.77 MHz ( period = 4.790 ns )                    ; part1:p1|keycode[2]           ; ndig[2]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.577 ns                ;
+; N/A                                     ; 208.81 MHz ( period = 4.789 ns )                    ; part2d:p2|seqdet.waiting      ; shown_msg[0]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.575 ns                ;
+; N/A                                     ; 208.81 MHz ( period = 4.789 ns )                    ; part2d:p2|seqdet.waiting      ; shown_msg[1]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.575 ns                ;
+; N/A                                     ; 208.81 MHz ( period = 4.789 ns )                    ; part2d:p2|seqdet.waiting      ; shown_msg[3]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.575 ns                ;
+; N/A                                     ; 208.81 MHz ( period = 4.789 ns )                    ; part2d:p2|seqdet.waiting      ; shown_msg[2]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.575 ns                ;
+; N/A                                     ; 209.25 MHz ( period = 4.779 ns )                    ; LCD_int_i5:lcd|counter[2]     ; LCD_int_i5:lcd|add[4]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.563 ns                ;
+; N/A                                     ; 209.29 MHz ( period = 4.778 ns )                    ; part1:p1|colq[2]              ; part1:p1|keycode[0]           ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.174 ns                ;
+; N/A                                     ; 209.42 MHz ( period = 4.775 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now4ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.561 ns                ;
+; N/A                                     ; 209.86 MHz ( period = 4.765 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now4ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.551 ns                ;
+; N/A                                     ; 209.95 MHz ( period = 4.763 ns )                    ; part2d:p2|seqdet.start        ; part2d:p2|seqdet.now1ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.549 ns                ;
+; N/A                                     ; 210.08 MHz ( period = 4.760 ns )                    ; part1:p1|key                  ; num[3]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.547 ns                ;
+; N/A                                     ; 210.08 MHz ( period = 4.760 ns )                    ; part1:p1|keycode[1]           ; num[3]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.548 ns                ;
+; N/A                                     ; 210.08 MHz ( period = 4.760 ns )                    ; part1:p1|key                  ; num[2]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.547 ns                ;
+; N/A                                     ; 210.08 MHz ( period = 4.760 ns )                    ; part1:p1|keycode[1]           ; num[2]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.548 ns                ;
+; N/A                                     ; 210.44 MHz ( period = 4.752 ns )                    ; part1:p1|colq[0]              ; part1:p1|curr_st.check1       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.162 ns                ;
+; N/A                                     ; 210.44 MHz ( period = 4.752 ns )                    ; LCD_int_i5:lcd|counter[1]     ; LCD_int_i5:lcd|add[4]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.536 ns                ;
+; N/A                                     ; 210.88 MHz ( period = 4.742 ns )                    ; LCD_int_i5:lcd|counter[3]     ; LCD_int_i5:lcd|add[4]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.526 ns                ;
+; N/A                                     ; 211.01 MHz ( period = 4.739 ns )                    ; part2d:p2|code2[1]            ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.523 ns                ;
+; N/A                                     ; 211.15 MHz ( period = 4.736 ns )                    ; part2d:p2|code2[1]            ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.520 ns                ;
+; N/A                                     ; 211.64 MHz ( period = 4.725 ns )                    ; LCD_int_i5:lcd|counter[2]     ; LCD_int_i5:lcd|add[5]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.505 ns                ;
+; N/A                                     ; 211.69 MHz ( period = 4.724 ns )                    ; part1:p1|key                  ; num[0]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.511 ns                ;
+; N/A                                     ; 211.69 MHz ( period = 4.724 ns )                    ; part1:p1|keycode[1]           ; num[0]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.512 ns                ;
+; N/A                                     ; 211.69 MHz ( period = 4.724 ns )                    ; part1:p1|key                  ; num[12]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.511 ns                ;
+; N/A                                     ; 211.69 MHz ( period = 4.724 ns )                    ; part1:p1|keycode[1]           ; num[12]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.512 ns                ;
+; N/A                                     ; 211.73 MHz ( period = 4.723 ns )                    ; part2d:p2|seqdet.now4ko       ; part2d:p2|errcnt.err0         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.508 ns                ;
+; N/A                                     ; 212.04 MHz ( period = 4.716 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now1ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.502 ns                ;
+; N/A                                     ; 212.18 MHz ( period = 4.713 ns )                    ; part2d:p2|code1[0]            ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.499 ns                ;
+; N/A                                     ; 212.27 MHz ( period = 4.711 ns )                    ; part2d:p2|seqdet.config2      ; part2d:p2|seqdet.config_start ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.498 ns                ;
+; N/A                                     ; 212.31 MHz ( period = 4.710 ns )                    ; part2d:p2|seqdet.config2      ; part2d:p2|seqdet.waiting      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.497 ns                ;
+; N/A                                     ; 212.31 MHz ( period = 4.710 ns )                    ; part2d:p2|seqdet.config2      ; part2d:p2|seqdet.config1      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.497 ns                ;
+; N/A                                     ; 212.31 MHz ( period = 4.710 ns )                    ; part2d:p2|code1[0]            ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.496 ns                ;
+; N/A                                     ; 212.63 MHz ( period = 4.703 ns )                    ; part2d:p2|good_i              ; shown_msg[0]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.484 ns                ;
+; N/A                                     ; 212.63 MHz ( period = 4.703 ns )                    ; part2d:p2|good_i              ; shown_msg[1]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.484 ns                ;
+; N/A                                     ; 212.63 MHz ( period = 4.703 ns )                    ; part2d:p2|good_i              ; shown_msg[3]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.484 ns                ;
+; N/A                                     ; 212.63 MHz ( period = 4.703 ns )                    ; part2d:p2|good_i              ; shown_msg[2]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.484 ns                ;
+; N/A                                     ; 212.68 MHz ( period = 4.702 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now3ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.488 ns                ;
+; N/A                                     ; 212.77 MHz ( period = 4.700 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now2ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.486 ns                ;
+; N/A                                     ; 212.81 MHz ( period = 4.699 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now4ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.485 ns                ;
+; N/A                                     ; 212.86 MHz ( period = 4.698 ns )                    ; LCD_int_i5:lcd|counter[1]     ; LCD_int_i5:lcd|add[5]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.478 ns                ;
+; N/A                                     ; 213.04 MHz ( period = 4.694 ns )                    ; part1:p1|colq[2]              ; part1:p1|curr_st.check1       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 2.133 ns                ;
+; N/A                                     ; 213.31 MHz ( period = 4.688 ns )                    ; LCD_int_i5:lcd|counter[3]     ; LCD_int_i5:lcd|add[5]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.468 ns                ;
+; N/A                                     ; 213.72 MHz ( period = 4.679 ns )                    ; part1:p1|keycode[1]           ; ndig[2]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.467 ns                ;
+; N/A                                     ; 214.09 MHz ( period = 4.671 ns )                    ; part2d:p2|seqdet.now2ok       ; part2d:p2|seqdet.now1ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.457 ns                ;
+; N/A                                     ; 214.36 MHz ( period = 4.665 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now1ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.451 ns                ;
+; N/A                                     ; 214.82 MHz ( period = 4.655 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now1ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.441 ns                ;
+; N/A                                     ; 215.01 MHz ( period = 4.651 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now3ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.437 ns                ;
+; N/A                                     ; 215.10 MHz ( period = 4.649 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now2ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.435 ns                ;
+; N/A                                     ; 215.15 MHz ( period = 4.648 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now4ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.434 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[1]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[7]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[6]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[5]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[4]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[11]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[10]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[9]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[8]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[15]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[14]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.24 MHz ( period = 4.646 ns )                    ; part1:p1|keycode[2]           ; num[13]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.432 ns                ;
+; N/A                                     ; 215.33 MHz ( period = 4.644 ns )                    ; LCD_int_i5:lcd|counter[2]     ; LCD_int_i5:lcd|add[6]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.424 ns                ;
+; N/A                                     ; 215.38 MHz ( period = 4.643 ns )                    ; LCD_int_i5:lcd|counter[4]     ; LCD_int_i5:lcd|add[4]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.431 ns                ;
+; N/A                                     ; 215.47 MHz ( period = 4.641 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now3ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.427 ns                ;
+; N/A                                     ; 215.56 MHz ( period = 4.639 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now2ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.425 ns                ;
+; N/A                                     ; 215.61 MHz ( period = 4.638 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now4ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.424 ns                ;
+; N/A                                     ; 215.75 MHz ( period = 4.635 ns )                    ; part1:p1|keycode[3]           ; part2d:p2|seqdet.config_start ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.417 ns                ;
+; N/A                                     ; 215.80 MHz ( period = 4.634 ns )                    ; part1:p1|keycode[3]           ; part2d:p2|seqdet.waiting      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.416 ns                ;
+; N/A                                     ; 215.80 MHz ( period = 4.634 ns )                    ; part1:p1|keycode[3]           ; part2d:p2|seqdet.config1      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.416 ns                ;
+; N/A                                     ; 216.08 MHz ( period = 4.628 ns )                    ; part2d:p2|seqdet.config3      ; shown_msg[0]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.415 ns                ;
+; N/A                                     ; 216.08 MHz ( period = 4.628 ns )                    ; part2d:p2|seqdet.config3      ; shown_msg[1]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.415 ns                ;
+; N/A                                     ; 216.08 MHz ( period = 4.628 ns )                    ; part2d:p2|seqdet.config3      ; shown_msg[3]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.415 ns                ;
+; N/A                                     ; 216.08 MHz ( period = 4.628 ns )                    ; part2d:p2|seqdet.config3      ; shown_msg[2]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.415 ns                ;
+; N/A                                     ; 216.31 MHz ( period = 4.623 ns )                    ; part2d:p2|seqdet.config1      ; shown_msg[0]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.409 ns                ;
+; N/A                                     ; 216.31 MHz ( period = 4.623 ns )                    ; part2d:p2|seqdet.config1      ; shown_msg[1]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.409 ns                ;
+; N/A                                     ; 216.31 MHz ( period = 4.623 ns )                    ; part2d:p2|seqdet.config1      ; shown_msg[3]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.409 ns                ;
+; N/A                                     ; 216.31 MHz ( period = 4.623 ns )                    ; part2d:p2|seqdet.config1      ; shown_msg[2]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.409 ns                ;
+; N/A                                     ; 216.45 MHz ( period = 4.620 ns )                    ; part2d:p2|seqdet.now1ok       ; part2d:p2|seqdet.now1ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.406 ns                ;
+; N/A                                     ; 216.59 MHz ( period = 4.617 ns )                    ; part2d:p2|code1[2]            ; part2d:p2|seqdet.now4ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.403 ns                ;
+; N/A                                     ; 216.59 MHz ( period = 4.617 ns )                    ; LCD_int_i5:lcd|counter[1]     ; LCD_int_i5:lcd|add[6]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.397 ns                ;
+; N/A                                     ; 216.64 MHz ( period = 4.616 ns )                    ; part2d:p2|code1[3]            ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.402 ns                ;
+; N/A                                     ; 216.78 MHz ( period = 4.613 ns )                    ; part2d:p2|code1[3]            ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.399 ns                ;
+; N/A                                     ; 216.92 MHz ( period = 4.610 ns )                    ; part2d:p2|seqdet.now2ko       ; part2d:p2|seqdet.now1ok       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.396 ns                ;
+; N/A                                     ; 217.06 MHz ( period = 4.607 ns )                    ; LCD_int_i5:lcd|counter[3]     ; LCD_int_i5:lcd|add[6]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.387 ns                ;
+; N/A                                     ; 217.68 MHz ( period = 4.594 ns )                    ; part1:p1|keycode[3]           ; part2d:p2|seqdet.now3ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.379 ns                ;
+; N/A                                     ; 217.82 MHz ( period = 4.591 ns )                    ; part1:p1|keycode[3]           ; part2d:p2|seqdet.now2ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.376 ns                ;
+; N/A                                     ; 217.91 MHz ( period = 4.589 ns )                    ; LCD_int_i5:lcd|counter[4]     ; LCD_int_i5:lcd|add[5]         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.373 ns                ;
+; N/A                                     ; 218.05 MHz ( period = 4.586 ns )                    ; part1:p1|key                  ; part2d:p2|seqdet.config_start ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.368 ns                ;
+; N/A                                     ; 218.10 MHz ( period = 4.585 ns )                    ; part1:p1|key                  ; part2d:p2|seqdet.waiting      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.367 ns                ;
+; N/A                                     ; 218.10 MHz ( period = 4.585 ns )                    ; part1:p1|key                  ; part2d:p2|seqdet.config1      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.367 ns                ;
+; N/A                                     ; 218.20 MHz ( period = 4.583 ns )                    ; part1:p1|keycode[0]           ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.369 ns                ;
+; N/A                                     ; 219.25 MHz ( period = 4.561 ns )                    ; part1:p1|keycode[3]           ; part2d:p2|errcnt.err0         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.345 ns                ;
+; N/A                                     ; 219.39 MHz ( period = 4.558 ns )                    ; part2d:p2|code3[2]            ; part2d:p2|seqdet.now4ko       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.342 ns                ;
+; N/A                                     ; 219.54 MHz ( period = 4.555 ns )                    ; part2d:p2|errcnt.err3         ; shown_msg[0]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.339 ns                ;
+; N/A                                     ; 219.54 MHz ( period = 4.555 ns )                    ; part2d:p2|errcnt.err3         ; shown_msg[1]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.339 ns                ;
+; N/A                                     ; 219.54 MHz ( period = 4.555 ns )                    ; part2d:p2|errcnt.err3         ; shown_msg[3]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.339 ns                ;
+; N/A                                     ; 219.54 MHz ( period = 4.555 ns )                    ; part2d:p2|errcnt.err3         ; shown_msg[2]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.339 ns                ;
+; N/A                                     ; 220.02 MHz ( period = 4.545 ns )                    ; part1:p1|keycode[3]           ; ndig[0]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.332 ns                ;
+; N/A                                     ; 220.07 MHz ( period = 4.544 ns )                    ; part1:p1|keycode[3]           ; ndig[1]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.331 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[1]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[1]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[7]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[7]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[6]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[6]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[5]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[5]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[4]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[4]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[11]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[11]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[10]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[10]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[9]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[9]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[8]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[8]                        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[15]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[15]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[14]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[14]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|key                  ; num[13]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.321 ns                ;
+; N/A                                     ; 220.51 MHz ( period = 4.535 ns )                    ; part1:p1|keycode[1]           ; num[13]                       ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.322 ns                ;
+; N/A                                     ; 221.04 MHz ( period = 4.524 ns )                    ; part2d:p2|seqdet.config4      ; shown_msg[0]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.311 ns                ;
+; N/A                                     ; 221.04 MHz ( period = 4.524 ns )                    ; part2d:p2|seqdet.config4      ; shown_msg[1]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.311 ns                ;
+; N/A                                     ; 221.04 MHz ( period = 4.524 ns )                    ; part2d:p2|seqdet.config4      ; shown_msg[3]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.311 ns                ;
+; N/A                                     ; 221.04 MHz ( period = 4.524 ns )                    ; part2d:p2|seqdet.config4      ; shown_msg[2]                  ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.311 ns                ;
+; N/A                                     ; 221.14 MHz ( period = 4.522 ns )                    ; part2d:p2|trick_i             ; part2d:p2|seqdet.start        ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.309 ns                ;
+; N/A                                     ; 221.29 MHz ( period = 4.519 ns )                    ; bcnt[24]                      ; bcnt[21]                      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.304 ns                ;
+; N/A                                     ; 221.39 MHz ( period = 4.517 ns )                    ; part2d:p2|seqdet.now4ko       ; part2d:p2|errcnt.err1         ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.302 ns                ;
+; N/A                                     ; 221.43 MHz ( period = 4.516 ns )                    ; part1:p1|keycode[2]           ; part2d:p2|seqdet.config_start ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.298 ns                ;
+; N/A                                     ; 221.48 MHz ( period = 4.515 ns )                    ; part1:p1|keycode[2]           ; part2d:p2|seqdet.waiting      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.297 ns                ;
+; N/A                                     ; 221.48 MHz ( period = 4.515 ns )                    ; part1:p1|keycode[2]           ; part2d:p2|seqdet.config1      ; OSC_50     ; OSC_50   ; None                        ; None                      ; 4.297 ns                ;
+; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;                               ;                               ;            ;          ;                             ;                           ;                         ;
++-----------------------------------------+-----------------------------------------------------+-------------------------------+-------------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+
+
++--------------------------------------------------------------------------------------------+
+; tsu                                                                                        ;
++-------+--------------+------------+-------------+-------------------------------+----------+
+; Slack ; Required tsu ; Actual tsu ; From        ; To                            ; To Clock ;
++-------+--------------+------------+-------------+-------------------------------+----------+
+; N/A   ; None         ; 4.301 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[3]         ; OSC_50   ;
+; N/A   ; None         ; 4.294 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[0]         ; OSC_50   ;
+; N/A   ; None         ; 4.294 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[1]         ; OSC_50   ;
+; N/A   ; None         ; 4.075 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[2]         ; OSC_50   ;
+; N/A   ; None         ; 3.990 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[3]         ; OSC_50   ;
+; N/A   ; None         ; 3.983 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[0]         ; OSC_50   ;
+; N/A   ; None         ; 3.983 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[1]         ; OSC_50   ;
+; N/A   ; None         ; 3.764 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[2]         ; OSC_50   ;
+; N/A   ; None         ; 3.405 ns   ; KEY[0]      ; LCD_int_i5:lcd|counter[0]     ; OSC_50   ;
+; N/A   ; None         ; 3.405 ns   ; KEY[0]      ; LCD_int_i5:lcd|counter[2]     ; OSC_50   ;
+; N/A   ; None         ; 3.405 ns   ; KEY[0]      ; LCD_int_i5:lcd|counter[1]     ; OSC_50   ;
+; N/A   ; None         ; 3.405 ns   ; KEY[0]      ; LCD_int_i5:lcd|counter[3]     ; OSC_50   ;
+; N/A   ; None         ; 3.094 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[0]     ; OSC_50   ;
+; N/A   ; None         ; 3.094 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[2]     ; OSC_50   ;
+; N/A   ; None         ; 3.094 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[1]     ; OSC_50   ;
+; N/A   ; None         ; 3.094 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[3]     ; OSC_50   ;
+; N/A   ; None         ; 3.035 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[4]         ; OSC_50   ;
+; N/A   ; None         ; 2.986 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.waiting ; OSC_50   ;
+; N/A   ; None         ; 2.894 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[4]         ; OSC_50   ;
+; N/A   ; None         ; 2.870 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[5]         ; OSC_50   ;
+; N/A   ; None         ; 2.754 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[6]         ; OSC_50   ;
+; N/A   ; None         ; 2.557 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[7]         ; OSC_50   ;
+; N/A   ; None         ; 2.550 ns   ; KEY[0]      ; LCD_int_i5:lcd|counter[4]     ; OSC_50   ;
+; N/A   ; None         ; 2.529 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[4]     ; OSC_50   ;
+; N/A   ; None         ; 2.273 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|add[7]         ; OSC_50   ;
+; N/A   ; None         ; 2.196 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.read1   ; OSC_50   ;
+; N/A   ; None         ; 2.173 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.read2   ; OSC_50   ;
+; N/A   ; None         ; 2.030 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[5]         ; OSC_50   ;
+; N/A   ; None         ; 2.030 ns   ; KEY[0]      ; LCD_int_i5:lcd|add[6]         ; OSC_50   ;
+; N/A   ; None         ; 1.926 ns   ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.char1   ; OSC_50   ;
+; N/A   ; None         ; 1.190 ns   ; COL[3]      ; part1:p1|colq[3]              ; OSC_50   ;
+; N/A   ; None         ; 1.186 ns   ; COL[1]      ; part1:p1|colq[1]              ; OSC_50   ;
+; N/A   ; None         ; 1.179 ns   ; COL[2]      ; part1:p1|colq[2]              ; OSC_50   ;
+; N/A   ; None         ; 1.159 ns   ; COL[0]      ; part1:p1|colq[0]              ; OSC_50   ;
++-------+--------------+------------+-------------+-------------------------------+----------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; tco                                                                                                                                                                   ;
++-----------------------------------------+-----------------------------------------------------+------------+-------------------------------+-------------+------------+
+; Slack                                   ; Required tco                                        ; Actual tco ; From                          ; To          ; From Clock ;
++-----------------------------------------+-----------------------------------------------------+------------+-------------------------------+-------------+------------+
+; N/A                                     ; None                                                ; 19.493 ns  ; LCD_int_i5:lcd|add[4]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 19.142 ns  ; LCD_int_i5:lcd|add[0]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 18.836 ns  ; LCD_int_i5:lcd|add[1]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 18.604 ns  ; LCD_int_i5:lcd|add[2]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.947 ns  ; LCD_int_i5:lcd|add[6]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.773 ns  ; LCD_int_i5:lcd|add[5]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.728 ns  ; LCD_int_i5:lcd|add[5]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.707 ns  ; LCD_int_i5:lcd|add[4]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.646 ns  ; LCD_int_i5:lcd|add[3]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.419 ns  ; LCD_int_i5:lcd|add[0]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.357 ns  ; LCD_int_i5:lcd|add[0]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.347 ns  ; LCD_int_i5:lcd|add[1]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.310 ns  ; LCD_int_i5:lcd|add[4]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.167 ns  ; LCD_int_i5:lcd|add[3]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 17.128 ns  ; LCD_int_i5:lcd|add[6]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.891 ns  ; LCD_int_i5:lcd|add[1]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.818 ns  ; LCD_int_i5:lcd|add[6]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.417 ns  ; LCD_int_i5:lcd|add[0]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.406 ns  ; LCD_int_i5:lcd|add[1]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.368 ns  ; LCD_int_i5:lcd|add[6]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.339 ns  ; LCD_int_i5:lcd|add[4]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.092 ns  ; LCD_int_i5:lcd|add[1]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.077 ns  ; LCD_int_i5:lcd|add[2]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 16.007 ns  ; LCD_int_i5:lcd|lcd_st.mode2   ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.912 ns  ; LCD_int_i5:lcd|add[5]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.902 ns  ; LCD_int_i5:lcd|add[5]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.882 ns  ; LCD_int_i5:lcd|add[0]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.875 ns  ; LCD_int_i5:lcd|add[7]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.833 ns  ; LCD_int_i5:lcd|add[0]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.797 ns  ; LCD_int_i5:lcd|lcd_st.onoff2  ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.725 ns  ; LCD_int_i5:lcd|add[1]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.702 ns  ; LCD_int_i5:lcd|add[0]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.696 ns  ; LCD_int_i5:lcd|add[6]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.607 ns  ; LCD_int_i5:lcd|add[4]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.573 ns  ; LCD_int_i5:lcd|add[3]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.569 ns  ; part2d:p2|trick_i             ; HEX0[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.554 ns  ; LCD_int_i5:lcd|lcd_st.onoff1  ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.552 ns  ; part2d:p2|trick_i             ; HEX0[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.534 ns  ; LCD_int_i5:lcd|add[6]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.500 ns  ; LCD_int_i5:lcd|add[4]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.477 ns  ; LCD_int_i5:lcd|add[2]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.436 ns  ; LCD_int_i5:lcd|add[5]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.433 ns  ; part2d:p2|trick_i             ; HEX0[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.399 ns  ; LCD_int_i5:lcd|lcd_st.mode1   ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.362 ns  ; LCD_int_i5:lcd|add[2]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.311 ns  ; LCD_int_i5:lcd|add[7]         ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.258 ns  ; LCD_int_i5:lcd|add[4]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.225 ns  ; part2d:p2|trick_i             ; HEX0[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.192 ns  ; LCD_int_i5:lcd|add[5]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.158 ns  ; LCD_int_i5:lcd|lcd_st.char1   ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.124 ns  ; LCD_int_i5:lcd|add[3]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.116 ns  ; LCD_int_i5:lcd|lcd_st.mode2   ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 15.066 ns  ; LCD_int_i5:lcd|add[2]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.947 ns  ; LCD_int_i5:lcd|add[6]         ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.932 ns  ; LCD_int_i5:lcd|add[3]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.906 ns  ; LCD_int_i5:lcd|lcd_st.onoff2  ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.887 ns  ; LCD_int_i5:lcd|add[7]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.855 ns  ; LCD_int_i5:lcd|add[2]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.835 ns  ; LCD_int_i5:lcd|add[7]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.821 ns  ; LCD_int_i5:lcd|add[7]         ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.820 ns  ; part2d:p2|trick_i             ; HEX0[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.770 ns  ; LCD_int_i5:lcd|lcd_st.waiting ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.740 ns  ; part2d:p2|trick_i             ; HEX1[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.707 ns  ; LCD_int_i5:lcd|add[5]         ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.664 ns  ; LCD_int_i5:lcd|lcd_st.delay   ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.663 ns  ; LCD_int_i5:lcd|lcd_st.onoff1  ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.641 ns  ; LCD_int_i5:lcd|add[2]         ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.580 ns  ; LCD_int_i5:lcd|add[1]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.561 ns  ; LCD_int_i5:lcd|lcd_st.set1    ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.530 ns  ; part2d:p2|trick_i             ; HEX2[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.508 ns  ; LCD_int_i5:lcd|lcd_st.mode1   ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.425 ns  ; part2d:p2|trick_i             ; HEX0[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.400 ns  ; part2d:p2|trick_i             ; HEX0[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.391 ns  ; LCD_int_i5:lcd|lcd_st.onoff2  ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.378 ns  ; part2d:p2|trick_i             ; HEX1[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.375 ns  ; part2d:p2|trick_i             ; HEX1[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.373 ns  ; part2d:p2|trick_i             ; HEX1[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.372 ns  ; part2d:p2|trick_i             ; HEX1[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.349 ns  ; part2d:p2|trick_i             ; HEX1[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.321 ns  ; LCD_int_i5:lcd|lcd_st.waiting ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.308 ns  ; LCD_int_i5:lcd|lcd_st.char2   ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.285 ns  ; num[2]                        ; HEX0[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.268 ns  ; num[2]                        ; HEX0[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.264 ns  ; LCD_int_i5:lcd|add[7]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.250 ns  ; LCD_int_i5:lcd|lcd_st.set1    ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.232 ns  ; part2d:p2|trick_i             ; HEX2[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.231 ns  ; part2d:p2|trick_i             ; HEX2[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.215 ns  ; LCD_int_i5:lcd|lcd_st.delay   ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.208 ns  ; part2d:p2|trick_i             ; HEX2[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.190 ns  ; part2d:p2|trick_i             ; HEX1[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.182 ns  ; LCD_int_i5:lcd|lcd_st.clear1  ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.159 ns  ; LCD_int_i5:lcd|lcd_st.set2    ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.149 ns  ; part2d:p2|trick_i             ; HEX2[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.149 ns  ; num[2]                        ; HEX0[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.121 ns  ; num[10]                       ; HEX2[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.073 ns  ; LCD_int_i5:lcd|lcd_st.read2   ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.070 ns  ; LCD_int_i5:lcd|lcd_st.set2    ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 14.006 ns  ; LCD_int_i5:lcd|lcd_st.set1    ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.999 ns  ; part2d:p2|trick_i             ; HEX2[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.973 ns  ; part2d:p2|trick_i             ; HEX2[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.969 ns  ; LCD_int_i5:lcd|lcd_st.read1   ; LCD_DATA[6] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.953 ns  ; LCD_int_i5:lcd|lcd_st.onoff1  ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.941 ns  ; num[2]                        ; HEX0[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.879 ns  ; LCD_int_i5:lcd|lcd_st.waiting ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.823 ns  ; num[10]                       ; HEX2[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.822 ns  ; num[10]                       ; HEX2[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.799 ns  ; num[10]                       ; HEX2[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.773 ns  ; LCD_int_i5:lcd|lcd_st.delay   ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.767 ns  ; LCD_int_i5:lcd|lcd_st.clear2  ; LCD_DATA[4] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.740 ns  ; num[10]                       ; HEX2[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.729 ns  ; LCD_int_i5:lcd|lcd_st.char1   ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.698 ns  ; part2d:p2|code4[2]            ; HEX0[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.681 ns  ; part2d:p2|code4[2]            ; HEX0[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.627 ns  ; LCD_int_i5:lcd|add[3]         ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.604 ns  ; LCD_int_i5:lcd|lcd_st.set2    ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.590 ns  ; num[10]                       ; HEX2[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.580 ns  ; part2d:p2|code3[2]            ; HEX1[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.564 ns  ; num[10]                       ; HEX2[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.562 ns  ; part2d:p2|code4[2]            ; HEX0[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.536 ns  ; num[2]                        ; HEX0[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.453 ns  ; num[15]                       ; HEX3[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.443 ns  ; num[15]                       ; HEX3[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.441 ns  ; num[15]                       ; HEX3[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.440 ns  ; LCD_int_i5:lcd|lcd_st.clear1  ; LCD_EN      ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.434 ns  ; LCD_int_i5:lcd|lcd_st.char1   ; LCD_DATA[2] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.426 ns  ; LCD_int_i5:lcd|lcd_st.set1    ; LCD_EN      ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.403 ns  ; num[15]                       ; HEX3[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.403 ns  ; num[15]                       ; HEX3[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.374 ns  ; part2d:p2|code4[3]            ; HEX0[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.356 ns  ; part2d:p2|code4[3]            ; HEX0[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.354 ns  ; part2d:p2|code4[2]            ; HEX0[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.353 ns  ; LCD_int_i5:lcd|add[3]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.334 ns  ; LCD_int_i5:lcd|lcd_st.onoff1  ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.315 ns  ; num[13]                       ; HEX3[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.314 ns  ; num[7]                        ; HEX1[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.312 ns  ; num[13]                       ; HEX3[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.307 ns  ; num[13]                       ; HEX3[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.297 ns  ; num[12]                       ; HEX3[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.297 ns  ; num[12]                       ; HEX3[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.294 ns  ; num[12]                       ; HEX3[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.291 ns  ; LCD_int_i5:lcd|lcd_st.clear1  ; LCD_DATA[5] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.287 ns  ; num[7]                        ; HEX1[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.285 ns  ; num[7]                        ; HEX1[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.283 ns  ; num[7]                        ; HEX1[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.273 ns  ; num[7]                        ; HEX1[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.272 ns  ; num[13]                       ; HEX3[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.270 ns  ; num[13]                       ; HEX3[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.257 ns  ; num[12]                       ; HEX3[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.256 ns  ; num[7]                        ; HEX1[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.242 ns  ; part2d:p2|trick_i             ; HEX3[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.242 ns  ; num[12]                       ; HEX3[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.240 ns  ; num[6]                        ; HEX1[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.239 ns  ; part2d:p2|trick_i             ; HEX3[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.234 ns  ; part2d:p2|trick_i             ; HEX3[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.234 ns  ; part2d:p2|code4[3]            ; HEX0[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.230 ns  ; num[0]                        ; HEX0[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.214 ns  ; num[0]                        ; HEX0[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.213 ns  ; part2d:p2|code3[2]            ; HEX1[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.207 ns  ; part2d:p2|code3[2]            ; HEX1[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.206 ns  ; part2d:p2|code3[2]            ; HEX1[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.202 ns  ; part2d:p2|code3[2]            ; HEX1[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.199 ns  ; part2d:p2|trick_i             ; HEX3[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.197 ns  ; part2d:p2|trick_i             ; HEX3[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.193 ns  ; part2d:p2|code3[0]            ; HEX1[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.177 ns  ; part2d:p2|code3[2]            ; HEX1[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.176 ns  ; part2d:p2|code3[3]            ; HEX1[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.170 ns  ; LCD_int_i5:lcd|lcd_st.clear1  ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.168 ns  ; LCD_int_i5:lcd|lcd_st.read2   ; LCD_DATA[7] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.154 ns  ; LCD_int_i5:lcd|lcd_st.read2   ; LCD_RW      ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.149 ns  ; part2d:p2|code3[3]            ; HEX1[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.147 ns  ; part2d:p2|code3[3]            ; HEX1[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.145 ns  ; part2d:p2|code3[3]            ; HEX1[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.144 ns  ; num[15]                       ; HEX3[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.143 ns  ; num[15]                       ; HEX3[5]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.141 ns  ; num[2]                        ; HEX0[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.135 ns  ; part2d:p2|code3[3]            ; HEX1[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.127 ns  ; LCD_int_i5:lcd|lcd_st.mode1   ; LCD_EN      ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.123 ns  ; num[11]                       ; HEX2[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.118 ns  ; part2d:p2|code3[3]            ; HEX1[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.116 ns  ; LCD_int_i5:lcd|lcd_st.read2   ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.116 ns  ; LCD_int_i5:lcd|lcd_st.read2   ; LCD_DATA[0] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.116 ns  ; num[2]                        ; HEX0[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.100 ns  ; num[9]                        ; HEX2[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.097 ns  ; part2d:p2|code4[0]            ; HEX0[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.093 ns  ; LCD_int_i5:lcd|add[7]         ; LCD_DATA[1] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.091 ns  ; num[0]                        ; HEX0[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.081 ns  ; part2d:p2|code1[1]            ; HEX3[2]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.081 ns  ; part2d:p2|code4[0]            ; HEX0[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.078 ns  ; part2d:p2|code1[1]            ; HEX3[3]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.073 ns  ; part2d:p2|code1[1]            ; HEX3[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.067 ns  ; num[3]                        ; HEX0[4]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.049 ns  ; num[3]                        ; HEX0[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.048 ns  ; LCD_int_i5:lcd|lcd_st.read1   ; LCD_DATA[7] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.038 ns  ; part2d:p2|code1[1]            ; HEX3[0]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.036 ns  ; part2d:p2|code1[1]            ; HEX3[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.034 ns  ; LCD_int_i5:lcd|lcd_st.read1   ; LCD_RW      ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.029 ns  ; part2d:p2|code4[3]            ; HEX0[6]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.028 ns  ; part2d:p2|code3[2]            ; HEX1[1]     ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.014 ns  ; LCD_int_i5:lcd|lcd_st.read2   ; LCD_DATA[3] ; OSC_50     ;
+; N/A                                     ; None                                                ; 13.014 ns  ; LCD_int_i5:lcd|lcd_st.read2   ; LCD_DATA[2] ; OSC_50     ;
+; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;            ;                               ;             ;            ;
++-----------------------------------------+-----------------------------------------------------+------------+-------------------------------+-------------+------------+
+
+
++--------------------------------------------------------------------------------------------------+
+; th                                                                                               ;
++---------------+-------------+-----------+-------------+-------------------------------+----------+
+; Minimum Slack ; Required th ; Actual th ; From        ; To                            ; To Clock ;
++---------------+-------------+-----------+-------------+-------------------------------+----------+
+; N/A           ; None        ; -0.929 ns ; COL[0]      ; part1:p1|colq[0]              ; OSC_50   ;
+; N/A           ; None        ; -0.949 ns ; COL[2]      ; part1:p1|colq[2]              ; OSC_50   ;
+; N/A           ; None        ; -0.956 ns ; COL[1]      ; part1:p1|colq[1]              ; OSC_50   ;
+; N/A           ; None        ; -0.960 ns ; COL[3]      ; part1:p1|colq[3]              ; OSC_50   ;
+; N/A           ; None        ; -1.696 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.char1   ; OSC_50   ;
+; N/A           ; None        ; -1.800 ns ; KEY[0]      ; LCD_int_i5:lcd|add[5]         ; OSC_50   ;
+; N/A           ; None        ; -1.800 ns ; KEY[0]      ; LCD_int_i5:lcd|add[6]         ; OSC_50   ;
+; N/A           ; None        ; -1.943 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.read2   ; OSC_50   ;
+; N/A           ; None        ; -1.966 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.read1   ; OSC_50   ;
+; N/A           ; None        ; -2.043 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[7]         ; OSC_50   ;
+; N/A           ; None        ; -2.299 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[4]     ; OSC_50   ;
+; N/A           ; None        ; -2.320 ns ; KEY[0]      ; LCD_int_i5:lcd|counter[4]     ; OSC_50   ;
+; N/A           ; None        ; -2.327 ns ; KEY[0]      ; LCD_int_i5:lcd|add[7]         ; OSC_50   ;
+; N/A           ; None        ; -2.524 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[6]         ; OSC_50   ;
+; N/A           ; None        ; -2.640 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[5]         ; OSC_50   ;
+; N/A           ; None        ; -2.664 ns ; KEY[0]      ; LCD_int_i5:lcd|add[4]         ; OSC_50   ;
+; N/A           ; None        ; -2.756 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|lcd_st.waiting ; OSC_50   ;
+; N/A           ; None        ; -2.805 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[4]         ; OSC_50   ;
+; N/A           ; None        ; -2.864 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[0]     ; OSC_50   ;
+; N/A           ; None        ; -2.864 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[2]     ; OSC_50   ;
+; N/A           ; None        ; -2.864 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[1]     ; OSC_50   ;
+; N/A           ; None        ; -2.864 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|counter[3]     ; OSC_50   ;
+; N/A           ; None        ; -3.175 ns ; KEY[0]      ; LCD_int_i5:lcd|counter[0]     ; OSC_50   ;
+; N/A           ; None        ; -3.175 ns ; KEY[0]      ; LCD_int_i5:lcd|counter[2]     ; OSC_50   ;
+; N/A           ; None        ; -3.175 ns ; KEY[0]      ; LCD_int_i5:lcd|counter[1]     ; OSC_50   ;
+; N/A           ; None        ; -3.175 ns ; KEY[0]      ; LCD_int_i5:lcd|counter[3]     ; OSC_50   ;
+; N/A           ; None        ; -3.534 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[2]         ; OSC_50   ;
+; N/A           ; None        ; -3.753 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[0]         ; OSC_50   ;
+; N/A           ; None        ; -3.753 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[1]         ; OSC_50   ;
+; N/A           ; None        ; -3.760 ns ; LCD_DATA[7] ; LCD_int_i5:lcd|add[3]         ; OSC_50   ;
+; N/A           ; None        ; -3.845 ns ; KEY[0]      ; LCD_int_i5:lcd|add[2]         ; OSC_50   ;
+; N/A           ; None        ; -4.064 ns ; KEY[0]      ; LCD_int_i5:lcd|add[0]         ; OSC_50   ;
+; N/A           ; None        ; -4.064 ns ; KEY[0]      ; LCD_int_i5:lcd|add[1]         ; OSC_50   ;
+; N/A           ; None        ; -4.071 ns ; KEY[0]      ; LCD_int_i5:lcd|add[3]         ; OSC_50   ;
++---------------+-------------+-----------+-------------+-------------------------------+----------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+    Info: Processing started: Sun Nov 22 15:10:15 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off cdel-module-2 -c keypad_de2_i5 --timing_analysis_only
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "OSC_50" is an undefined clock
+Warning: Found 2 node(s) in clock paths which may be acting as ripple and/or gated clocks -- node(s) analyzed as buffer(s) resulting in clock skew
+    Info: Detected ripple clock "clock_div:cdiv|count[15]" as buffer
+    Info: Detected ripple clock "clock_div:cdiv|count[10]" as buffer
+Info: Clock "OSC_50" has Internal fmax of 165.13 MHz between source register "part1:p1|colq[3]" and destination register "part1:p1|curr_st.wait0" (period= 6.056 ns)
+    Info: + Longest register to register delay is 2.814 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X48_Y21_N23; Fanout = 5; REG Node = 'part1:p1|colq[3]'
+        Info: 2: + IC(0.725 ns) + CELL(0.150 ns) = 0.875 ns; Loc. = LCCOMB_X48_Y21_N28; Fanout = 11; COMB Node = 'part1:p1|kpressed~0'
+        Info: 3: + IC(0.500 ns) + CELL(0.275 ns) = 1.650 ns; Loc. = LCCOMB_X48_Y21_N20; Fanout = 3; COMB Node = 'part1:p1|next_st.check1~2'
+        Info: 4: + IC(0.273 ns) + CELL(0.271 ns) = 2.194 ns; Loc. = LCCOMB_X48_Y21_N4; Fanout = 1; COMB Node = 'part1:p1|next_st.wait0~1'
+        Info: 5: + IC(0.261 ns) + CELL(0.275 ns) = 2.730 ns; Loc. = LCCOMB_X48_Y21_N6; Fanout = 1; COMB Node = 'part1:p1|next_st.wait0~2'
+        Info: 6: + IC(0.000 ns) + CELL(0.084 ns) = 2.814 ns; Loc. = LCFF_X48_Y21_N7; Fanout = 7; REG Node = 'part1:p1|curr_st.wait0'
+        Info: Total cell delay = 1.055 ns ( 37.49 % )
+        Info: Total interconnect delay = 1.759 ns ( 62.51 % )
+    Info: - Smallest clock skew is 0.000 ns
+        Info: + Shortest clock path from clock "OSC_50" to destination register is 5.509 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+            Info: 2: + IC(0.859 ns) + CELL(0.787 ns) = 2.645 ns; Loc. = LCFF_X12_Y18_N21; Fanout = 3; REG Node = 'clock_div:cdiv|count[10]'
+            Info: 3: + IC(1.299 ns) + CELL(0.000 ns) = 3.944 ns; Loc. = CLKCTRL_G0; Fanout = 109; COMB Node = 'CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+            Info: 4: + IC(1.028 ns) + CELL(0.537 ns) = 5.509 ns; Loc. = LCFF_X48_Y21_N7; Fanout = 7; REG Node = 'part1:p1|curr_st.wait0'
+            Info: Total cell delay = 2.323 ns ( 42.17 % )
+            Info: Total interconnect delay = 3.186 ns ( 57.83 % )
+        Info: - Longest clock path from clock "OSC_50" to source register is 5.509 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+            Info: 2: + IC(0.859 ns) + CELL(0.787 ns) = 2.645 ns; Loc. = LCFF_X12_Y18_N21; Fanout = 3; REG Node = 'clock_div:cdiv|count[10]'
+            Info: 3: + IC(1.299 ns) + CELL(0.000 ns) = 3.944 ns; Loc. = CLKCTRL_G0; Fanout = 109; COMB Node = 'CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+            Info: 4: + IC(1.028 ns) + CELL(0.537 ns) = 5.509 ns; Loc. = LCFF_X48_Y21_N23; Fanout = 5; REG Node = 'part1:p1|colq[3]'
+            Info: Total cell delay = 2.323 ns ( 42.17 % )
+            Info: Total interconnect delay = 3.186 ns ( 57.83 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Micro setup delay of destination is -0.036 ns
+    Info: Delay path is controlled by inverted clocks -- if clock duty cycle is 50%, fmax is divided by two
+Info: tsu for register "LCD_int_i5:lcd|add[3]" (data pin = "KEY[0]", clock pin = "OSC_50") is 4.301 ns
+    Info: + Longest pin to register delay is 9.846 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.862 ns) = 0.862 ns; Loc. = PIN_G26; Fanout = 171; PIN Node = 'KEY[0]'
+        Info: 2: + IC(6.383 ns) + CELL(0.420 ns) = 7.665 ns; Loc. = LCCOMB_X37_Y20_N26; Fanout = 2; COMB Node = 'LCD_int_i5:lcd|counter[3]~2'
+        Info: 3: + IC(0.664 ns) + CELL(0.150 ns) = 8.479 ns; Loc. = LCCOMB_X34_Y20_N4; Fanout = 4; COMB Node = 'LCD_int_i5:lcd|add[0]~1'
+        Info: 4: + IC(0.707 ns) + CELL(0.660 ns) = 9.846 ns; Loc. = LCFF_X33_Y21_N17; Fanout = 31; REG Node = 'LCD_int_i5:lcd|add[3]'
+        Info: Total cell delay = 2.092 ns ( 21.25 % )
+        Info: Total interconnect delay = 7.754 ns ( 78.75 % )
+    Info: + Micro setup delay of destination is -0.036 ns
+    Info: - Shortest clock path from clock "OSC_50" to destination register is 5.509 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+        Info: 2: + IC(0.859 ns) + CELL(0.787 ns) = 2.645 ns; Loc. = LCFF_X12_Y18_N31; Fanout = 2; REG Node = 'clock_div:cdiv|count[15]'
+        Info: 3: + IC(1.314 ns) + CELL(0.000 ns) = 3.959 ns; Loc. = CLKCTRL_G1; Fanout = 28; COMB Node = 'CLK_LOCK:clklk2|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+        Info: 4: + IC(1.013 ns) + CELL(0.537 ns) = 5.509 ns; Loc. = LCFF_X33_Y21_N17; Fanout = 31; REG Node = 'LCD_int_i5:lcd|add[3]'
+        Info: Total cell delay = 2.323 ns ( 42.17 % )
+        Info: Total interconnect delay = 3.186 ns ( 57.83 % )
+Info: tco from clock "OSC_50" to destination pin "LCD_DATA[3]" through register "LCD_int_i5:lcd|add[4]" is 19.493 ns
+    Info: + Longest clock path from clock "OSC_50" to source register is 5.516 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+        Info: 2: + IC(0.859 ns) + CELL(0.787 ns) = 2.645 ns; Loc. = LCFF_X12_Y18_N31; Fanout = 2; REG Node = 'clock_div:cdiv|count[15]'
+        Info: 3: + IC(1.314 ns) + CELL(0.000 ns) = 3.959 ns; Loc. = CLKCTRL_G1; Fanout = 28; COMB Node = 'CLK_LOCK:clklk2|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+        Info: 4: + IC(1.020 ns) + CELL(0.537 ns) = 5.516 ns; Loc. = LCFF_X36_Y19_N1; Fanout = 45; REG Node = 'LCD_int_i5:lcd|add[4]'
+        Info: Total cell delay = 2.323 ns ( 42.11 % )
+        Info: Total interconnect delay = 3.193 ns ( 57.89 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Longest register to pin delay is 13.727 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X36_Y19_N1; Fanout = 45; REG Node = 'LCD_int_i5:lcd|add[4]'
+        Info: 2: + IC(1.524 ns) + CELL(0.420 ns) = 1.944 ns; Loc. = LCCOMB_X36_Y21_N14; Fanout = 1; COMB Node = 'LCD_int_i5:lcd|WideOr18~4'
+        Info: 3: + IC(0.253 ns) + CELL(0.420 ns) = 2.617 ns; Loc. = LCCOMB_X36_Y21_N0; Fanout = 1; COMB Node = 'LCD_int_i5:lcd|WideOr18~5'
+        Info: 4: + IC(0.945 ns) + CELL(0.150 ns) = 3.712 ns; Loc. = LCCOMB_X35_Y19_N30; Fanout = 1; COMB Node = 'LCD_int_i5:lcd|WideOr18~7'
+        Info: 5: + IC(1.035 ns) + CELL(0.420 ns) = 5.167 ns; Loc. = LCCOMB_X34_Y20_N28; Fanout = 1; COMB Node = 'LCD_int_i5:lcd|WideOr18~14'
+        Info: 6: + IC(0.254 ns) + CELL(0.420 ns) = 5.841 ns; Loc. = LCCOMB_X34_Y20_N6; Fanout = 1; COMB Node = 'LCD_int_i5:lcd|WideOr18~15'
+        Info: 7: + IC(0.714 ns) + CELL(0.420 ns) = 6.975 ns; Loc. = LCCOMB_X35_Y21_N2; Fanout = 1; COMB Node = 'LCD_int_i5:lcd|Selector24~3'
+        Info: 8: + IC(4.100 ns) + CELL(2.652 ns) = 13.727 ns; Loc. = PIN_H2; Fanout = 0; PIN Node = 'LCD_DATA[3]'
+        Info: Total cell delay = 4.902 ns ( 35.71 % )
+        Info: Total interconnect delay = 8.825 ns ( 64.29 % )
+Info: th for register "part1:p1|colq[0]" (data pin = "COL[0]", clock pin = "OSC_50") is -0.929 ns
+    Info: + Longest clock path from clock "OSC_50" to destination register is 5.509 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'OSC_50'
+        Info: 2: + IC(0.859 ns) + CELL(0.787 ns) = 2.645 ns; Loc. = LCFF_X12_Y18_N21; Fanout = 3; REG Node = 'clock_div:cdiv|count[10]'
+        Info: 3: + IC(1.299 ns) + CELL(0.000 ns) = 3.944 ns; Loc. = CLKCTRL_G0; Fanout = 109; COMB Node = 'CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component|wire_clkctrl1_outclk'
+        Info: 4: + IC(1.028 ns) + CELL(0.537 ns) = 5.509 ns; Loc. = LCFF_X48_Y21_N17; Fanout = 10; REG Node = 'part1:p1|colq[0]'
+        Info: Total cell delay = 2.323 ns ( 42.17 % )
+        Info: Total interconnect delay = 3.186 ns ( 57.83 % )
+    Info: + Micro hold delay of destination is 0.266 ns
+    Info: - Shortest pin to register delay is 6.704 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.832 ns) = 0.832 ns; Loc. = PIN_K22; Fanout = 1; PIN Node = 'COL[0]'
+        Info: 2: + IC(5.506 ns) + CELL(0.366 ns) = 6.704 ns; Loc. = LCFF_X48_Y21_N17; Fanout = 10; REG Node = 'part1:p1|colq[0]'
+        Info: Total cell delay = 1.198 ns ( 17.87 % )
+        Info: Total interconnect delay = 5.506 ns ( 82.13 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 182 megabytes
+    Info: Processing ended: Sun Nov 22 15:10:15 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+
