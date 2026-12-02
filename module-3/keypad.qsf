@@ -50,8 +50,8 @@ set_global_assignment -name VHDL_FILE hex_disps.vhd
 set_global_assignment -name VHDL_FILE LCD_int.vhd
 set_global_assignment -name VHDL_FILE part1.vhd
 set_global_assignment -name VHDL_FILE part2.vhd
-set_global_assignment -name LL_ROOT_REGION ON -entity "cdel-module-2" -section_id "Root Region"
-set_global_assignment -name LL_MEMBER_STATE LOCKED -entity "cdel-module-2" -section_id "Root Region"
+set_global_assignment -name LL_ROOT_REGION ON -entity "cdel-module-3" -section_id "Root Region"
+set_global_assignment -name LL_MEMBER_STATE LOCKED -entity "cdel-module-3" -section_id "Root Region"
 set_global_assignment -name VECTOR_WAVEFORM_FILE "part1-simulation.vwf"
 set_global_assignment -name VECTOR_WAVEFORM_FILE "part1-first-simulation.vwf"
 set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
