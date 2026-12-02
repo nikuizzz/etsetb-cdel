@@ -5,9 +5,9 @@ Timing Analyzer Summary
 Type           : Worst-case tsu
 Slack          : N/A
 Required Time  : None
-Actual Time    : 6.104 ns
+Actual Time    : 4.301 ns
 From           : KEY[0]
-To             : LCD_int_i5:lcd|add[2]
+To             : LCD_int_i5:lcd|add[3]
 From Clock     : --
 To Clock       : OSC_50
 Failed Paths   : 0
@@ -15,9 +15,9 @@ Failed Paths   : 0
 Type           : Worst-case tco
 Slack          : N/A
 Required Time  : None
-Actual Time    : 18.235 ns
-From           : LCD_int_i5:lcd|add[0]
-To             : LCD_DATA[0]
+Actual Time    : 19.493 ns
+From           : LCD_int_i5:lcd|add[4]
+To             : LCD_DATA[3]
 From Clock     : OSC_50
 To Clock       : --
 Failed Paths   : 0
@@ -25,7 +25,7 @@ Failed Paths   : 0
 Type           : Worst-case th
 Slack          : N/A
 Required Time  : None
-Actual Time    : -2.534 ns
+Actual Time    : -0.929 ns
 From           : COL[0]
 To             : part1:p1|colq[0]
 From Clock     : --
@@ -35,9 +35,9 @@ Failed Paths   : 0
 Type           : Clock Setup: 'OSC_50'
 Slack          : N/A
 Required Time  : None
-Actual Time    : 171.29 MHz ( period = 5.838 ns )
-From           : part1:p1|colq[0]
-To             : part1:p1|keycode[2]
+Actual Time    : 165.13 MHz ( period = 6.056 ns )
+From           : part1:p1|colq[3]
+To             : part1:p1|curr_st.wait0
 From Clock     : OSC_50
 To Clock       : OSC_50
 Failed Paths   : 0

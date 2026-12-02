@@ -1,0 +1,740 @@
+Simulator report for sim_i2
+Mon Nov 23 16:11:23 2026
+Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 174.0 us     ;
+; Simulation Netlist Size     ; 414 nodes    ;
+; Simulation Coverage         ;      57.49 % ;
+; Total Number of Transitions ; 4852         ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Cyclone II   ;
++-----------------------------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                      ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Option                                                                                     ; Setting    ; Default Value ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Simulation mode                                                                            ; Functional ; Timing        ;
+; Start time                                                                                 ; 0 ns       ; 0 ns          ;
+; Simulation results format                                                                  ; CVWF       ;               ;
+; Vector input source                                                                        ; sim_i2.vwf ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On         ; On            ;
+; Check outputs                                                                              ; Off        ; Off           ;
+; Report simulation coverage                                                                 ; On         ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On         ; On            ;
+; Display missing 1-value coverage report                                                    ; On         ; On            ;
+; Display missing 0-value coverage report                                                    ; On         ; On            ;
+; Detect setup and hold time violations                                                      ; Off        ; Off           ;
+; Detect glitches                                                                            ; Off        ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off        ; Off           ;
+; Generate Signal Activity File                                                              ; Off        ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off        ; Off           ;
+; Group bus channels in simulation results                                                   ; Off        ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On         ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off        ; Off           ;
+; Overwrite waveform inputs                                                                  ; on         ;               ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; On         ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto       ; Auto          ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      57.49 % ;
+; Total nodes checked                                 ; 414          ;
+; Total output ports checked                          ; 414          ;
+; Total output ports with complete 1/0-value coverage ; 238          ;
+; Total output ports with no 1/0-value coverage       ; 148          ;
+; Total output ports with no 1-value coverage         ; 162          ;
+; Total output ports with no 0-value coverage         ; 162          ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++--------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                        ;
++------------------------+------------------------+------------------+
+; Node Name              ; Output Port Name       ; Output Port Type ;
++------------------------+------------------------+------------------+
+; |part2b|bcdind~0       ; |part2b|bcdind~0       ; out0             ;
+; |part2b|bcdind~1       ; |part2b|bcdind~1       ; out0             ;
+; |part2b|bcdind         ; |part2b|bcdind         ; out0             ;
+; |part2b|astind         ; |part2b|astind         ; out0             ;
+; |part2b|almind         ; |part2b|almind         ; out0             ;
+; |part2b|seqdet~0       ; |part2b|seqdet~0       ; out              ;
+; |part2b|seqdet~1       ; |part2b|seqdet~1       ; out              ;
+; |part2b|seqdet~2       ; |part2b|seqdet~2       ; out              ;
+; |part2b|seqdet~4       ; |part2b|seqdet~4       ; out              ;
+; |part2b|seqdet~6       ; |part2b|seqdet~6       ; out              ;
+; |part2b|seqdet~8       ; |part2b|seqdet~8       ; out              ;
+; |part2b|seqdet~9       ; |part2b|seqdet~9       ; out              ;
+; |part2b|seqdet~10      ; |part2b|seqdet~10      ; out              ;
+; |part2b|seqdet~11      ; |part2b|seqdet~11      ; out              ;
+; |part2b|seqdet~12      ; |part2b|seqdet~12      ; out              ;
+; |part2b|seqdet~13      ; |part2b|seqdet~13      ; out              ;
+; |part2b|seqdet~14      ; |part2b|seqdet~14      ; out              ;
+; |part2b|seqdet~15      ; |part2b|seqdet~15      ; out              ;
+; |part2b|seqdet~16      ; |part2b|seqdet~16      ; out              ;
+; |part2b|seqdet~18      ; |part2b|seqdet~18      ; out              ;
+; |part2b|seqdet~20      ; |part2b|seqdet~20      ; out              ;
+; |part2b|seqdet~21      ; |part2b|seqdet~21      ; out              ;
+; |part2b|seqdet~22      ; |part2b|seqdet~22      ; out              ;
+; |part2b|seqdet~23      ; |part2b|seqdet~23      ; out              ;
+; |part2b|seqdet~24      ; |part2b|seqdet~24      ; out              ;
+; |part2b|seqdet~25      ; |part2b|seqdet~25      ; out              ;
+; |part2b|seqdet~26      ; |part2b|seqdet~26      ; out              ;
+; |part2b|seqdet~27      ; |part2b|seqdet~27      ; out              ;
+; |part2b|seqdet~28      ; |part2b|seqdet~28      ; out              ;
+; |part2b|seqdet~30      ; |part2b|seqdet~30      ; out              ;
+; |part2b|seqdet~32      ; |part2b|seqdet~32      ; out              ;
+; |part2b|seqdet~33      ; |part2b|seqdet~33      ; out              ;
+; |part2b|seqdet~34      ; |part2b|seqdet~34      ; out              ;
+; |part2b|seqdet~35      ; |part2b|seqdet~35      ; out              ;
+; |part2b|seqdet~36      ; |part2b|seqdet~36      ; out              ;
+; |part2b|seqdet~37      ; |part2b|seqdet~37      ; out              ;
+; |part2b|seqdet~38      ; |part2b|seqdet~38      ; out              ;
+; |part2b|seqdet~39      ; |part2b|seqdet~39      ; out              ;
+; |part2b|seqdet~40      ; |part2b|seqdet~40      ; out              ;
+; |part2b|seqdet~42      ; |part2b|seqdet~42      ; out              ;
+; |part2b|seqdet~44      ; |part2b|seqdet~44      ; out              ;
+; |part2b|seqdet~45      ; |part2b|seqdet~45      ; out              ;
+; |part2b|seqdet~46      ; |part2b|seqdet~46      ; out              ;
+; |part2b|seqdet~47      ; |part2b|seqdet~47      ; out              ;
+; |part2b|seqdet~49      ; |part2b|seqdet~49      ; out              ;
+; |part2b|seqdet~50      ; |part2b|seqdet~50      ; out              ;
+; |part2b|seqdet~52      ; |part2b|seqdet~52      ; out              ;
+; |part2b|seqdet~53      ; |part2b|seqdet~53      ; out              ;
+; |part2b|seqdet~54      ; |part2b|seqdet~54      ; out              ;
+; |part2b|seqdet~56      ; |part2b|seqdet~56      ; out              ;
+; |part2b|seqdet~57      ; |part2b|seqdet~57      ; out              ;
+; |part2b|seqdet~58      ; |part2b|seqdet~58      ; out              ;
+; |part2b|seqdet~59      ; |part2b|seqdet~59      ; out              ;
+; |part2b|seqdet~60      ; |part2b|seqdet~60      ; out              ;
+; |part2b|seqdet~62      ; |part2b|seqdet~62      ; out              ;
+; |part2b|seqdet~63      ; |part2b|seqdet~63      ; out              ;
+; |part2b|seqdet~64      ; |part2b|seqdet~64      ; out              ;
+; |part2b|seqdet~66      ; |part2b|seqdet~66      ; out              ;
+; |part2b|seqdet~67      ; |part2b|seqdet~67      ; out              ;
+; |part2b|seqdet~68      ; |part2b|seqdet~68      ; out              ;
+; |part2b|seqdet~69      ; |part2b|seqdet~69      ; out              ;
+; |part2b|seqdet~70      ; |part2b|seqdet~70      ; out              ;
+; |part2b|seqdet~71      ; |part2b|seqdet~71      ; out              ;
+; |part2b|seqdet~72      ; |part2b|seqdet~72      ; out              ;
+; |part2b|seqdet~74      ; |part2b|seqdet~74      ; out              ;
+; |part2b|seqdet~75      ; |part2b|seqdet~75      ; out              ;
+; |part2b|seqdet~76      ; |part2b|seqdet~76      ; out              ;
+; |part2b|seqdet~78      ; |part2b|seqdet~78      ; out              ;
+; |part2b|seqdet~79      ; |part2b|seqdet~79      ; out              ;
+; |part2b|seqdet~80      ; |part2b|seqdet~80      ; out              ;
+; |part2b|seqdet~81      ; |part2b|seqdet~81      ; out              ;
+; |part2b|seqdet~82      ; |part2b|seqdet~82      ; out              ;
+; |part2b|seqdet~83      ; |part2b|seqdet~83      ; out              ;
+; |part2b|seqdet~84      ; |part2b|seqdet~84      ; out              ;
+; |part2b|seqdet~85      ; |part2b|seqdet~85      ; out              ;
+; |part2b|seqdet~86      ; |part2b|seqdet~86      ; out              ;
+; |part2b|seqdet~88      ; |part2b|seqdet~88      ; out              ;
+; |part2b|seqdet~90      ; |part2b|seqdet~90      ; out              ;
+; |part2b|seqdet~91      ; |part2b|seqdet~91      ; out              ;
+; |part2b|seqdet~92      ; |part2b|seqdet~92      ; out              ;
+; |part2b|seqdet~93      ; |part2b|seqdet~93      ; out              ;
+; |part2b|seqdet~94      ; |part2b|seqdet~94      ; out              ;
+; |part2b|seqdet~95      ; |part2b|seqdet~95      ; out              ;
+; |part2b|seqdet~96      ; |part2b|seqdet~96      ; out              ;
+; |part2b|seqdet~97      ; |part2b|seqdet~97      ; out              ;
+; |part2b|seqdet~98      ; |part2b|seqdet~98      ; out              ;
+; |part2b|seqdet~99      ; |part2b|seqdet~99      ; out              ;
+; |part2b|seqdet~100     ; |part2b|seqdet~100     ; out              ;
+; |part2b|seqdet~102     ; |part2b|seqdet~102     ; out              ;
+; |part2b|seqdet~104     ; |part2b|seqdet~104     ; out              ;
+; |part2b|seqdet~106     ; |part2b|seqdet~106     ; out              ;
+; |part2b|seqdet~107     ; |part2b|seqdet~107     ; out              ;
+; |part2b|seqdet~108     ; |part2b|seqdet~108     ; out              ;
+; |part2b|seqdet~109     ; |part2b|seqdet~109     ; out              ;
+; |part2b|seqdet~110     ; |part2b|seqdet~110     ; out              ;
+; |part2b|seqdet~111     ; |part2b|seqdet~111     ; out              ;
+; |part2b|seqdet~112     ; |part2b|seqdet~112     ; out              ;
+; |part2b|seqdet~114     ; |part2b|seqdet~114     ; out              ;
+; |part2b|seqdet~116     ; |part2b|seqdet~116     ; out              ;
+; |part2b|seqdet~118     ; |part2b|seqdet~118     ; out              ;
+; |part2b|seqdet~119     ; |part2b|seqdet~119     ; out              ;
+; |part2b|seqdet~120     ; |part2b|seqdet~120     ; out              ;
+; |part2b|seqdet~121     ; |part2b|seqdet~121     ; out              ;
+; |part2b|seqdet~122     ; |part2b|seqdet~122     ; out              ;
+; |part2b|seqdet~123     ; |part2b|seqdet~123     ; out              ;
+; |part2b|seqdet~124     ; |part2b|seqdet~124     ; out              ;
+; |part2b|seqdet~125     ; |part2b|seqdet~125     ; out              ;
+; |part2b|WideOr0        ; |part2b|WideOr0        ; out0             ;
+; |part2b|seqdet.waiting ; |part2b|seqdet.waiting ; regout           ;
+; |part2b|seqdet.start   ; |part2b|seqdet.start   ; regout           ;
+; |part2b|seqdet.now1ok  ; |part2b|seqdet.now1ok  ; regout           ;
+; |part2b|seqdet.now2ok  ; |part2b|seqdet.now2ok  ; regout           ;
+; |part2b|seqdet.now3ok  ; |part2b|seqdet.now3ok  ; regout           ;
+; |part2b|seqdet.now4ok  ; |part2b|seqdet.now4ok  ; regout           ;
+; |part2b|seqdet.now4ko  ; |part2b|seqdet.now4ko  ; regout           ;
+; |part2b|seqdet.seqok   ; |part2b|seqdet.seqok   ; regout           ;
+; |part2b|seqdet.seqko   ; |part2b|seqdet.seqko   ; regout           ;
+; |part2b|WideNor0       ; |part2b|WideNor0       ; out0             ;
+; |part2b|code[2]        ; |part2b|code[2]        ; out0             ;
+; |part2b|code[1]        ; |part2b|code[1]        ; out0             ;
+; |part2b|bcd_ok         ; |part2b|bcd_ok         ; out0             ;
+; |part2b|bcd_ko         ; |part2b|bcd_ko         ; out0             ;
+; |part2b|detecok        ; |part2b|detecok        ; out0             ;
+; |part2b|detecko        ; |part2b|detecko        ; out0             ;
+; |part2b|errcnt~1       ; |part2b|errcnt~1       ; out              ;
+; |part2b|errcnt~2       ; |part2b|errcnt~2       ; out              ;
+; |part2b|errcnt~5       ; |part2b|errcnt~5       ; out              ;
+; |part2b|errcnt~6       ; |part2b|errcnt~6       ; out              ;
+; |part2b|errcnt~9       ; |part2b|errcnt~9       ; out              ;
+; |part2b|errcnt~10      ; |part2b|errcnt~10      ; out              ;
+; |part2b|errcnt~13      ; |part2b|errcnt~13      ; out              ;
+; |part2b|errcnt~14      ; |part2b|errcnt~14      ; out              ;
+; |part2b|errcnt~16      ; |part2b|errcnt~16      ; out              ;
+; |part2b|errcnt~17      ; |part2b|errcnt~17      ; out              ;
+; |part2b|errcnt~18      ; |part2b|errcnt~18      ; out              ;
+; |part2b|errcnt~19      ; |part2b|errcnt~19      ; out              ;
+; |part2b|good_i         ; |part2b|good_i         ; regout           ;
+; |part2b|errcnt.err1    ; |part2b|errcnt.err1    ; regout           ;
+; |part2b|errcnt.err2    ; |part2b|errcnt.err2    ; regout           ;
+; |part2b|wrong~0        ; |part2b|wrong~0        ; out              ;
+; |part2b|wrong~1        ; |part2b|wrong~1        ; out              ;
+; |part2b|shift~0        ; |part2b|shift~0        ; out0             ;
+; |part2b|shift~1        ; |part2b|shift~1        ; out              ;
+; |part2b|msg~0          ; |part2b|msg~0          ; out0             ;
+; |part2b|msg~1          ; |part2b|msg~1          ; out0             ;
+; |part2b|msg~2          ; |part2b|msg~2          ; out              ;
+; |part2b|msg~3          ; |part2b|msg~3          ; out              ;
+; |part2b|wrong          ; |part2b|wrong          ; regout           ;
+; |part2b|msg~4          ; |part2b|msg~4          ; out0             ;
+; |part2b|msg~5          ; |part2b|msg~5          ; out0             ;
+; |part2b|msg~6          ; |part2b|msg~6          ; out              ;
+; |part2b|msg~7          ; |part2b|msg~7          ; out              ;
+; |part2b|msg~8          ; |part2b|msg~8          ; out              ;
+; |part2b|msg~9          ; |part2b|msg~9          ; out              ;
+; |part2b|msg~10         ; |part2b|msg~10         ; out              ;
+; |part2b|msg~11         ; |part2b|msg~11         ; out              ;
+; |part2b|clk            ; |part2b|clk            ; out              ;
+; |part2b|key            ; |part2b|key            ; out              ;
+; |part2b|keycode[0]     ; |part2b|keycode[0]     ; out              ;
+; |part2b|keycode[1]     ; |part2b|keycode[1]     ; out              ;
+; |part2b|keycode[2]     ; |part2b|keycode[2]     ; out              ;
+; |part2b|keycode[3]     ; |part2b|keycode[3]     ; out              ;
+; |part2b|good           ; |part2b|good           ; pin_out          ;
+; |part2b|shift          ; |part2b|shift          ; pin_out          ;
+; |part2b|msg[0]         ; |part2b|msg[0]         ; pin_out          ;
+; |part2b|msg[1]         ; |part2b|msg[1]         ; pin_out          ;
+; |part2b|msg[2]         ; |part2b|msg[2]         ; pin_out          ;
+; |part2b|errcnt~20      ; |part2b|errcnt~20      ; out0             ;
+; |part2b|seqdet~138     ; |part2b|seqdet~138     ; out0             ;
+; |part2b|errcnt~23      ; |part2b|errcnt~23      ; out0             ;
+; |part2b|errcnt~25      ; |part2b|errcnt~25      ; out0             ;
+; |part2b|errcnt~31      ; |part2b|errcnt~31      ; out0             ;
+; |part2b|seqdet~141     ; |part2b|seqdet~141     ; out0             ;
+; |part2b|code[0]        ; |part2b|code[0]        ; out0             ;
+; |part2b|seqdet~145     ; |part2b|seqdet~145     ; out0             ;
+; |part2b|seqdet~149     ; |part2b|seqdet~149     ; out0             ;
+; |part2b|seqdet~153     ; |part2b|seqdet~153     ; out0             ;
+; |part2b|seqdet~157     ; |part2b|seqdet~157     ; out0             ;
+; |part2b|seqdet~159     ; |part2b|seqdet~159     ; out0             ;
+; |part2b|seqdet~161     ; |part2b|seqdet~161     ; out0             ;
+; |part2b|seqdet~163     ; |part2b|seqdet~163     ; out0             ;
+; |part2b|seqdet~167     ; |part2b|seqdet~167     ; out0             ;
+; |part2b|Selector0~0    ; |part2b|Selector0~0    ; out0             ;
+; |part2b|Selector0~2    ; |part2b|Selector0~2    ; out0             ;
+; |part2b|Selector0~3    ; |part2b|Selector0~3    ; out0             ;
+; |part2b|Selector0~5    ; |part2b|Selector0~5    ; out0             ;
+; |part2b|Selector0~7    ; |part2b|Selector0~7    ; out0             ;
+; |part2b|Selector0~9    ; |part2b|Selector0~9    ; out0             ;
+; |part2b|Selector0~10   ; |part2b|Selector0~10   ; out0             ;
+; |part2b|Selector0~11   ; |part2b|Selector0~11   ; out0             ;
+; |part2b|Selector1~0    ; |part2b|Selector1~0    ; out0             ;
+; |part2b|Selector1~10   ; |part2b|Selector1~10   ; out0             ;
+; |part2b|Selector1~11   ; |part2b|Selector1~11   ; out0             ;
+; |part2b|Selector2~0    ; |part2b|Selector2~0    ; out0             ;
+; |part2b|Selector2~9    ; |part2b|Selector2~9    ; out0             ;
+; |part2b|Selector2~10   ; |part2b|Selector2~10   ; out0             ;
+; |part2b|Selector4~0    ; |part2b|Selector4~0    ; out0             ;
+; |part2b|Selector4~7    ; |part2b|Selector4~7    ; out0             ;
+; |part2b|Selector4~9    ; |part2b|Selector4~9    ; out0             ;
+; |part2b|Selector5~0    ; |part2b|Selector5~0    ; out0             ;
+; |part2b|Selector5~9    ; |part2b|Selector5~9    ; out0             ;
+; |part2b|Selector6~0    ; |part2b|Selector6~0    ; out0             ;
+; |part2b|Selector6~2    ; |part2b|Selector6~2    ; out0             ;
+; |part2b|Selector6~3    ; |part2b|Selector6~3    ; out0             ;
+; |part2b|Selector6~5    ; |part2b|Selector6~5    ; out0             ;
+; |part2b|Selector6~7    ; |part2b|Selector6~7    ; out0             ;
+; |part2b|Selector7~0    ; |part2b|Selector7~0    ; out0             ;
+; |part2b|Selector7~7    ; |part2b|Selector7~7    ; out0             ;
+; |part2b|Selector8~0    ; |part2b|Selector8~0    ; out0             ;
+; |part2b|Selector8~3    ; |part2b|Selector8~3    ; out0             ;
+; |part2b|Selector8~5    ; |part2b|Selector8~5    ; out0             ;
+; |part2b|Selector9~0    ; |part2b|Selector9~0    ; out0             ;
+; |part2b|Selector9~2    ; |part2b|Selector9~2    ; out0             ;
+; |part2b|Selector9~5    ; |part2b|Selector9~5    ; out0             ;
+; |part2b|Selector10~0   ; |part2b|Selector10~0   ; out0             ;
+; |part2b|Selector10~3   ; |part2b|Selector10~3   ; out0             ;
+; |part2b|Selector10~11  ; |part2b|Selector10~11  ; out0             ;
+; |part2b|Selector11~0   ; |part2b|Selector11~0   ; out0             ;
+; |part2b|Selector11~2   ; |part2b|Selector11~2   ; out0             ;
+; |part2b|Selector11~11  ; |part2b|Selector11~11  ; out0             ;
+; |part2b|Selector12~0   ; |part2b|Selector12~0   ; out0             ;
+; |part2b|Selector12~1   ; |part2b|Selector12~1   ; out0             ;
+; |part2b|Selector14~0   ; |part2b|Selector14~0   ; out0             ;
+; |part2b|Selector14~2   ; |part2b|Selector14~2   ; out0             ;
+; |part2b|Selector14~3   ; |part2b|Selector14~3   ; out0             ;
+; |part2b|Selector15~0   ; |part2b|Selector15~0   ; out0             ;
+; |part2b|Selector15~1   ; |part2b|Selector15~1   ; out0             ;
+; |part2b|Selector15~2   ; |part2b|Selector15~2   ; out0             ;
+; |part2b|Selector16~0   ; |part2b|Selector16~0   ; out0             ;
+; |part2b|Selector16~1   ; |part2b|Selector16~1   ; out0             ;
+; |part2b|Selector16~2   ; |part2b|Selector16~2   ; out0             ;
+; |part2b|Equal0~0       ; |part2b|Equal0~0       ; out0             ;
+; |part2b|Equal1~0       ; |part2b|Equal1~0       ; out0             ;
+; |part2b|Equal2~0       ; |part2b|Equal2~0       ; out0             ;
+; |part2b|Equal2~1       ; |part2b|Equal2~1       ; out0             ;
+; |part2b|Equal2~2       ; |part2b|Equal2~2       ; out0             ;
+; |part2b|Equal2~3       ; |part2b|Equal2~3       ; out0             ;
+; |part2b|Equal2~4       ; |part2b|Equal2~4       ; out0             ;
++------------------------+------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++------------------------------------------------------------------+
+; Missing 1-Value Coverage                                         ;
++-----------------------+-----------------------+------------------+
+; Node Name             ; Output Port Name      ; Output Port Type ;
++-----------------------+-----------------------+------------------+
+; |part2b|seqdet~3      ; |part2b|seqdet~3      ; out              ;
+; |part2b|seqdet~5      ; |part2b|seqdet~5      ; out              ;
+; |part2b|seqdet~7      ; |part2b|seqdet~7      ; out              ;
+; |part2b|seqdet~17     ; |part2b|seqdet~17     ; out              ;
+; |part2b|seqdet~19     ; |part2b|seqdet~19     ; out              ;
+; |part2b|seqdet~29     ; |part2b|seqdet~29     ; out              ;
+; |part2b|seqdet~31     ; |part2b|seqdet~31     ; out              ;
+; |part2b|seqdet~41     ; |part2b|seqdet~41     ; out              ;
+; |part2b|seqdet~43     ; |part2b|seqdet~43     ; out              ;
+; |part2b|seqdet~48     ; |part2b|seqdet~48     ; out              ;
+; |part2b|seqdet~51     ; |part2b|seqdet~51     ; out              ;
+; |part2b|seqdet~55     ; |part2b|seqdet~55     ; out              ;
+; |part2b|seqdet~61     ; |part2b|seqdet~61     ; out              ;
+; |part2b|seqdet~65     ; |part2b|seqdet~65     ; out              ;
+; |part2b|seqdet~73     ; |part2b|seqdet~73     ; out              ;
+; |part2b|seqdet~77     ; |part2b|seqdet~77     ; out              ;
+; |part2b|seqdet~87     ; |part2b|seqdet~87     ; out              ;
+; |part2b|seqdet~89     ; |part2b|seqdet~89     ; out              ;
+; |part2b|seqdet~101    ; |part2b|seqdet~101    ; out              ;
+; |part2b|seqdet~103    ; |part2b|seqdet~103    ; out              ;
+; |part2b|seqdet~105    ; |part2b|seqdet~105    ; out              ;
+; |part2b|seqdet~113    ; |part2b|seqdet~113    ; out              ;
+; |part2b|seqdet~115    ; |part2b|seqdet~115    ; out              ;
+; |part2b|seqdet~117    ; |part2b|seqdet~117    ; out              ;
+; |part2b|seqdet~126    ; |part2b|seqdet~126    ; out              ;
+; |part2b|seqdet~127    ; |part2b|seqdet~127    ; out              ;
+; |part2b|seqdet~128    ; |part2b|seqdet~128    ; out              ;
+; |part2b|seqdet~129    ; |part2b|seqdet~129    ; out              ;
+; |part2b|seqdet~130    ; |part2b|seqdet~130    ; out              ;
+; |part2b|seqdet~131    ; |part2b|seqdet~131    ; out              ;
+; |part2b|seqdet~132    ; |part2b|seqdet~132    ; out              ;
+; |part2b|seqdet~133    ; |part2b|seqdet~133    ; out              ;
+; |part2b|seqdet~134    ; |part2b|seqdet~134    ; out              ;
+; |part2b|seqdet~135    ; |part2b|seqdet~135    ; out              ;
+; |part2b|seqdet~136    ; |part2b|seqdet~136    ; out              ;
+; |part2b|seqdet.now1ko ; |part2b|seqdet.now1ko ; regout           ;
+; |part2b|seqdet.now2ko ; |part2b|seqdet.now2ko ; regout           ;
+; |part2b|seqdet.now3ko ; |part2b|seqdet.now3ko ; regout           ;
+; |part2b|errcnt~0      ; |part2b|errcnt~0      ; out              ;
+; |part2b|errcnt~4      ; |part2b|errcnt~4      ; out              ;
+; |part2b|errcnt~8      ; |part2b|errcnt~8      ; out              ;
+; |part2b|errcnt~12     ; |part2b|errcnt~12     ; out              ;
+; |part2b|errcnt.err0   ; |part2b|errcnt.err0   ; regout           ;
+; |part2b|errcnt~21     ; |part2b|errcnt~21     ; out0             ;
+; |part2b|seqdet~139    ; |part2b|seqdet~139    ; out0             ;
+; |part2b|bad1~0        ; |part2b|bad1~0        ; out0             ;
+; |part2b|errcnt~35     ; |part2b|errcnt~35     ; out0             ;
+; |part2b|seqdet~147    ; |part2b|seqdet~147    ; out0             ;
+; |part2b|seqdet~151    ; |part2b|seqdet~151    ; out0             ;
+; |part2b|seqdet~155    ; |part2b|seqdet~155    ; out0             ;
+; |part2b|seqdet~171    ; |part2b|seqdet~171    ; out0             ;
+; |part2b|Selector0~1   ; |part2b|Selector0~1   ; out0             ;
+; |part2b|Selector0~4   ; |part2b|Selector0~4   ; out0             ;
+; |part2b|Selector0~6   ; |part2b|Selector0~6   ; out0             ;
+; |part2b|Selector0~8   ; |part2b|Selector0~8   ; out0             ;
+; |part2b|Selector1~1   ; |part2b|Selector1~1   ; out0             ;
+; |part2b|Selector1~2   ; |part2b|Selector1~2   ; out0             ;
+; |part2b|Selector1~3   ; |part2b|Selector1~3   ; out0             ;
+; |part2b|Selector1~4   ; |part2b|Selector1~4   ; out0             ;
+; |part2b|Selector1~5   ; |part2b|Selector1~5   ; out0             ;
+; |part2b|Selector1~6   ; |part2b|Selector1~6   ; out0             ;
+; |part2b|Selector1~7   ; |part2b|Selector1~7   ; out0             ;
+; |part2b|Selector1~8   ; |part2b|Selector1~8   ; out0             ;
+; |part2b|Selector1~9   ; |part2b|Selector1~9   ; out0             ;
+; |part2b|Selector2~1   ; |part2b|Selector2~1   ; out0             ;
+; |part2b|Selector2~2   ; |part2b|Selector2~2   ; out0             ;
+; |part2b|Selector2~3   ; |part2b|Selector2~3   ; out0             ;
+; |part2b|Selector2~4   ; |part2b|Selector2~4   ; out0             ;
+; |part2b|Selector2~5   ; |part2b|Selector2~5   ; out0             ;
+; |part2b|Selector2~6   ; |part2b|Selector2~6   ; out0             ;
+; |part2b|Selector2~7   ; |part2b|Selector2~7   ; out0             ;
+; |part2b|Selector2~8   ; |part2b|Selector2~8   ; out0             ;
+; |part2b|Selector2~11  ; |part2b|Selector2~11  ; out0             ;
+; |part2b|Selector3~0   ; |part2b|Selector3~0   ; out0             ;
+; |part2b|Selector3~1   ; |part2b|Selector3~1   ; out0             ;
+; |part2b|Selector3~2   ; |part2b|Selector3~2   ; out0             ;
+; |part2b|Selector3~3   ; |part2b|Selector3~3   ; out0             ;
+; |part2b|Selector3~4   ; |part2b|Selector3~4   ; out0             ;
+; |part2b|Selector3~5   ; |part2b|Selector3~5   ; out0             ;
+; |part2b|Selector3~6   ; |part2b|Selector3~6   ; out0             ;
+; |part2b|Selector3~7   ; |part2b|Selector3~7   ; out0             ;
+; |part2b|Selector3~8   ; |part2b|Selector3~8   ; out0             ;
+; |part2b|Selector3~9   ; |part2b|Selector3~9   ; out0             ;
+; |part2b|Selector3~10  ; |part2b|Selector3~10  ; out0             ;
+; |part2b|Selector3~11  ; |part2b|Selector3~11  ; out0             ;
+; |part2b|Selector4~1   ; |part2b|Selector4~1   ; out0             ;
+; |part2b|Selector4~2   ; |part2b|Selector4~2   ; out0             ;
+; |part2b|Selector4~3   ; |part2b|Selector4~3   ; out0             ;
+; |part2b|Selector4~4   ; |part2b|Selector4~4   ; out0             ;
+; |part2b|Selector4~5   ; |part2b|Selector4~5   ; out0             ;
+; |part2b|Selector4~6   ; |part2b|Selector4~6   ; out0             ;
+; |part2b|Selector4~8   ; |part2b|Selector4~8   ; out0             ;
+; |part2b|Selector4~10  ; |part2b|Selector4~10  ; out0             ;
+; |part2b|Selector4~11  ; |part2b|Selector4~11  ; out0             ;
+; |part2b|Selector5~1   ; |part2b|Selector5~1   ; out0             ;
+; |part2b|Selector5~2   ; |part2b|Selector5~2   ; out0             ;
+; |part2b|Selector5~3   ; |part2b|Selector5~3   ; out0             ;
+; |part2b|Selector5~4   ; |part2b|Selector5~4   ; out0             ;
+; |part2b|Selector5~5   ; |part2b|Selector5~5   ; out0             ;
+; |part2b|Selector5~6   ; |part2b|Selector5~6   ; out0             ;
+; |part2b|Selector5~7   ; |part2b|Selector5~7   ; out0             ;
+; |part2b|Selector5~8   ; |part2b|Selector5~8   ; out0             ;
+; |part2b|Selector5~10  ; |part2b|Selector5~10  ; out0             ;
+; |part2b|Selector5~11  ; |part2b|Selector5~11  ; out0             ;
+; |part2b|Selector6~1   ; |part2b|Selector6~1   ; out0             ;
+; |part2b|Selector6~4   ; |part2b|Selector6~4   ; out0             ;
+; |part2b|Selector6~6   ; |part2b|Selector6~6   ; out0             ;
+; |part2b|Selector6~8   ; |part2b|Selector6~8   ; out0             ;
+; |part2b|Selector6~9   ; |part2b|Selector6~9   ; out0             ;
+; |part2b|Selector6~10  ; |part2b|Selector6~10  ; out0             ;
+; |part2b|Selector6~11  ; |part2b|Selector6~11  ; out0             ;
+; |part2b|Selector7~1   ; |part2b|Selector7~1   ; out0             ;
+; |part2b|Selector7~2   ; |part2b|Selector7~2   ; out0             ;
+; |part2b|Selector7~3   ; |part2b|Selector7~3   ; out0             ;
+; |part2b|Selector7~4   ; |part2b|Selector7~4   ; out0             ;
+; |part2b|Selector7~5   ; |part2b|Selector7~5   ; out0             ;
+; |part2b|Selector7~6   ; |part2b|Selector7~6   ; out0             ;
+; |part2b|Selector7~8   ; |part2b|Selector7~8   ; out0             ;
+; |part2b|Selector7~9   ; |part2b|Selector7~9   ; out0             ;
+; |part2b|Selector7~10  ; |part2b|Selector7~10  ; out0             ;
+; |part2b|Selector7~11  ; |part2b|Selector7~11  ; out0             ;
+; |part2b|Selector8~1   ; |part2b|Selector8~1   ; out0             ;
+; |part2b|Selector8~2   ; |part2b|Selector8~2   ; out0             ;
+; |part2b|Selector8~4   ; |part2b|Selector8~4   ; out0             ;
+; |part2b|Selector8~6   ; |part2b|Selector8~6   ; out0             ;
+; |part2b|Selector8~7   ; |part2b|Selector8~7   ; out0             ;
+; |part2b|Selector8~8   ; |part2b|Selector8~8   ; out0             ;
+; |part2b|Selector8~9   ; |part2b|Selector8~9   ; out0             ;
+; |part2b|Selector8~10  ; |part2b|Selector8~10  ; out0             ;
+; |part2b|Selector8~11  ; |part2b|Selector8~11  ; out0             ;
+; |part2b|Selector9~1   ; |part2b|Selector9~1   ; out0             ;
+; |part2b|Selector9~3   ; |part2b|Selector9~3   ; out0             ;
+; |part2b|Selector9~4   ; |part2b|Selector9~4   ; out0             ;
+; |part2b|Selector9~6   ; |part2b|Selector9~6   ; out0             ;
+; |part2b|Selector9~7   ; |part2b|Selector9~7   ; out0             ;
+; |part2b|Selector9~8   ; |part2b|Selector9~8   ; out0             ;
+; |part2b|Selector9~9   ; |part2b|Selector9~9   ; out0             ;
+; |part2b|Selector9~10  ; |part2b|Selector9~10  ; out0             ;
+; |part2b|Selector9~11  ; |part2b|Selector9~11  ; out0             ;
+; |part2b|Selector10~1  ; |part2b|Selector10~1  ; out0             ;
+; |part2b|Selector10~2  ; |part2b|Selector10~2  ; out0             ;
+; |part2b|Selector10~4  ; |part2b|Selector10~4  ; out0             ;
+; |part2b|Selector10~5  ; |part2b|Selector10~5  ; out0             ;
+; |part2b|Selector10~6  ; |part2b|Selector10~6  ; out0             ;
+; |part2b|Selector10~7  ; |part2b|Selector10~7  ; out0             ;
+; |part2b|Selector10~8  ; |part2b|Selector10~8  ; out0             ;
+; |part2b|Selector10~9  ; |part2b|Selector10~9  ; out0             ;
+; |part2b|Selector10~10 ; |part2b|Selector10~10 ; out0             ;
+; |part2b|Selector11~3  ; |part2b|Selector11~3  ; out0             ;
+; |part2b|Selector11~4  ; |part2b|Selector11~4  ; out0             ;
+; |part2b|Selector11~5  ; |part2b|Selector11~5  ; out0             ;
+; |part2b|Selector11~6  ; |part2b|Selector11~6  ; out0             ;
+; |part2b|Selector11~7  ; |part2b|Selector11~7  ; out0             ;
+; |part2b|Selector11~8  ; |part2b|Selector11~8  ; out0             ;
+; |part2b|Selector11~9  ; |part2b|Selector11~9  ; out0             ;
+; |part2b|Selector11~10 ; |part2b|Selector11~10 ; out0             ;
+; |part2b|Selector13~0  ; |part2b|Selector13~0  ; out0             ;
+; |part2b|Selector13~1  ; |part2b|Selector13~1  ; out0             ;
+; |part2b|Selector13~2  ; |part2b|Selector13~2  ; out0             ;
+; |part2b|Selector13~3  ; |part2b|Selector13~3  ; out0             ;
+; |part2b|Selector14~1  ; |part2b|Selector14~1  ; out0             ;
+; |part2b|Selector15~3  ; |part2b|Selector15~3  ; out0             ;
++-----------------------+-----------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++------------------------------------------------------------------+
+; Missing 0-Value Coverage                                         ;
++-----------------------+-----------------------+------------------+
+; Node Name             ; Output Port Name      ; Output Port Type ;
++-----------------------+-----------------------+------------------+
+; |part2b|seqdet~3      ; |part2b|seqdet~3      ; out              ;
+; |part2b|seqdet~5      ; |part2b|seqdet~5      ; out              ;
+; |part2b|seqdet~7      ; |part2b|seqdet~7      ; out              ;
+; |part2b|seqdet~17     ; |part2b|seqdet~17     ; out              ;
+; |part2b|seqdet~19     ; |part2b|seqdet~19     ; out              ;
+; |part2b|seqdet~29     ; |part2b|seqdet~29     ; out              ;
+; |part2b|seqdet~31     ; |part2b|seqdet~31     ; out              ;
+; |part2b|seqdet~41     ; |part2b|seqdet~41     ; out              ;
+; |part2b|seqdet~43     ; |part2b|seqdet~43     ; out              ;
+; |part2b|seqdet~48     ; |part2b|seqdet~48     ; out              ;
+; |part2b|seqdet~51     ; |part2b|seqdet~51     ; out              ;
+; |part2b|seqdet~55     ; |part2b|seqdet~55     ; out              ;
+; |part2b|seqdet~61     ; |part2b|seqdet~61     ; out              ;
+; |part2b|seqdet~65     ; |part2b|seqdet~65     ; out              ;
+; |part2b|seqdet~73     ; |part2b|seqdet~73     ; out              ;
+; |part2b|seqdet~77     ; |part2b|seqdet~77     ; out              ;
+; |part2b|seqdet~87     ; |part2b|seqdet~87     ; out              ;
+; |part2b|seqdet~89     ; |part2b|seqdet~89     ; out              ;
+; |part2b|seqdet~101    ; |part2b|seqdet~101    ; out              ;
+; |part2b|seqdet~103    ; |part2b|seqdet~103    ; out              ;
+; |part2b|seqdet~105    ; |part2b|seqdet~105    ; out              ;
+; |part2b|seqdet~113    ; |part2b|seqdet~113    ; out              ;
+; |part2b|seqdet~115    ; |part2b|seqdet~115    ; out              ;
+; |part2b|seqdet~117    ; |part2b|seqdet~117    ; out              ;
+; |part2b|seqdet~127    ; |part2b|seqdet~127    ; out              ;
+; |part2b|seqdet~128    ; |part2b|seqdet~128    ; out              ;
+; |part2b|seqdet~129    ; |part2b|seqdet~129    ; out              ;
+; |part2b|seqdet~130    ; |part2b|seqdet~130    ; out              ;
+; |part2b|seqdet~131    ; |part2b|seqdet~131    ; out              ;
+; |part2b|seqdet~132    ; |part2b|seqdet~132    ; out              ;
+; |part2b|seqdet~133    ; |part2b|seqdet~133    ; out              ;
+; |part2b|seqdet~134    ; |part2b|seqdet~134    ; out              ;
+; |part2b|seqdet~135    ; |part2b|seqdet~135    ; out              ;
+; |part2b|seqdet~136    ; |part2b|seqdet~136    ; out              ;
+; |part2b|seqdet~137    ; |part2b|seqdet~137    ; out              ;
+; |part2b|seqdet.now1ko ; |part2b|seqdet.now1ko ; regout           ;
+; |part2b|seqdet.now2ko ; |part2b|seqdet.now2ko ; regout           ;
+; |part2b|seqdet.now3ko ; |part2b|seqdet.now3ko ; regout           ;
+; |part2b|errcnt~3      ; |part2b|errcnt~3      ; out              ;
+; |part2b|errcnt~7      ; |part2b|errcnt~7      ; out              ;
+; |part2b|errcnt~11     ; |part2b|errcnt~11     ; out              ;
+; |part2b|errcnt~15     ; |part2b|errcnt~15     ; out              ;
+; |part2b|errcnt.err3   ; |part2b|errcnt.err3   ; regout           ;
+; |part2b|bad2~0        ; |part2b|bad2~0        ; out0             ;
+; |part2b|nrst          ; |part2b|nrst          ; out              ;
+; |part2b|bad1          ; |part2b|bad1          ; pin_out          ;
+; |part2b|bad2          ; |part2b|bad2          ; pin_out          ;
+; |part2b|bad3          ; |part2b|bad3          ; pin_out          ;
+; |part2b|errcnt~27     ; |part2b|errcnt~27     ; out0             ;
+; |part2b|seqdet~147    ; |part2b|seqdet~147    ; out0             ;
+; |part2b|seqdet~151    ; |part2b|seqdet~151    ; out0             ;
+; |part2b|seqdet~155    ; |part2b|seqdet~155    ; out0             ;
+; |part2b|Selector0~4   ; |part2b|Selector0~4   ; out0             ;
+; |part2b|Selector0~6   ; |part2b|Selector0~6   ; out0             ;
+; |part2b|Selector0~8   ; |part2b|Selector0~8   ; out0             ;
+; |part2b|Selector1~1   ; |part2b|Selector1~1   ; out0             ;
+; |part2b|Selector1~2   ; |part2b|Selector1~2   ; out0             ;
+; |part2b|Selector1~3   ; |part2b|Selector1~3   ; out0             ;
+; |part2b|Selector1~4   ; |part2b|Selector1~4   ; out0             ;
+; |part2b|Selector1~5   ; |part2b|Selector1~5   ; out0             ;
+; |part2b|Selector1~6   ; |part2b|Selector1~6   ; out0             ;
+; |part2b|Selector1~7   ; |part2b|Selector1~7   ; out0             ;
+; |part2b|Selector1~8   ; |part2b|Selector1~8   ; out0             ;
+; |part2b|Selector1~9   ; |part2b|Selector1~9   ; out0             ;
+; |part2b|Selector2~1   ; |part2b|Selector2~1   ; out0             ;
+; |part2b|Selector2~2   ; |part2b|Selector2~2   ; out0             ;
+; |part2b|Selector2~3   ; |part2b|Selector2~3   ; out0             ;
+; |part2b|Selector2~4   ; |part2b|Selector2~4   ; out0             ;
+; |part2b|Selector2~5   ; |part2b|Selector2~5   ; out0             ;
+; |part2b|Selector2~6   ; |part2b|Selector2~6   ; out0             ;
+; |part2b|Selector2~7   ; |part2b|Selector2~7   ; out0             ;
+; |part2b|Selector2~8   ; |part2b|Selector2~8   ; out0             ;
+; |part2b|Selector2~11  ; |part2b|Selector2~11  ; out0             ;
+; |part2b|Selector3~0   ; |part2b|Selector3~0   ; out0             ;
+; |part2b|Selector3~1   ; |part2b|Selector3~1   ; out0             ;
+; |part2b|Selector3~2   ; |part2b|Selector3~2   ; out0             ;
+; |part2b|Selector3~3   ; |part2b|Selector3~3   ; out0             ;
+; |part2b|Selector3~4   ; |part2b|Selector3~4   ; out0             ;
+; |part2b|Selector3~5   ; |part2b|Selector3~5   ; out0             ;
+; |part2b|Selector3~6   ; |part2b|Selector3~6   ; out0             ;
+; |part2b|Selector3~7   ; |part2b|Selector3~7   ; out0             ;
+; |part2b|Selector3~8   ; |part2b|Selector3~8   ; out0             ;
+; |part2b|Selector3~9   ; |part2b|Selector3~9   ; out0             ;
+; |part2b|Selector3~10  ; |part2b|Selector3~10  ; out0             ;
+; |part2b|Selector3~11  ; |part2b|Selector3~11  ; out0             ;
+; |part2b|Selector4~1   ; |part2b|Selector4~1   ; out0             ;
+; |part2b|Selector4~2   ; |part2b|Selector4~2   ; out0             ;
+; |part2b|Selector4~3   ; |part2b|Selector4~3   ; out0             ;
+; |part2b|Selector4~4   ; |part2b|Selector4~4   ; out0             ;
+; |part2b|Selector4~5   ; |part2b|Selector4~5   ; out0             ;
+; |part2b|Selector4~6   ; |part2b|Selector4~6   ; out0             ;
+; |part2b|Selector4~8   ; |part2b|Selector4~8   ; out0             ;
+; |part2b|Selector4~10  ; |part2b|Selector4~10  ; out0             ;
+; |part2b|Selector4~11  ; |part2b|Selector4~11  ; out0             ;
+; |part2b|Selector5~1   ; |part2b|Selector5~1   ; out0             ;
+; |part2b|Selector5~2   ; |part2b|Selector5~2   ; out0             ;
+; |part2b|Selector5~3   ; |part2b|Selector5~3   ; out0             ;
+; |part2b|Selector5~4   ; |part2b|Selector5~4   ; out0             ;
+; |part2b|Selector5~5   ; |part2b|Selector5~5   ; out0             ;
+; |part2b|Selector5~6   ; |part2b|Selector5~6   ; out0             ;
+; |part2b|Selector5~7   ; |part2b|Selector5~7   ; out0             ;
+; |part2b|Selector5~8   ; |part2b|Selector5~8   ; out0             ;
+; |part2b|Selector5~10  ; |part2b|Selector5~10  ; out0             ;
+; |part2b|Selector5~11  ; |part2b|Selector5~11  ; out0             ;
+; |part2b|Selector6~1   ; |part2b|Selector6~1   ; out0             ;
+; |part2b|Selector6~4   ; |part2b|Selector6~4   ; out0             ;
+; |part2b|Selector6~6   ; |part2b|Selector6~6   ; out0             ;
+; |part2b|Selector6~8   ; |part2b|Selector6~8   ; out0             ;
+; |part2b|Selector6~9   ; |part2b|Selector6~9   ; out0             ;
+; |part2b|Selector6~10  ; |part2b|Selector6~10  ; out0             ;
+; |part2b|Selector6~11  ; |part2b|Selector6~11  ; out0             ;
+; |part2b|Selector7~1   ; |part2b|Selector7~1   ; out0             ;
+; |part2b|Selector7~2   ; |part2b|Selector7~2   ; out0             ;
+; |part2b|Selector7~3   ; |part2b|Selector7~3   ; out0             ;
+; |part2b|Selector7~4   ; |part2b|Selector7~4   ; out0             ;
+; |part2b|Selector7~5   ; |part2b|Selector7~5   ; out0             ;
+; |part2b|Selector7~6   ; |part2b|Selector7~6   ; out0             ;
+; |part2b|Selector7~8   ; |part2b|Selector7~8   ; out0             ;
+; |part2b|Selector7~9   ; |part2b|Selector7~9   ; out0             ;
+; |part2b|Selector7~10  ; |part2b|Selector7~10  ; out0             ;
+; |part2b|Selector7~11  ; |part2b|Selector7~11  ; out0             ;
+; |part2b|Selector8~1   ; |part2b|Selector8~1   ; out0             ;
+; |part2b|Selector8~2   ; |part2b|Selector8~2   ; out0             ;
+; |part2b|Selector8~4   ; |part2b|Selector8~4   ; out0             ;
+; |part2b|Selector8~6   ; |part2b|Selector8~6   ; out0             ;
+; |part2b|Selector8~7   ; |part2b|Selector8~7   ; out0             ;
+; |part2b|Selector8~8   ; |part2b|Selector8~8   ; out0             ;
+; |part2b|Selector8~9   ; |part2b|Selector8~9   ; out0             ;
+; |part2b|Selector8~10  ; |part2b|Selector8~10  ; out0             ;
+; |part2b|Selector8~11  ; |part2b|Selector8~11  ; out0             ;
+; |part2b|Selector9~1   ; |part2b|Selector9~1   ; out0             ;
+; |part2b|Selector9~3   ; |part2b|Selector9~3   ; out0             ;
+; |part2b|Selector9~4   ; |part2b|Selector9~4   ; out0             ;
+; |part2b|Selector9~6   ; |part2b|Selector9~6   ; out0             ;
+; |part2b|Selector9~7   ; |part2b|Selector9~7   ; out0             ;
+; |part2b|Selector9~8   ; |part2b|Selector9~8   ; out0             ;
+; |part2b|Selector9~9   ; |part2b|Selector9~9   ; out0             ;
+; |part2b|Selector9~10  ; |part2b|Selector9~10  ; out0             ;
+; |part2b|Selector9~11  ; |part2b|Selector9~11  ; out0             ;
+; |part2b|Selector10~1  ; |part2b|Selector10~1  ; out0             ;
+; |part2b|Selector10~2  ; |part2b|Selector10~2  ; out0             ;
+; |part2b|Selector10~4  ; |part2b|Selector10~4  ; out0             ;
+; |part2b|Selector10~5  ; |part2b|Selector10~5  ; out0             ;
+; |part2b|Selector10~6  ; |part2b|Selector10~6  ; out0             ;
+; |part2b|Selector10~7  ; |part2b|Selector10~7  ; out0             ;
+; |part2b|Selector10~8  ; |part2b|Selector10~8  ; out0             ;
+; |part2b|Selector10~9  ; |part2b|Selector10~9  ; out0             ;
+; |part2b|Selector10~10 ; |part2b|Selector10~10 ; out0             ;
+; |part2b|Selector11~1  ; |part2b|Selector11~1  ; out0             ;
+; |part2b|Selector11~3  ; |part2b|Selector11~3  ; out0             ;
+; |part2b|Selector11~4  ; |part2b|Selector11~4  ; out0             ;
+; |part2b|Selector11~5  ; |part2b|Selector11~5  ; out0             ;
+; |part2b|Selector11~6  ; |part2b|Selector11~6  ; out0             ;
+; |part2b|Selector11~7  ; |part2b|Selector11~7  ; out0             ;
+; |part2b|Selector11~8  ; |part2b|Selector11~8  ; out0             ;
+; |part2b|Selector11~9  ; |part2b|Selector11~9  ; out0             ;
+; |part2b|Selector11~10 ; |part2b|Selector11~10 ; out0             ;
+; |part2b|Selector13~1  ; |part2b|Selector13~1  ; out0             ;
+; |part2b|Selector13~2  ; |part2b|Selector13~2  ; out0             ;
+; |part2b|Selector14~1  ; |part2b|Selector14~1  ; out0             ;
+; |part2b|Selector15~3  ; |part2b|Selector15~3  ; out0             ;
+; |part2b|Selector16~3  ; |part2b|Selector16~3  ; out0             ;
++-----------------------+-----------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+    Info: Copyright (C) 1991-2010 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Mon Nov 23 16:11:23 2026
+Info: Command: quartus_sim sim -c sim_i2 --mode=functional --vector_source=sim_i2.vwf --overwrite_waveform=on
+Info: Using vector source file "C:/Users/nikit/Studies/ETSETB/CDEL/etsetb-cdel/module-2/sim/sim_i2.vwf"
+Info: Overwriting simulation input file with simulation results
+    Info: A backup of sim_i2.vwf called sim_i2.sim_ori.vwf has been created in the db folder
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      57.49 %
+Info: Number of transitions in simulation is 4852
+Info: Vector file sim_i2.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 143 megabytes
+    Info: Processing ended: Mon Nov 23 16:11:23 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

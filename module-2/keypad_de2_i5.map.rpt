@@ -1,5 +1,5 @@
 Analysis & Synthesis report for keypad_de2_i5
-Wed Nov 18 15:44:21 2026
+Sun Nov 22 15:10:07 2026
 Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
 
 
@@ -49,15 +49,15 @@ applicable agreement for further details.
 +-----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                      ;
 +------------------------------------+----------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Wed Nov 18 15:44:21 2026        ;
+; Analysis & Synthesis Status        ; Successful - Sun Nov 22 15:10:07 2026        ;
 ; Quartus II Version                 ; 9.1 Build 350 03/24/2010 SP 2 SJ Web Edition ;
 ; Revision Name                      ; keypad_de2_i5                                ;
 ; Top-level Entity Name              ; keypad_de2_i5                                ;
 ; Family                             ; Cyclone II                                   ;
-; Total logic elements               ; 543                                          ;
-;     Total combinational functions  ; 502                                          ;
-;     Dedicated logic registers      ; 182                                          ;
-; Total registers                    ; 182                                          ;
+; Total logic elements               ; 526                                          ;
+;     Total combinational functions  ; 485                                          ;
+;     Dedicated logic registers      ; 178                                          ;
+; Total registers                    ; 178                                          ;
 ; Total pins                         ; 109                                          ;
 ; Total virtual pins                 ; 0                                            ;
 ; Total memory bits                  ; 0                                            ;
@@ -178,26 +178,26 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +---------------------------------------------+--------+
 ; Resource                                    ; Usage  ;
 +---------------------------------------------+--------+
-; Estimated Total logic elements              ; 543    ;
+; Estimated Total logic elements              ; 526    ;
 ;                                             ;        ;
-; Total combinational functions               ; 502    ;
+; Total combinational functions               ; 485    ;
 ; Logic element usage by number of LUT inputs ;        ;
-;     -- 4 input functions                    ; 304    ;
-;     -- 3 input functions                    ; 77     ;
-;     -- <=2 input functions                  ; 121    ;
+;     -- 4 input functions                    ; 303    ;
+;     -- 3 input functions                    ; 72     ;
+;     -- <=2 input functions                  ; 110    ;
 ;                                             ;        ;
 ; Logic elements by mode                      ;        ;
-;     -- normal mode                          ; 445    ;
+;     -- normal mode                          ; 428    ;
 ;     -- arithmetic mode                      ; 57     ;
 ;                                             ;        ;
-; Total registers                             ; 182    ;
-;     -- Dedicated logic registers            ; 182    ;
+; Total registers                             ; 178    ;
+;     -- Dedicated logic registers            ; 178    ;
 ;     -- I/O registers                        ; 0      ;
 ;                                             ;        ;
 ; I/O pins                                    ; 109    ;
 ; Maximum fan-out node                        ; KEY[0] ;
-; Maximum fan-out                             ; 175    ;
-; Total fan-out                               ; 2360   ;
+; Maximum fan-out                             ; 171    ;
+; Total fan-out                               ; 2300   ;
 ; Average fan-out                             ; 2.97   ;
 +---------------------------------------------+--------+
 
@@ -207,22 +207,21 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +-------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------+--------------+
 ; Compilation Hierarchy Node                                        ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                      ; Library Name ;
 +-------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------+--------------+
-; |keypad_de2_i5                                                    ; 502 (99)          ; 182 (54)     ; 0           ; 0            ; 0       ; 0         ; 109  ; 0            ; |keypad_de2_i5                                                                           ; work         ;
+; |keypad_de2_i5                                                    ; 485 (95)          ; 178 (50)     ; 0           ; 0            ; 0       ; 0         ; 109  ; 0            ; |keypad_de2_i5                                                                           ; work         ;
 ;    |CLK_LOCK:clklk2|                                              ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|CLK_LOCK:clklk2                                                           ;              ;
 ;       |CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component| ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|CLK_LOCK:clklk2|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component ;              ;
 ;    |CLK_LOCK:clklk|                                               ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|CLK_LOCK:clklk                                                            ;              ;
 ;       |CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component| ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component  ;              ;
 ;    |LCD_int_i5:lcd|                                               ; 173 (173)         ; 28 (28)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|LCD_int_i5:lcd                                                            ;              ;
 ;    |clock_div:cdiv|                                               ; 15 (15)           ; 15 (15)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|clock_div:cdiv                                                            ;              ;
-;    |hex_disps:displays|                                           ; 35 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|hex_disps:displays                                                        ;              ;
+;    |hex_disps:displays|                                           ; 28 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|hex_disps:displays                                                        ;              ;
 ;       |BCD7seg:display0|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display0                                       ;              ;
 ;       |BCD7seg:display1|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display1                                       ;              ;
 ;       |BCD7seg:display2|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display2                                       ;              ;
 ;       |BCD7seg:display3|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display3                                       ;              ;
-;       |BCD7seg:display4|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display4                                       ;              ;
-;    |part1:p1|                                                     ; 58 (48)           ; 27 (17)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|part1:p1                                                                  ;              ;
+;    |part1:p1|                                                     ; 57 (47)           ; 27 (17)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|part1:p1                                                                  ;              ;
 ;       |count10b:counter|                                          ; 10 (10)           ; 10 (10)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|part1:p1|count10b:counter                                                 ;              ;
-;    |part2d:p2|                                                    ; 122 (122)         ; 58 (58)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|part2d:p2                                                                 ;              ;
+;    |part2d:p2|                                                    ; 117 (117)         ; 58 (58)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i5|part2d:p2                                                                 ;              ;
 +-------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -323,12 +322,12 @@ Encoding Type:  One-Hot
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 182   ;
+; Total registers                              ; 178   ;
 ; Number of registers using Synchronous Clear  ; 0     ;
 ; Number of registers using Synchronous Load   ; 1     ;
-; Number of registers using Asynchronous Clear ; 169   ;
+; Number of registers using Asynchronous Clear ; 165   ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 69    ;
+; Number of registers using Clock Enable       ; 65    ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -338,10 +337,6 @@ Encoding Type:  One-Hot
 +-----------------------------------------+---------+
 ; Inverted Register                       ; Fan out ;
 +-----------------------------------------+---------+
-; last_key[0]                             ; 8       ;
-; last_key[1]                             ; 8       ;
-; last_key[2]                             ; 8       ;
-; last_key[3]                             ; 8       ;
 ; num[3]                                  ; 2       ;
 ; part2d:p2|code4[3]                      ; 2       ;
 ; num[2]                                  ; 2       ;
@@ -367,7 +362,7 @@ Encoding Type:  One-Hot
 ; LCD_int_i5:lcd|counter[4]               ; 4       ;
 ; LCD_int_i5:lcd|add[4]                   ; 44      ;
 ; LCD_int_i5:lcd|add[7]                   ; 20      ;
-; Total number of inverted registers = 29 ;         ;
+; Total number of inverted registers = 25 ;         ;
 +-----------------------------------------+---------+
 
 
@@ -376,22 +371,21 @@ Encoding Type:  One-Hot
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
-; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i5|LCD_int_i5:lcd|counter[2]                  ;
-; 6:1                ; 4 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i5|LCD_int_i5:lcd|add[1]                      ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i5|LCD_int_i5:lcd|counter[0]                  ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i5|LCD_int_i5:lcd|add[0]                      ;
 ; 12:1               ; 2 bits    ; 16 LEs        ; 14 LEs               ; 2 LEs                  ; Yes        ; |keypad_de2_i5|part1:p1|keycode[2]                        ;
-; 3:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |keypad_de2_i5|num[14]                                    ;
+; 3:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |keypad_de2_i5|num[3]                                     ;
 ; 3:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i5|LCD_int_i5:lcd|Selector22                  ;
-; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i5|part2d:p2|Selector23                       ;
+; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i5|part2d:p2|Selector21                       ;
 ; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display0|HEX[5] ;
-; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display1|HEX[5] ;
-; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display2|HEX[5] ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display1|HEX[6] ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display2|HEX[6] ;
 ; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display3|HEX[6] ;
-; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i5|hex_disps:displays|BCD7seg:display4|HEX[5] ;
 ; 8:1                ; 2 bits    ; 10 LEs        ; 10 LEs               ; 0 LEs                  ; No         ; |keypad_de2_i5|part2d:p2|msg[1]                           ;
-; 8:1                ; 2 bits    ; 10 LEs        ; 4 LEs                ; 6 LEs                  ; No         ; |keypad_de2_i5|part1:p1|next_st.wait0                     ;
+; 8:1                ; 2 bits    ; 10 LEs        ; 4 LEs                ; 6 LEs                  ; No         ; |keypad_de2_i5|part1:p1|next_st.check1                    ;
 ; 7:1                ; 2 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i5|part2d:p2|Selector24                       ;
 ; 10:1               ; 2 bits    ; 12 LEs        ; 8 LEs                ; 4 LEs                  ; No         ; |keypad_de2_i5|part2d:p2|Selector26                       ;
-; 20:1               ; 4 bits    ; 52 LEs        ; 28 LEs               ; 24 LEs                 ; No         ; |keypad_de2_i5|part2d:p2|Selector12                       ;
+; 21:1               ; 4 bits    ; 56 LEs        ; 32 LEs               ; 24 LEs                 ; No         ; |keypad_de2_i5|part2d:p2|Selector12                       ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
 
 
@@ -400,20 +394,21 @@ Encoding Type:  One-Hot
 +------+-------+----------+----------------------+
 ; Port ; Type  ; Severity ; Details              ;
 +------+-------+----------+----------------------+
+; num4 ; Input ; Info     ; Stuck at VCC         ;
 ; num5 ; Input ; Info     ; Stuck at VCC         ;
 ; num6 ; Input ; Info     ; Stuck at VCC         ;
 ; num7 ; Input ; Info     ; Stuck at VCC         ;
 +------+-------+----------+----------------------+
 
 
-+--------------------------------------------------------------------------------------------------------------------+
-; Port Connectivity Checks: "clock_div:cdiv"                                                                         ;
-+----------+--------+----------+-------------------------------------------------------------------------------------+
-; Port     ; Type   ; Severity ; Details                                                                             ;
-+----------+--------+----------+-------------------------------------------------------------------------------------+
-; q[14..9] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
-; q[7..0]  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
-+----------+--------+----------+-------------------------------------------------------------------------------------+
++---------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "clock_div:cdiv"                                                                          ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
+; Port      ; Type   ; Severity ; Details                                                                             ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
+; q[14..11] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; q[9..0]   ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
 
 
 +-------------------------------+
@@ -422,7 +417,7 @@ Encoding Type:  One-Hot
 Info: *******************************************************************
 Info: Running Quartus II Analysis & Synthesis
     Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
-    Info: Processing started: Wed Nov 18 15:44:14 2026
+    Info: Processing started: Sun Nov 22 15:10:04 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off cdel-module-2 -c keypad_de2_i5
 Info: Found 2 design units, including 1 entities, in source file keypad_de2_i2.vhd
     Info: Found design unit 1: keypad_de2_i2-arc
@@ -497,6 +492,13 @@ Info: Elaborating entity "LCD_int_i5" for hierarchy "LCD_int_i5:lcd"
 Info: Registers with preset signals will power-up high
 Info: DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
 Warning: Output pins are stuck at VCC or GND
+    Warning (13410): Pin "HEX4[0]" is stuck at VCC
+    Warning (13410): Pin "HEX4[1]" is stuck at VCC
+    Warning (13410): Pin "HEX4[2]" is stuck at VCC
+    Warning (13410): Pin "HEX4[3]" is stuck at VCC
+    Warning (13410): Pin "HEX4[4]" is stuck at VCC
+    Warning (13410): Pin "HEX4[5]" is stuck at VCC
+    Warning (13410): Pin "HEX4[6]" is stuck at VCC
     Warning (13410): Pin "HEX5[0]" is stuck at VCC
     Warning (13410): Pin "HEX5[1]" is stuck at VCC
     Warning (13410): Pin "HEX5[2]" is stuck at VCC
@@ -527,15 +529,15 @@ Warning: Design contains 3 input pin(s) that do not drive logic
     Warning (15610): No output dependent on input pin "KEY[1]"
     Warning (15610): No output dependent on input pin "KEY[2]"
     Warning (15610): No output dependent on input pin "KEY[3]"
-Info: Implemented 660 device resources after synthesis - the final resource count might be different
+Info: Implemented 643 device resources after synthesis - the final resource count might be different
     Info: Implemented 9 input pins
     Info: Implemented 92 output pins
     Info: Implemented 8 bidirectional pins
-    Info: Implemented 549 logic cells
-Info: Quartus II Analysis & Synthesis was successful. 0 errors, 31 warnings
-    Info: Peak virtual memory: 246 megabytes
-    Info: Processing ended: Wed Nov 18 15:44:21 2026
-    Info: Elapsed time: 00:00:07
-    Info: Total CPU time (on all processors): 00:00:07
+    Info: Implemented 532 logic cells
+Info: Quartus II Analysis & Synthesis was successful. 0 errors, 38 warnings
+    Info: Peak virtual memory: 245 megabytes
+    Info: Processing ended: Sun Nov 22 15:10:07 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:03
 
 
