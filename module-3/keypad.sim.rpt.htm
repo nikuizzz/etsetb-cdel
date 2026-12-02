@@ -1,0 +1,1353 @@
+<HTML>
+
+<HEAD>
+<TITLE>Simulator report for keypad</TITLE>
+</HEAD>
+
+<BODY>
+
+<A NAME="top"></A>
+
+<CENTER>
+<H1>Simulator report for keypad</H1>
+<H3>Mon Nov 23 15:49:13 2026<BR>
+Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition</H3>
+</CENTER>
+
+<P><HR></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Table of Contents</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<OL>
+<LI><A HREF="#1">Legal Notice</A></LI>
+<LI><A HREF="#2">Simulator Summary</A></LI>
+<LI><A HREF="#3">Simulator Settings</A></LI>
+<LI><A HREF="#4">Simulation Waveforms</A></LI>
+<LI><A HREF="#5">Coverage Summary</A></LI>
+<LI><A HREF="#6">Complete 1/0-Value Coverage</A></LI>
+<LI><A HREF="#7">Missing 1-Value Coverage</A></LI>
+<LI><A HREF="#8">Missing 0-Value Coverage</A></LI>
+<LI><A HREF="#9">Simulator INI Usage</A></LI>
+<LI><A HREF="#10">Simulator Messages</A></LI>
+</OL>
+
+<P><A NAME="1"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Legal Notice</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<PRE>Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+</PRE>
+
+<P><A NAME="2"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator Summary</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Type</TH>
+<TH>Value</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Start Time</TD>
+<TD ALIGN="LEFT">0 ps</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation End Time</TD>
+<TD ALIGN="LEFT">55.0 ms</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Netlist Size</TD>
+<TD ALIGN="LEFT">180 nodes</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Coverage</TD>
+<TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;84.04 %</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total Number of Transitions</TD>
+<TD ALIGN="LEFT">680130</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Breakpoints</TD>
+<TD ALIGN="LEFT">0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Family</TD>
+<TD ALIGN="LEFT">Cyclone II</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Device</TD>
+<TD ALIGN="LEFT">EP2C35F672C6</TD>
+</TR>
+</TABLE>
+<P><A NAME="3"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator Settings</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Option</TH>
+<TH>Setting</TH>
+<TH>Default Value</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation mode</TD>
+<TD ALIGN="LEFT">Timing</TD>
+<TD ALIGN="LEFT">Timing</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Start time</TD>
+<TD ALIGN="LEFT">0 ns</TD>
+<TD ALIGN="LEFT">0 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation results format</TD>
+<TD ALIGN="LEFT">CVWF</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Vector input source</TD>
+<TD ALIGN="LEFT">part3_bad3.vwf</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Add pins automatically to simulation output waveforms</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Check outputs</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Report simulation coverage</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Display complete 1/0 value coverage report</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Display missing 1-value coverage report</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Display missing 0-value coverage report</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Detect setup and hold time violations</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Detect glitches</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Disable timing delays in Timing Simulation</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Generate Signal Activity File</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Generate VCD File for PowerPlay Power Analyzer</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Group bus channels in simulation results</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Preserve fewer signal transitions to reduce memory requirements</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Trigger vector comparison with the specified mode</TD>
+<TD ALIGN="LEFT">INPUT_EDGE</TD>
+<TD ALIGN="LEFT">INPUT_EDGE</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Disable setup and hold time violations detection in input registers of bi-directional pins</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Overwrite Waveform Inputs With Simulation Outputs</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Perform Glitch Filtering in Timing Simulation</TD>
+<TD ALIGN="LEFT">Auto</TD>
+<TD ALIGN="LEFT">Auto</TD>
+</TR>
+</TABLE>
+<P><A NAME="4"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulation Waveforms</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+Waveform report data cannot be output to HTML.<BR>
+Please use Quartus II to view the waveform report data.
+<P><A NAME="5"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Coverage Summary</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Type</TH>
+<TH>Value</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total coverage as a percentage</TD>
+<TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;84.04 %</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total nodes checked</TD>
+<TD ALIGN="LEFT">180</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports checked</TD>
+<TD ALIGN="LEFT">188</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with complete 1/0-value coverage</TD>
+<TD ALIGN="LEFT">158</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with no 1/0-value coverage</TD>
+<TD ALIGN="LEFT">16</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with no 1-value coverage</TD>
+<TD ALIGN="LEFT">20</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with no 0-value coverage</TD>
+<TD ALIGN="LEFT">26</TD>
+</TR>
+</TABLE>
+<P><A NAME="6"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Complete 1/0-Value Coverage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+The following table displays output ports that toggle between 1 and 0 during simulation.<br>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Node Name</TH>
+<TH>Output Port Name</TH>
+<TH>Output Port Type</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[1]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[1]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[2]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[2]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[3]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[3]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[4]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[4]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[5]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[5]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[6]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[6]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[7]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[7]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[8]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[8]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[9]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[9]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[1]~9</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[1]~9</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[1]~9</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[1]~10</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[2]~11</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[2]~11</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[2]~11</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[2]~12</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[3]~13</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[3]~13</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[3]~13</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[3]~14</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[4]~15</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[4]~15</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[4]~15</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[4]~16</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[5]~17</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[5]~17</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[5]~17</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[5]~18</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[6]~19</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[6]~19</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[6]~19</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[6]~20</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[7]~21</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[7]~21</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[7]~21</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[7]~22</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[8]~23</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[8]~23</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[8]~23</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[8]~24</TD>
+<TD ALIGN="LEFT">cout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[9]~25</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[9]~25</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|key</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|key</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[0]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[1]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[2]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|bcdind~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|bcdind~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|shift~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|shift~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra0</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.check0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.check0</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.check1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.check1</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr3</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra1</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr2</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra2</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra2</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra3</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.kra3</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|WideOr0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[0]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[2]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[1]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|kpressed~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|kpressed~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.wait1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.wait1</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.wait0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|curr_st.wait0</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|key_i~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|key_i~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|key_i~1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|key_i~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i~2</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~3</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~4</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~4</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~5</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~5</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~6</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[0]~6</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~7</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~7</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i~8</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i~8</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~9</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~9</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~10</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~10</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~11</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[1]~11</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[2]~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[2]~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[2]~1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode[2]~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~12</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~12</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~13</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~13</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~14</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~14</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~15</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~15</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~16</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~16</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~17</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[2]~17</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[3]~18</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[3]~18</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[3]~19</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[3]~19</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[3]~20</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|keycode_i[3]~20</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|almind~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|almind~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now4ko</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now4ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~2</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~4</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~4</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector15~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector15~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector15~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector15~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err3~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err3~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~2</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~4</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~4</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~5</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector0~5</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~2</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector11~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector11~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.kra0~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.kra0~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[0]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[0]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|Equal0~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|Equal0~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|Equal0~1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|Equal0~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|Equal0~2</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|Equal0~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.check0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.check0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~2</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~3</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st~8</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st~8</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~4</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~4</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.check1~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.check1~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.kra1~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.kra1~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st~9</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st~9</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.kra3~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.kra3~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait1~0</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait1~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait1~1</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait1~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~5</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~5</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~6</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~6</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|astind</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|astind</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now1ok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now1ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~2</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~4</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~4</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector14~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector14~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector14~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector14~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|WideNor0~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|WideNor0~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~2</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Equal2~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~32</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~32</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector9~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector9~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector9~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector9~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector7~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector7~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector7~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector7~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector3~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector3~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector5~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector5~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector5~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector5~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~33</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~33</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~34</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~34</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector2~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector2~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector2~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector2~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector4~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector4~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~7</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|next_st.wait0~7</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~5</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector1~5</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~35</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet~35</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[0]~27</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|count10b:counter|count[0]~27</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|key</TD>
+<TD ALIGN="LEFT">|keypad|key</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|keycode[0]</TD>
+<TD ALIGN="LEFT">|keypad|keycode[0]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|keycode[1]</TD>
+<TD ALIGN="LEFT">|keypad|keycode[1]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|keycode[2]</TD>
+<TD ALIGN="LEFT">|keypad|keycode[2]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|keycode[3]</TD>
+<TD ALIGN="LEFT">|keypad|keycode[3]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|shift</TD>
+<TD ALIGN="LEFT">|keypad|shift</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|clk</TD>
+<TD ALIGN="LEFT">|keypad|clk~corein</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|col[0]</TD>
+<TD ALIGN="LEFT">|keypad|col[0]~corein</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|col[2]</TD>
+<TD ALIGN="LEFT">|keypad|col[2]~corein</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|col[1]</TD>
+<TD ALIGN="LEFT">|keypad|col[1]~corein</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|clk~clkctrl</TD>
+<TD ALIGN="LEFT">|keypad|clk~clkctrl</TD>
+<TD ALIGN="LEFT">outclk</TD>
+</TR>
+</TABLE>
+<P><A NAME="7"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Missing 1-Value Coverage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+The following table displays output ports that do not toggle to 1 during simulation.<br>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Node Name</TH>
+<TH>Output Port Name</TH>
+<TH>Output Port Type</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|good</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|good</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector12~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector12~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now4ok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now4ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|detecok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|detecok</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector6~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector6~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|row[0]</TD>
+<TD ALIGN="LEFT">|keypad|row[0]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|row[1]</TD>
+<TD ALIGN="LEFT">|keypad|row[1]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|row[2]</TD>
+<TD ALIGN="LEFT">|keypad|row[2]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|row[3]</TD>
+<TD ALIGN="LEFT">|keypad|row[3]</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|good</TD>
+<TD ALIGN="LEFT">|keypad|good</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|col[3]</TD>
+<TD ALIGN="LEFT">|keypad|col[3]~corein</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+</TABLE>
+<P><A NAME="8"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Missing 0-Value Coverage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+The following table displays output ports that do not toggle to 0 during simulation.<br>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Node Name</TH>
+<TH>Output Port Name</TH>
+<TH>Output Port Type</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|good</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|good</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|bad2</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|bad2</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">|keypad|part1:p1|colq[3]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector12~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector12~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now4ok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now4ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|detecok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|detecok</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~5</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector13~5</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~3</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector10~3</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector6~0</TD>
+<TD ALIGN="LEFT">|keypad|part2:p2|Selector6~0</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|good</TD>
+<TD ALIGN="LEFT">|keypad|good</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|bad1</TD>
+<TD ALIGN="LEFT">|keypad|bad1</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|bad2</TD>
+<TD ALIGN="LEFT">|keypad|bad2</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|bad3</TD>
+<TD ALIGN="LEFT">|keypad|bad3</TD>
+<TD ALIGN="LEFT">padio</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|nrst</TD>
+<TD ALIGN="LEFT">|keypad|nrst~corein</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|col[3]</TD>
+<TD ALIGN="LEFT">|keypad|col[3]~corein</TD>
+<TD ALIGN="LEFT">combout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|keypad|nrst~clkctrl</TD>
+<TD ALIGN="LEFT">|keypad|nrst~clkctrl</TD>
+<TD ALIGN="LEFT">outclk</TD>
+</TR>
+</TABLE>
+<P><A NAME="9"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator INI Usage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Option</TH>
+<TH>Usage</TH>
+</TR>
+</TABLE>
+<P><A NAME="10"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator Messages</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<PRE>
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+    Info: Processing started: Mon Nov 23 15:49:10 2026
+Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off cdel-module-2 -c keypad
+Info: Using vector source file "C:/Users/nikit/Studies/ETSETB/CDEL/etsetb-cdel/module-2/part3_bad3.vwf"
+Info: Overwriting simulation input file with simulation results
+    Info: A backup of part3_bad3.vwf called keypad.sim_ori.vwf has been created in the db folder
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      84.04 %
+Info: Number of transitions in simulation is 680130
+Info: Vector file part3_bad3.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 154 megabytes
+    Info: Processing ended: Mon Nov 23 15:49:13 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:04
+</PRE>
+<HR>
+
+<A HREF="#top">Top</A>
+
+</BODY>
+
+</HTML>
+

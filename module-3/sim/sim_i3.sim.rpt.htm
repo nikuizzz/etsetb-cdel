@@ -1,0 +1,3967 @@
+<HTML>
+
+<HEAD>
+<TITLE>Simulator report for sim_i3</TITLE>
+</HEAD>
+
+<BODY>
+
+<A NAME="top"></A>
+
+<CENTER>
+<H1>Simulator report for sim_i3</H1>
+<H3>Mon Nov 23 16:11:23 2026<BR>
+Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition</H3>
+</CENTER>
+
+<P><HR></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Table of Contents</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<OL>
+<LI><A HREF="#1">Legal Notice</A></LI>
+<LI><A HREF="#2">Simulator Summary</A></LI>
+<LI><A HREF="#3">Simulator Settings</A></LI>
+<LI><A HREF="#4">Simulation Waveforms</A></LI>
+<LI><A HREF="#5">Coverage Summary</A></LI>
+<LI><A HREF="#6">Complete 1/0-Value Coverage</A></LI>
+<LI><A HREF="#7">Missing 1-Value Coverage</A></LI>
+<LI><A HREF="#8">Missing 0-Value Coverage</A></LI>
+<LI><A HREF="#9">Simulator INI Usage</A></LI>
+<LI><A HREF="#10">Simulator Messages</A></LI>
+</OL>
+
+<P><A NAME="1"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Legal Notice</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<PRE>Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+</PRE>
+
+<P><A NAME="2"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator Summary</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Type</TH>
+<TH>Value</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Start Time</TD>
+<TD ALIGN="LEFT">0 ps</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation End Time</TD>
+<TD ALIGN="LEFT">126.0 us</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Netlist Size</TD>
+<TD ALIGN="LEFT">518 nodes</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Coverage</TD>
+<TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;57.72 %</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total Number of Transitions</TD>
+<TD ALIGN="LEFT">3290</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation Breakpoints</TD>
+<TD ALIGN="LEFT">0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Family</TD>
+<TD ALIGN="LEFT">Cyclone II</TD>
+</TR>
+</TABLE>
+<P><A NAME="3"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator Settings</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Option</TH>
+<TH>Setting</TH>
+<TH>Default Value</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation mode</TD>
+<TD ALIGN="LEFT">Functional</TD>
+<TD ALIGN="LEFT">Timing</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Start time</TD>
+<TD ALIGN="LEFT">0 ns</TD>
+<TD ALIGN="LEFT">0 ns</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Simulation results format</TD>
+<TD ALIGN="LEFT">CVWF</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Vector input source</TD>
+<TD ALIGN="LEFT">sim_i3.vwf</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Add pins automatically to simulation output waveforms</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Check outputs</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Report simulation coverage</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Display complete 1/0 value coverage report</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Display missing 1-value coverage report</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Display missing 0-value coverage report</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Detect setup and hold time violations</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Detect glitches</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Disable timing delays in Timing Simulation</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Generate Signal Activity File</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Generate VCD File for PowerPlay Power Analyzer</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Group bus channels in simulation results</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Preserve fewer signal transitions to reduce memory requirements</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">On</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Trigger vector comparison with the specified mode</TD>
+<TD ALIGN="LEFT">INPUT_EDGE</TD>
+<TD ALIGN="LEFT">INPUT_EDGE</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Disable setup and hold time violations detection in input registers of bi-directional pins</TD>
+<TD ALIGN="LEFT">Off</TD>
+<TD ALIGN="LEFT">Off</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Overwrite waveform inputs</TD>
+<TD ALIGN="LEFT">on</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Overwrite Waveform Inputs With Simulation Outputs</TD>
+<TD ALIGN="LEFT">On</TD>
+<TD ALIGN="LEFT">&nbsp;</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Perform Glitch Filtering in Timing Simulation</TD>
+<TD ALIGN="LEFT">Auto</TD>
+<TD ALIGN="LEFT">Auto</TD>
+</TR>
+</TABLE>
+<P><A NAME="4"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulation Waveforms</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+Waveform report data cannot be output to HTML.<BR>
+Please use Quartus II to view the waveform report data.
+<P><A NAME="5"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Coverage Summary</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Type</TH>
+<TH>Value</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total coverage as a percentage</TD>
+<TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;57.72 %</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total nodes checked</TD>
+<TD ALIGN="LEFT">518</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports checked</TD>
+<TD ALIGN="LEFT">518</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with complete 1/0-value coverage</TD>
+<TD ALIGN="LEFT">299</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with no 1/0-value coverage</TD>
+<TD ALIGN="LEFT">206</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with no 1-value coverage</TD>
+<TD ALIGN="LEFT">210</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">Total output ports with no 0-value coverage</TD>
+<TD ALIGN="LEFT">215</TD>
+</TR>
+</TABLE>
+<P><A NAME="6"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Complete 1/0-Value Coverage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+The following table displays output ports that toggle between 1 and 0 during simulation.<br>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Node Name</TH>
+<TH>Output Port Name</TH>
+<TH>Output Port Type</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|abcdind~0</TD>
+<TD ALIGN="LEFT">|sim_i3|abcdind~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|abcdind~1</TD>
+<TD ALIGN="LEFT">|sim_i3|abcdind~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|abcdind~2</TD>
+<TD ALIGN="LEFT">|sim_i3|abcdind~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|abcdind</TD>
+<TD ALIGN="LEFT">|sim_i3|abcdind</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|key_eff</TD>
+<TD ALIGN="LEFT">|sim_i3|key_eff</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig[0]</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig[0]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|process_1~0</TD>
+<TD ALIGN="LEFT">|sim_i3|process_1~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|process_1~1</TD>
+<TD ALIGN="LEFT">|sim_i3|process_1~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~0</TD>
+<TD ALIGN="LEFT">|sim_i3|num~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~1</TD>
+<TD ALIGN="LEFT">|sim_i3|num~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~2</TD>
+<TD ALIGN="LEFT">|sim_i3|num~2</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~3</TD>
+<TD ALIGN="LEFT">|sim_i3|num~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~4</TD>
+<TD ALIGN="LEFT">|sim_i3|num~4</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~5</TD>
+<TD ALIGN="LEFT">|sim_i3|num~5</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~6</TD>
+<TD ALIGN="LEFT">|sim_i3|num~6</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~7</TD>
+<TD ALIGN="LEFT">|sim_i3|num~7</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~8</TD>
+<TD ALIGN="LEFT">|sim_i3|num~8</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~9</TD>
+<TD ALIGN="LEFT">|sim_i3|num~9</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~10</TD>
+<TD ALIGN="LEFT">|sim_i3|num~10</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~11</TD>
+<TD ALIGN="LEFT">|sim_i3|num~11</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~12</TD>
+<TD ALIGN="LEFT">|sim_i3|num~12</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~13</TD>
+<TD ALIGN="LEFT">|sim_i3|num~13</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~14</TD>
+<TD ALIGN="LEFT">|sim_i3|num~14</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~15</TD>
+<TD ALIGN="LEFT">|sim_i3|num~15</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~16</TD>
+<TD ALIGN="LEFT">|sim_i3|num~16</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~17</TD>
+<TD ALIGN="LEFT">|sim_i3|num~17</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~18</TD>
+<TD ALIGN="LEFT">|sim_i3|num~18</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~19</TD>
+<TD ALIGN="LEFT">|sim_i3|num~19</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~20</TD>
+<TD ALIGN="LEFT">|sim_i3|num~20</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~21</TD>
+<TD ALIGN="LEFT">|sim_i3|num~21</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~22</TD>
+<TD ALIGN="LEFT">|sim_i3|num~22</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~23</TD>
+<TD ALIGN="LEFT">|sim_i3|num~23</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~24</TD>
+<TD ALIGN="LEFT">|sim_i3|num~24</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~25</TD>
+<TD ALIGN="LEFT">|sim_i3|num~25</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~26</TD>
+<TD ALIGN="LEFT">|sim_i3|num~26</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~27</TD>
+<TD ALIGN="LEFT">|sim_i3|num~27</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~28</TD>
+<TD ALIGN="LEFT">|sim_i3|num~28</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~29</TD>
+<TD ALIGN="LEFT">|sim_i3|num~29</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~30</TD>
+<TD ALIGN="LEFT">|sim_i3|num~30</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num~31</TD>
+<TD ALIGN="LEFT">|sim_i3|num~31</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig~0</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig~1</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig~2</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig~2</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig~3</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig~4</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig~4</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig~5</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig~5</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|trick</TD>
+<TD ALIGN="LEFT">|sim_i3|trick</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[15]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[15]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[14]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[14]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[13]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[13]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[11]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[11]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[10]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[10]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[9]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[9]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[8]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[8]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[7]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[7]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[6]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[6]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[5]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[5]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[4]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[4]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[3]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[3]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[2]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[1]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[1]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[0]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[0]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig[2]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|ndig[1]</TD>
+<TD ALIGN="LEFT">|sim_i3|ndig[1]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~0</TD>
+<TD ALIGN="LEFT">|sim_i3|display~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~1</TD>
+<TD ALIGN="LEFT">|sim_i3|display~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~2</TD>
+<TD ALIGN="LEFT">|sim_i3|display~2</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~4</TD>
+<TD ALIGN="LEFT">|sim_i3|display~4</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~5</TD>
+<TD ALIGN="LEFT">|sim_i3|display~5</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~6</TD>
+<TD ALIGN="LEFT">|sim_i3|display~6</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~7</TD>
+<TD ALIGN="LEFT">|sim_i3|display~7</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~8</TD>
+<TD ALIGN="LEFT">|sim_i3|display~8</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~9</TD>
+<TD ALIGN="LEFT">|sim_i3|display~9</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~10</TD>
+<TD ALIGN="LEFT">|sim_i3|display~10</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~11</TD>
+<TD ALIGN="LEFT">|sim_i3|display~11</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~12</TD>
+<TD ALIGN="LEFT">|sim_i3|display~12</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~13</TD>
+<TD ALIGN="LEFT">|sim_i3|display~13</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~14</TD>
+<TD ALIGN="LEFT">|sim_i3|display~14</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~15</TD>
+<TD ALIGN="LEFT">|sim_i3|display~15</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|clk</TD>
+<TD ALIGN="LEFT">|sim_i3|clk</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|key</TD>
+<TD ALIGN="LEFT">|sim_i3|key</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|keycode[0]</TD>
+<TD ALIGN="LEFT">|sim_i3|keycode[0]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|keycode[1]</TD>
+<TD ALIGN="LEFT">|sim_i3|keycode[1]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|keycode[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|keycode[2]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|keycode[3]</TD>
+<TD ALIGN="LEFT">|sim_i3|keycode[3]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|trick_o</TD>
+<TD ALIGN="LEFT">|sim_i3|trick_o</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|key_eff_o</TD>
+<TD ALIGN="LEFT">|sim_i3|key_eff_o</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|shift</TD>
+<TD ALIGN="LEFT">|sim_i3|shift</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[0]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[0]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[1]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[1]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[2]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[3]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[3]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[4]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[4]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[5]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[5]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[6]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[6]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[7]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[7]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[8]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[8]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[9]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[9]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[10]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[10]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[11]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[11]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[13]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[13]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[14]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[14]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[15]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[15]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|msg[0]</TD>
+<TD ALIGN="LEFT">|sim_i3|msg[0]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcdind~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcdind~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcdind~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcdind~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcdind</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcdind</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|astind</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|astind</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|almind</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|almind</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~2</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~4</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~6</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~7</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~8</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~9</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~10</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~12</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~12</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~13</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~13</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~14</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~14</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~15</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~15</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~16</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~16</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~18</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~18</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~19</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~19</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~20</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~20</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~21</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~21</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~22</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~22</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~24</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~24</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~25</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~25</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~26</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~26</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~27</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~27</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~28</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~28</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~30</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~30</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~31</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~31</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~32</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~32</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~33</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~33</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~34</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~34</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~36</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~36</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~37</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~37</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~38</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~38</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~39</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~39</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~40</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~40</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~42</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~42</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~43</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~43</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~44</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~44</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~45</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~45</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~46</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~46</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~49</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~49</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~50</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~50</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~52</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~52</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~53</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~53</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~54</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~54</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~56</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~56</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~57</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~57</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~58</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~58</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~59</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~59</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~60</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~60</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~62</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~62</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~63</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~63</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~64</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~64</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~65</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~65</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~66</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~66</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~67</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~67</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~68</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~68</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~70</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~70</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~71</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~71</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~72</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~72</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~74</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~74</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~75</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~75</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~76</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~76</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~77</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~77</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~78</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~78</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~79</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~79</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~80</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~80</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~82</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~82</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~83</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~83</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~84</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~84</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~85</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~85</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~86</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~86</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~88</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~88</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~90</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~90</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~91</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~91</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~92</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~92</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~93</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~93</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~94</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~94</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~95</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~95</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~96</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~96</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~97</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~97</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~98</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~98</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~99</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~99</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~100</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~100</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~102</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~102</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~104</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~104</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~105</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~105</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~106</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~106</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~107</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~107</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~108</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~108</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~110</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~110</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~111</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~111</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~112</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~112</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~114</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~114</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~116</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~116</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~117</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~117</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~118</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~118</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~119</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~119</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~120</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~120</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~122</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~122</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~123</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~123</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~124</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~124</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~125</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~125</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|WideOr0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|WideOr0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.waiting</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.start</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now1ok</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now1ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now2ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now3ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now3ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now4ok</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now4ok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now4ko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now4ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.seqok</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|WideNor0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|WideNor0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|code[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|code[2]</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|code[1]</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|code[1]</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcd_ok</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcd_ok</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcd_ko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bcd_ko</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|detecok</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|detecok</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|shift~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|shift~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|shift</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|shift</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~2</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~8</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[0]</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[0]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~20</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~20</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~138</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~138</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~31</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~31</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~141</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~141</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|code[0]</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|code[0]</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~145</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~145</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~149</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~149</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~153</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~153</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~155</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~155</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~157</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~157</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~159</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~159</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~161</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~161</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~167</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~167</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector12~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector12~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Add0~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Add0~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Add0~1</TD>
+<TD ALIGN="LEFT">|sim_i3|Add0~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Add0~2</TD>
+<TD ALIGN="LEFT">|sim_i3|Add0~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Equal0~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Equal0~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Equal1~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Equal1~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Equal4~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Equal4~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal0~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal0~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal1~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal1~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Equal2~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+</TABLE>
+<P><A NAME="7"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Missing 1-Value Coverage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+The following table displays output ports that do not toggle to 1 during simulation.<br>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Node Name</TH>
+<TH>Output Port Name</TH>
+<TH>Output Port Type</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[12]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[12]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~3</TD>
+<TD ALIGN="LEFT">|sim_i3|display~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|bad1</TD>
+<TD ALIGN="LEFT">|sim_i3|bad1</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[12]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[12]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|msg[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|msg[2]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~5</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~11</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~17</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~17</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~23</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~23</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~29</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~29</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~35</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~35</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~41</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~41</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~47</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~47</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~48</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~48</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~51</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~51</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~55</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~55</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~61</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~61</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~69</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~69</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~73</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~73</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~81</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~81</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~87</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~87</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~89</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~89</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~101</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~101</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~103</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~103</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~109</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~109</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~113</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~113</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~115</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~115</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~121</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~121</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~126</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~126</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~127</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~127</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~128</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~128</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~129</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~129</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~130</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~130</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~131</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~131</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~132</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~132</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~133</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~133</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~134</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~134</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~135</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~135</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~136</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~136</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~137</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~137</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|detecko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|detecko</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~2</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~4</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~5</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~6</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~7</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~8</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~9</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~10</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~11</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~12</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~12</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~13</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~13</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~14</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~14</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~15</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~15</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~16</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~16</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~17</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~17</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~18</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~18</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~19</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~19</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~6</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[2]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~21</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~21</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~139</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~139</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad1~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad1~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~23</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~23</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~25</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~25</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~35</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~35</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~147</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~147</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~151</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~151</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~163</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~163</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~171</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~171</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Equal2~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Equal2~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Equal3~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Equal3~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+</TABLE>
+<P><A NAME="8"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Missing 0-Value Coverage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+The following table displays output ports that do not toggle to 0 during simulation.<br>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Node Name</TH>
+<TH>Output Port Name</TH>
+<TH>Output Port Type</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|num[12]</TD>
+<TD ALIGN="LEFT">|sim_i3|num[12]</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display~3</TD>
+<TD ALIGN="LEFT">|sim_i3|display~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|nrst</TD>
+<TD ALIGN="LEFT">|sim_i3|nrst</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|good</TD>
+<TD ALIGN="LEFT">|sim_i3|good</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|bad1</TD>
+<TD ALIGN="LEFT">|sim_i3|bad1</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|display[12]</TD>
+<TD ALIGN="LEFT">|sim_i3|display[12]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|msg[1]</TD>
+<TD ALIGN="LEFT">|sim_i3|msg[1]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|msg[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|msg[2]</TD>
+<TD ALIGN="LEFT">pin_out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~5</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~11</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~17</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~17</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~23</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~23</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~29</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~29</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~35</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~35</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~41</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~41</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~47</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~47</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~48</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~48</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~51</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~51</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~55</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~55</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~61</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~61</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~69</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~69</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~73</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~73</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~81</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~81</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~87</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~87</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~89</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~89</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~101</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~101</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~103</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~103</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~109</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~109</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~113</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~113</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~115</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~115</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~121</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~121</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~126</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~126</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~127</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~127</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~128</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~128</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~129</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~129</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~130</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~130</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~131</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~131</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~132</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~132</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~133</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~133</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~134</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~134</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~135</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~135</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~136</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~136</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~137</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~137</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now1ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.now2ko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet.seqko</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|detecko</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|detecko</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~2</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~3</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~4</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~5</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~6</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~7</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~8</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~9</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~10</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~11</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~12</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~12</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~13</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~13</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~14</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~14</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~15</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~15</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~16</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~16</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~17</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~17</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~18</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~18</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~19</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~19</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|good_i</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|good_i</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err0</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err1</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err2</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~0</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong~1</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt.err3</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|wrong</TD>
+<TD ALIGN="LEFT">regout</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~6</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg~7</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[2]</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[2]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[1]</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|msg[1]</TD>
+<TD ALIGN="LEFT">out</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad1~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad1~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~23</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~23</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~25</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|errcnt~25</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|bad3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~147</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~147</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~151</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~151</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~163</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|seqdet~163</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector0~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector1~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector2~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector3~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector4~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector5~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector6~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector7~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector8~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector9~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector10~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~4</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~4</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~5</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~5</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~6</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~6</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~7</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~7</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~8</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~8</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~9</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~9</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~10</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~10</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~11</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector11~11</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector12~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector12~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector13~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector14~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector15~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~0</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~1</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~1</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~2</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~2</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~3</TD>
+<TD ALIGN="LEFT">|sim_i3|part2b:p2|Selector16~3</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Equal2~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Equal2~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">|sim_i3|Equal3~0</TD>
+<TD ALIGN="LEFT">|sim_i3|Equal3~0</TD>
+<TD ALIGN="LEFT">out0</TD>
+</TR>
+</TABLE>
+<P><A NAME="9"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator INI Usage</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Option</TH>
+<TH>Usage</TH>
+</TR>
+</TABLE>
+<P><A NAME="10"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Simulator Messages</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<PRE>
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
+    Info: Copyright (C) 1991-2010 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Mon Nov 23 16:11:23 2026
+Info: Command: quartus_sim sim -c sim_i3 --mode=functional --vector_source=sim_i3.vwf --overwrite_waveform=on
+Info: Using vector source file "C:/Users/nikit/Studies/ETSETB/CDEL/etsetb-cdel/module-2/sim/sim_i3.vwf"
+Info: Overwriting simulation input file with simulation results
+    Info: A backup of sim_i3.vwf called sim_i3.sim_ori.vwf has been created in the db folder
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      57.72 %
+Info: Number of transitions in simulation is 3290
+Info: Vector file sim_i3.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 144 megabytes
+    Info: Processing ended: Mon Nov 23 16:11:23 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+</PRE>
+<HR>
+
+<A HREF="#top">Top</A>
+
+</BODY>
+
+</HTML>
+
