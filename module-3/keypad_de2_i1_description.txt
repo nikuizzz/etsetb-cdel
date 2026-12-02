@@ -1,3 +1,0 @@
-Revision name:      keypad_de2_i1
-Created on:         Wednesday, November 18, 2026
-Based on :          keypard_de2_i1

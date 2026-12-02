@@ -27,11 +27,6 @@ DATE = "16:39:08  November 23, 2026"
 
 # Revisions
 
-PROJECT_REVISION = "keypad_de2_i4"
-PROJECT_REVISION = "keypad_de2_i3"
-PROJECT_REVISION = "keypad_de2_i2"
-PROJECT_REVISION = "cdel-module-2"
-PROJECT_REVISION = "keypad_de2_i1"
-PROJECT_REVISION = "keypad"
 PROJECT_REVISION = "keypad_de2"
-PROJECT_REVISION = "keypad_de2_i5"
+PROJECT_REVISION = "cdel-module-2"
+PROJECT_REVISION = "keypad"
