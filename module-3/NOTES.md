@@ -15,23 +15,15 @@ Other revisions in the .qpf (`keypad`, `cdel-module-3`) are inherited from modul
 - LCD shows the typed digits on line 2: `LCD_int` has new ports `run2` (request, falling-edge handshake like `run`) and `digits(15 downto 0)` (F = empty -> space). New FSM states `addr1/addr2` set the DDRAM address 0x40. The top-level handshake handles `run` and `run2`.
 - Top-level switch port is named `DPDT_SW` (not `SW`): it must match the names in `DE2_pin_assignments.csv` / .qsf, otherwise the switches get no pins.
 
-## Improvement 1: change of code from the keypad (revision `keypad_de2_i1`)
-Files: `keypad_de2_i1.vhd` (top), `part2c.vhd` (copy of part2b + code change), `LCD_int_i1.vhd` (copy of LCD_int + 4 messages). Base revision `keypad_de2` is untouched.
-- Sequence: `*` old_code `A` (= ENTER) new_code `#` new_code `#`. Typed digits are shown on LCD line 2 as usual; the line is cleared at each phase change.
-- If the old code is wrong, `A` behaves like `#` with a wrong code (error counter, LEDs, "Wrong Code!", lock after 3).
-- `part2c`: new FSM states `cfgnew, cfgcnf, cfgok, cfgko`; new output `clr` (clear digits: `*` or phase change; the top-level uses it instead of testing key `*` itself); secret code now lives in a register `code_reg`: loaded from SW15..0 (synchronised) whenever a switch moves, overwritten by a successful change (last one wins).
-- **LCD messages grow to 0..9** (`msg` / `message` ports are now `integer range 0 to 9`): 6 "Enter new code", 7 "Confirm new code", 8 "Code changed!", 9 "Codes differ!". `serial_com` must accept `message` 0 to 9 and send these texts too.
-- Analysis & synthesis OK in Quartus 9.1 (no latches). Not simulated and not tested on the board yet.
-
-## Improvement 2: RS-232 serial_com (revision `keypad_de2_i2`)
-Files: `serial_com.vhd`, `keypad_de2_i2.vhd` (= `keypad_de2` + `serial_com` instance + `UART_TXD` port; the pin is already in the .qsf). Based on `keypad_de2`, independent of i1 (merge both in a later revision).
-- Entity: `serial_com(clk, nrst, message 0..9, digits(15..0), UART_TXD)`, generic `CLKDIV = 5208` (50 MHz / 9600 baud). Instantiated with `clk => OSC_50`, `message => msg`, `digits => num`.
-- Format: 9600 baud, 8 data bits, no parity, 1 start, 1 stop. When the message changes: `text CR LF`. When the digits change: `CR digits` (line rewritten while it grows; `CR LF` is added before the next message if a digits line is open). Empty digits (all F) send nothing. Message texts = LCD_int texts, incl. messages 6..9 of i1.
-- `message`/`digits` come from the sclk domain: 2-FF synchroniser + they must be unchanged for 16 cycles of clk before being used.
-- Simulated (Quartus functional simulation of `serial_com` alone, CLKDIV = 2): output decoded = `Press * to start CRLF, Enter PIN Code CRLF, CR1 CR12 CR124 CR1248, CRLF Right Code! CRLF, Press * to start CRLF`. Analysis & synthesis of the top level OK. Not tested on the board yet (PC: 9600 8N1, any terminal on the COM port).
+## Integrated design: revision `keypad_de2_i2` (lab mate: trick, cursor, code change; us: serial_com)
+- `keypad_de2_i2.vhd` is the working top-level of the lab mate (trick mode, cursor with KEY(1)/KEY(2), change of code) with the `serial_com` instance added. The old separate draft `keypad_de2_i1` (part2c, LCD_int_i1) was removed because the lab mate's `part2b`/`LCD_int` already do the code change.
+- `serial_com.vhd` sends to the RS-232 port (UART_TXD pin already in the .qsf) the same message and digits as the LCD (`message => msg`, `digits => lcd_digits`). Each time message or digits change it sends one line: 16 characters of the message, a space, the 4 digits (space = empty), CR, LF.
+- RS-232 format: 1 start bit, 8 data bits LSB first, 1 stop bit, no parity. It runs on `sclk` (no synchroniser needed): bit rate = sclk / CLKDIV. With sclk = q(10) = 24.4 kHz and `CLKDIV => 20`: 1221 bit/s (target 1200, error 1.7 %). **If sclk changes, change the generic `CLKDIV` in the top level (= sclk / 1200).**
+- The message texts in `serial_com` (index 1..9) must be the same as in `LCD_int`: 1 Press * to start, 2 Enter PIN Code, 3 Right Code!, 4 Wrong Code!, 5 System Locked, 6 Enter new code, 7 Confirm new code, 8 Code changed!, 9 Codes differ!. Messages 6..9 were chosen by us in a draft: if `LCD_int` of the lab mate uses other texts or numbers, update the table `TXT` in `serial_com.vhd`.
+- Tested: Quartus functional simulation of `serial_com` alone (bytes decoded as expected). Not tested yet on the board (PC terminal: 1200 8N1 on the COM port; bit rate is 1221 so most terminals accept it).
 
 ## Pending (split decided with the lab partner)
-- Code change + cursor: `part2b`, `LCD_int`, top-level (lab mate; code change first draft in `keypad_de2_i1`).
+- Code change + cursor: `part2b`, `LCD_int`, top-level (lab mate).
 - RS-232: `serial_com.vhd` (the owner of this repo; first version done, see improvement 2). Interface:
   `clk, nrst : in; message : in integer range 0 to 9; digits : in std_logic_vector(15 downto 0); UART_TXD : out`.
   `message` range is now 0 to 9 (see improvement 1).

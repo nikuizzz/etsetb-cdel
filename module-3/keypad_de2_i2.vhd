@@ -12,7 +12,8 @@ entity keypad_de2_i2 is
          LED_RED   : out   std_logic_vector(17 downto 0);
          HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7 : out std_logic_vector(6 downto 0);
          LCD_DATA  : inout std_logic_vector(7 downto 0);
-         LCD_ON, LCD_BLON, LCD_EN, LCD_RW, LCD_RS : out std_logic );
+         LCD_ON, LCD_BLON, LCD_EN, LCD_RW, LCD_RS : out std_logic;
+         UART_TXD  : out   std_logic );                                -- MODULE 3 (serial): TX pin of the RS-232 port
 end keypad_de2_i2;
 
 architecture arc of keypad_de2_i2 is
@@ -50,6 +51,14 @@ architecture arc of keypad_de2_i2 is
            run2                      : in    std_logic;                       -- MODULE 3 (step 3): new port of LCD_int, digits request
            digits                    : in    std_logic_vector(15 downto 0);   -- MODULE 3 (step 3): new port of LCD_int, digits to show
            cursor                    : in    integer range 0 to 3 );          -- MODULE 3 (cursor): new port of LCD_int, cursor position
+  end component;
+
+  component serial_com                                         -- MODULE 3 (serial): RS-232 transmitter
+    generic ( CLKDIV : integer := 20 );
+    port ( clk, nrst : in  std_logic;
+           message   : in  integer range 0 to 9;
+           digits    : in  std_logic_vector(15 downto 0);
+           UART_TXD  : out std_logic );
   end component;
 
   component clock_div
@@ -191,4 +200,10 @@ begin
                run2 => run2, digits => lcd_digits,          -- MODULE 3 (trick): digits request, typed digits or secret sequence (was: num)
                cursor => cur_s );                           -- MODULE 3 (cursor): cursor position
   LCD_BLON <= '1';
+
+  -- MODULE 3 (serial): the same message and digits as the LCD are sent to the PC
+  -- sclk = q(10) = 24.4 kHz -> CLKDIV = 20 gives 1221 bit/s (target 1200)
+  serial : serial_com
+    generic map ( CLKDIV => 20 )
+    port map ( clk => sclk, nrst => nrst, message => msg, digits => lcd_digits, UART_TXD => UART_TXD );
 end arc;
