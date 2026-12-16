@@ -20,7 +20,8 @@ Other revisions in the .qpf (`keypad`, `cdel-module-3`) are inherited from modul
 - `serial_com.vhd` sends to the RS-232 port (UART_TXD pin already in the .qsf) the same message and digits as the LCD (`message => msg`, `digits => lcd_digits`). Each time message or digits change it sends one line: 16 characters of the message, a space, the 4 digits (space = empty), CR, LF.
 - RS-232 format: 1 start bit, 8 data bits LSB first, 1 stop bit, no parity. It runs on `sclk` (no synchroniser needed): bit rate = sclk / BIT_PERIOD. With sclk = q(10) = 24.4 kHz and `BIT_PERIOD => 20`: 1221 bit/s (target 1200, error 1.7 %). **If sclk changes, change the generic `BIT_PERIOD` in the top level (= sclk / 1200).**
 - The message texts in `serial_com` (index 1..9) must be the same as in `LCD_int`: 1 Press * to start, 2 Enter PIN Code, 3 Right Code!, 4 Wrong Code!, 5 System Locked, 6 Enter new code, 7 Confirm new code, 8 Code changed!, 9 Codes differ!. Messages 6..9 were chosen by us in a draft: if `LCD_int` of the lab mate uses other texts or numbers, update the table `MESSAGES` in `serial_com.vhd`.
-- Tested: Quartus functional simulation of `serial_com` alone (bytes decoded as expected). Not tested yet on the board (PC terminal: 1200 8N1 on the COM port; bit rate is 1221 so most terminals accept it).
+- Tested: Quartus functional simulation of `serial_com` alone, and on the board with the full `keypad_de2_i2` revision (Arduino IDE Serial Monitor, 1200 baud, 8N1, USB-RS232 adapter): OK.
+- `LCD_int.vhd` (the lab mate's version was not on Git) was completed by us: port `cursor` (0..3), `message` range 0 to 9, texts of messages 6..9 (same as `MESSAGES` in `serial_com`), new states `cur1/cur2` that put the blinking cursor on line 2 at 0x40 + cursor after the 4 digits are written.
 
 ## Pending (split decided with the lab partner)
 - Code change + cursor: `part2b`, `LCD_int`, top-level (lab mate).

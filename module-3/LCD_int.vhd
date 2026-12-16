@@ -9,21 +9,23 @@ entity LCD_int is
          DB_LCD 					: inout std_logic_vector (7 downto 0);
     	 LON, LEN, LWRN, LRS, busy 	: out std_logic;
     	 run						: in std_logic;
-    	 message 					: in integer range 0 to 5;
+    	 message 					: in integer range 0 to 9;           -- MODULE 3 (code change): messages 6..9 added (was: 0 to 5)
     	 run2						: in std_logic;                      -- MODULE 3: request to (re)write the digits on line 2 (active on falling edge, like run)
-    	 digits						: in std_logic_vector(15 downto 0) ); -- MODULE 3: the 4 digits to show (num register of the top level, F = empty)
+    	 digits						: in std_logic_vector(15 downto 0);  -- MODULE 3: the 4 digits to show (num register of the top level, F = empty)
+    	 cursor						: in integer range 0 to 3 );         -- MODULE 3 (cursor): position of the cursor on line 2 (0 = leftmost digit)
 end LCD_int;
 
 architecture behaviour of LCD_int is
 
    type lcd_machine is ( delay, set1, set2, onoff1, onoff2, mode1, mode2,
 						waiting, clear1, clear2, char1, char2, read1, read2,
-						addr1, addr2 );                             -- MODULE 3: new states, "set DDRAM address" command (go to line 2)
+						addr1, addr2,                               -- MODULE 3: new states, "set DDRAM address" command (go to line 2)
+						cur1, cur2 );                               -- MODULE 3 (cursor): new states, "set DDRAM address" command (put the cursor on its digit)
    signal lcd_st 	: lcd_machine;
    signal lcdctrl 	: std_logic_vector(2 downto 0);
    signal data		: std_logic_vector(7 downto 0);
    signal ch		: character;
-   signal add	  	: integer range 80 downto 0;
+   signal add	  	: integer range 144 downto 0;                -- MODULE 3 (code change): 9 messages of 16 characters (was: 80 downto 0)
    signal counter   : integer range 16 downto 0;
    signal run_d     : std_logic;
    signal go        : std_logic_vector (1 downto 0);
@@ -32,6 +34,7 @@ architecture behaviour of LCD_int is
    signal line2     : std_logic;                     -- MODULE 3: '1' while writing the digits on line 2, '0' while writing a message
    signal nib       : std_logic_vector(3 downto 0);  -- MODULE 3: digit currently written (4 bits)
    signal ddata     : std_logic_vector(7 downto 0);  -- MODULE 3: ASCII code of that digit
+   signal curaddr   : std_logic_vector(7 downto 0);  -- MODULE 3 (cursor): "set DDRAM address" command, 0x40 + cursor
 
 begin
 
@@ -73,6 +76,14 @@ go2 <= run2 & run2_d;                                -- MODULE 3: falling edge d
 							  lcd_st <= clear1; add <= 48;	 -- Message 4
 					       elsif message = 5 then
 							  lcd_st <= clear1; add <= 64; 	 -- Message 5
+					       elsif message = 6 then
+							  lcd_st <= clear1; add <= 80; 	 -- Message 6   MODULE 3 (code change)
+					       elsif message = 7 then
+							  lcd_st <= clear1; add <= 96; 	 -- Message 7   MODULE 3 (code change)
+					       elsif message = 8 then
+							  lcd_st <= clear1; add <= 112; 	 -- Message 8   MODULE 3 (code change)
+					       elsif message = 9 then
+							  lcd_st <= clear1; add <= 128; 	 -- Message 9   MODULE 3 (code change)
 						   else
 							  lcd_st <= waiting;
 						   end if;
@@ -90,7 +101,10 @@ go2 <= run2 & run2_d;                                -- MODULE 3: falling edge d
         when char2  => lcd_st <= read1;
         when read1  => if DB_LCD(7)='1' then
 							lcd_st <= read2;
-						elsif counter = 16 or (line2 = '1' and counter = 3) then -- MODULE 3: stop after 4 characters on line 2
+						elsif line2 = '1' and counter = 3 then                 -- MODULE 3 (cursor): 4 digits written (was: or-ed with counter = 16)
+							lcd_st <= cur1;                                     -- MODULE 3 (cursor): then put the cursor on its digit (was: waiting)
+							counter <= 0;
+						elsif counter = 16 then                                -- end of a message
 							lcd_st <= waiting;
 							counter <= 0;
 						else
@@ -100,7 +114,10 @@ go2 <= run2 & run2_d;                                -- MODULE 3: falling edge d
 						end if;
         when read2  => if DB_LCD(7)='1' then
 							lcd_st <= read1;
-						elsif counter = 16 or (line2 = '1' and counter = 3) then -- MODULE 3: same condition as read1
+						elsif line2 = '1' and counter = 3 then                 -- MODULE 3 (cursor): 4 digits written (was: or-ed with counter = 16)
+							lcd_st <= cur1;                                     -- MODULE 3 (cursor): then put the cursor on its digit (was: waiting)
+							counter <= 0;
+						elsif counter = 16 then                                -- end of a message
 							lcd_st <= waiting;
 							counter <= 0;
 						else
@@ -108,6 +125,9 @@ go2 <= run2 & run2_d;                                -- MODULE 3: falling edge d
 							counter <= counter+1;
 							add <= add+1;
 							end if;
+	    -------- Cursor on line 2 ---------------                             -- MODULE 3 (cursor): new block
+        when cur1   => lcd_st <= cur2;                                       -- MODULE 3 (cursor): set DDRAM address 0x40 + cursor, first half
+        when cur2   => lcd_st <= waiting;                                    -- MODULE 3 (cursor): second half, the blinking cursor is now on its digit
      end case;
     end if;
   end process LCD_FSM;
@@ -123,8 +143,8 @@ LEN  <= lcdctrl(0);
 LON  <= '1';
 
 with lcd_st select
-	lcdctrl <= "001" when set1|onoff1|mode1|clear1|addr1,           -- MODULE 3: addr1 is a command, like clear1
-			"000" when set2|onoff2|mode2|clear2|addr2,              -- MODULE 3: addr2 is a command, like clear2
+	lcdctrl <= "001" when set1|onoff1|mode1|clear1|addr1|cur1,      -- MODULE 3: addr1 and cur1 are commands, like clear1
+			"000" when set2|onoff2|mode2|clear2|addr2|cur2,         -- MODULE 3: addr2 and cur2 are commands, like clear2
 			"101" when char1,
 			"100" when char2,
 			"010" when read1,
@@ -140,7 +160,11 @@ with lcd_st select
 		"00000001" when clear1|clear2,
 		"00000110" when mode1|mode2,
 		"11000000" when addr1|addr2,                                 -- MODULE 3: set DDRAM address 0x40 = beginning of line 2
+		curaddr    when cur1|cur2,                                   -- MODULE 3 (cursor): set DDRAM address 0x40 + cursor
 		"00000010" when others;
+
+-- MODULE 3 (cursor): "set DDRAM address" command = 1 + 7-bit address; line 2 starts at 0x40, so 0xC0 + cursor
+curaddr <= "110000" & conv_std_logic_vector(cursor, 2);
 
 -- MODULE 3: choice of the digit to write (counter 0 = leftmost = oldest digit)
 nib <= digits(15 downto 12) when counter = 0 else                    -- MODULE 3: 1st digit
@@ -223,5 +247,64 @@ with add select
 		'e' when 75,
 		'd' when 76,
 		' ' when 77 to 79,
+		'E' when 80,  -----MESSAGE 6 "Enter new code"    -- MODULE 3 (code change)
+		'n' when 81,
+		't' when 82,
+		'e' when 83,
+		'r' when 84,
+		' ' when 85,
+		'n' when 86,
+		'e' when 87,
+		'w' when 88,
+		' ' when 89,
+		'c' when 90,
+		'o' when 91,
+		'd' when 92,
+		'e' when 93,
+		' ' when 94 to 95,
+		'C' when 96,  -----MESSAGE 7 "Confirm new code"    -- MODULE 3 (code change)
+		'o' when 97,
+		'n' when 98,
+		'f' when 99,
+		'i' when 100,
+		'r' when 101,
+		'm' when 102,
+		' ' when 103,
+		'n' when 104,
+		'e' when 105,
+		'w' when 106,
+		' ' when 107,
+		'c' when 108,
+		'o' when 109,
+		'd' when 110,
+		'e' when 111,
+		'C' when 112,  -----MESSAGE 8 "Code changed!"    -- MODULE 3 (code change)
+		'o' when 113,
+		'd' when 114,
+		'e' when 115,
+		' ' when 116,
+		'c' when 117,
+		'h' when 118,
+		'a' when 119,
+		'n' when 120,
+		'g' when 121,
+		'e' when 122,
+		'd' when 123,
+		'!' when 124,
+		' ' when 125 to 127,
+		'C' when 128,  -----MESSAGE 9 "Codes differ!"    -- MODULE 3 (code change)
+		'o' when 129,
+		'd' when 130,
+		'e' when 131,
+		's' when 132,
+		' ' when 133,
+		'd' when 134,
+		'i' when 135,
+		'f' when 136,
+		'f' when 137,
+		'e' when 138,
+		'r' when 139,
+		'!' when 140,
+		' ' when 141 to 143,
 	    ' ' when others;
 end behaviour;
