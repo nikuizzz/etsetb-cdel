@@ -1,5 +1,5 @@
 Analysis & Synthesis report for keypad_de2_i2
-Wed Dec 02 15:47:11 2026
+Wed Dec 16 11:05:46 2026
 Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
 
 
@@ -13,21 +13,20 @@ Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
   5. Analysis & Synthesis Source Files Read
   6. Analysis & Synthesis Resource Usage Summary
   7. Analysis & Synthesis Resource Utilization by Entity
-  8. State Machine - |keypad_de2_i2|serial_com:serial|fst
+  8. State Machine - |keypad_de2_i2|serial_com:serial|itx_state
   9. State Machine - |keypad_de2_i2|LCD_int:lcd|lcd_st
  10. State Machine - |keypad_de2_i2|part2b:p2|errcnt
  11. State Machine - |keypad_de2_i2|part2b:p2|seqdet
  12. State Machine - |keypad_de2_i2|part1:p1|curr_st
  13. Registers Removed During Synthesis
- 14. Removed Registers Triggering Further Register Optimizations
- 15. General Register Statistics
- 16. Inverted Register Statistics
- 17. Multiplexer Restructuring Statistics (Restructuring Performed)
- 18. Parameter Settings for User Entity Instance: serial_com:serial
- 19. Port Connectivity Checks: "serial_com:serial"
- 20. Port Connectivity Checks: "hex_disps:displays"
- 21. Port Connectivity Checks: "clock_div:cdiv"
- 22. Analysis & Synthesis Messages
+ 14. General Register Statistics
+ 15. Inverted Register Statistics
+ 16. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 17. Parameter Settings for User Entity Instance: serial_com:serial
+ 18. Port Connectivity Checks: "hex_disps:displays"
+ 19. Port Connectivity Checks: "part2b:p2"
+ 20. Port Connectivity Checks: "clock_div:cdiv"
+ 21. Analysis & Synthesis Messages
 
 
 
@@ -53,15 +52,15 @@ applicable agreement for further details.
 +-----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                      ;
 +------------------------------------+----------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Wed Dec 02 15:47:11 2026        ;
+; Analysis & Synthesis Status        ; Successful - Wed Dec 16 11:05:45 2026        ;
 ; Quartus II Version                 ; 9.1 Build 350 03/24/2010 SP 2 SJ Web Edition ;
 ; Revision Name                      ; keypad_de2_i2                                ;
 ; Top-level Entity Name              ; keypad_de2_i2                                ;
 ; Family                             ; Cyclone II                                   ;
-; Total logic elements               ; 809                                          ;
-;     Total combinational functions  ; 709                                          ;
-;     Dedicated logic registers      ; 322                                          ;
-; Total registers                    ; 322                                          ;
+; Total logic elements               ; 830                                          ;
+;     Total combinational functions  ; 757                                          ;
+;     Dedicated logic registers      ; 272                                          ;
+; Total registers                    ; 272                                          ;
 ; Total pins                         ; 128                                          ;
 ; Total virtual pins                 ; 0                                            ;
 ; Total memory bits                  ; 0                                            ;
@@ -183,27 +182,27 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +---------------------------------------------+--------+
 ; Resource                                    ; Usage  ;
 +---------------------------------------------+--------+
-; Estimated Total logic elements              ; 809    ;
+; Estimated Total logic elements              ; 830    ;
 ;                                             ;        ;
-; Total combinational functions               ; 709    ;
+; Total combinational functions               ; 757    ;
 ; Logic element usage by number of LUT inputs ;        ;
-;     -- 4 input functions                    ; 422    ;
-;     -- 3 input functions                    ; 106    ;
-;     -- <=2 input functions                  ; 181    ;
+;     -- 4 input functions                    ; 478    ;
+;     -- 3 input functions                    ; 123    ;
+;     -- <=2 input functions                  ; 156    ;
 ;                                             ;        ;
 ; Logic elements by mode                      ;        ;
-;     -- normal mode                          ; 630    ;
-;     -- arithmetic mode                      ; 79     ;
+;     -- normal mode                          ; 696    ;
+;     -- arithmetic mode                      ; 61     ;
 ;                                             ;        ;
-; Total registers                             ; 322    ;
-;     -- Dedicated logic registers            ; 322    ;
+; Total registers                             ; 272    ;
+;     -- Dedicated logic registers            ; 272    ;
 ;     -- I/O registers                        ; 0      ;
 ;                                             ;        ;
 ; I/O pins                                    ; 128    ;
 ; Maximum fan-out node                        ; KEY[0] ;
-; Maximum fan-out                             ; 312    ;
-; Total fan-out                               ; 3529   ;
-; Average fan-out                             ; 3.04   ;
+; Maximum fan-out                             ; 246    ;
+; Total fan-out                               ; 3558   ;
+; Average fan-out                             ; 3.07   ;
 +---------------------------------------------+--------+
 
 
@@ -212,62 +211,64 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +-------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------+--------------+
 ; Compilation Hierarchy Node                                        ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                      ; Library Name ;
 +-------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------+--------------+
-; |keypad_de2_i2                                                    ; 709 (108)         ; 322 (66)     ; 0           ; 0            ; 0       ; 0         ; 128  ; 0            ; |keypad_de2_i2                                                                           ; work         ;
+; |keypad_de2_i2                                                    ; 757 (92)          ; 272 (56)     ; 0           ; 0            ; 0       ; 0         ; 128  ; 0            ; |keypad_de2_i2                                                                           ; work         ;
 ;    |CLK_LOCK:clklk2|                                              ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|CLK_LOCK:clklk2                                                           ;              ;
 ;       |CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component| ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|CLK_LOCK:clklk2|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component ;              ;
 ;    |CLK_LOCK:clklk|                                               ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|CLK_LOCK:clklk                                                            ;              ;
 ;       |CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component| ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component  ;              ;
-;    |LCD_int:lcd|                                                  ; 131 (131)         ; 31 (31)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|LCD_int:lcd                                                               ;              ;
+;    |LCD_int:lcd|                                                  ; 223 (223)         ; 34 (34)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|LCD_int:lcd                                                               ;              ;
 ;    |clock_div:cdiv|                                               ; 15 (15)           ; 15 (15)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|clock_div:cdiv                                                            ;              ;
-;    |hex_disps:displays|                                           ; 28 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays                                                        ;              ;
-;       |BCD7seg:display0|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display0                                       ;              ;
-;       |BCD7seg:display1|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display1                                       ;              ;
-;       |BCD7seg:display2|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display2                                       ;              ;
-;       |BCD7seg:display3|                                          ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display3                                       ;              ;
+;    |hex_disps:displays|                                           ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays                                                        ;              ;
+;       |BCD7seg:display0|                                          ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display0                                       ;              ;
+;       |BCD7seg:display1|                                          ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display1                                       ;              ;
+;       |BCD7seg:display2|                                          ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display2                                       ;              ;
+;       |BCD7seg:display3|                                          ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display3                                       ;              ;
 ;    |part1:p1|                                                     ; 57 (47)           ; 27 (17)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|part1:p1                                                                  ;              ;
 ;       |count10b:counter|                                          ; 10 (10)           ; 10 (10)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|part1:p1|count10b:counter                                                 ;              ;
-;    |part2b:p2|                                                    ; 66 (66)           ; 18 (18)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|part2b:p2                                                                 ;              ;
-;    |serial_com:serial|                                            ; 304 (304)         ; 165 (165)    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|serial_com:serial                                                         ;              ;
+;    |part2b:p2|                                                    ; 141 (141)         ; 84 (84)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|part2b:p2                                                                 ;              ;
+;    |serial_com:serial|                                            ; 197 (197)         ; 56 (56)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |keypad_de2_i2|serial_com:serial                                                         ;              ;
 +-------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
 
 Encoding Type:  One-Hot
-+----------------------------------------------------------------+
-; State Machine - |keypad_de2_i2|serial_com:serial|fst           ;
-+------------+------------+------------+------------+------------+
-; Name       ; fst.f_wait ; fst.f_send ; fst.f_next ; fst.f_idle ;
-+------------+------------+------------+------------+------------+
-; fst.f_idle ; 0          ; 0          ; 0          ; 0          ;
-; fst.f_next ; 0          ; 0          ; 1          ; 1          ;
-; fst.f_send ; 0          ; 1          ; 0          ; 1          ;
-; fst.f_wait ; 1          ; 0          ; 0          ; 1          ;
-+------------+------------+------------+------------+------------+
++-----------------------------------------------------------------------------------------------------------+
+; State Machine - |keypad_de2_i2|serial_com:serial|itx_state                                                ;
++------------------------+-------------------+--------------------+------------------------+----------------+
+; Name                   ; itx_state.wait_tx ; itx_state.start_tx ; itx_state.pick_tx_data ; itx_state.idle ;
++------------------------+-------------------+--------------------+------------------------+----------------+
+; itx_state.idle         ; 0                 ; 0                  ; 0                      ; 0              ;
+; itx_state.pick_tx_data ; 0                 ; 0                  ; 1                      ; 1              ;
+; itx_state.start_tx     ; 0                 ; 1                  ; 0                      ; 1              ;
+; itx_state.wait_tx      ; 1                 ; 0                  ; 0                      ; 1              ;
++------------------------+-------------------+--------------------+------------------------+----------------+
 
 
 Encoding Type:  One-Hot
-+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; State Machine - |keypad_de2_i2|LCD_int:lcd|lcd_st                                                                                                                                                                                                                  ;
-+----------------+--------------+--------------+--------------+--------------+--------------+--------------+---------------+---------------+----------------+--------------+--------------+---------------+---------------+-------------+-------------+--------------+
-; Name           ; lcd_st.addr2 ; lcd_st.addr1 ; lcd_st.read2 ; lcd_st.read1 ; lcd_st.char2 ; lcd_st.char1 ; lcd_st.clear2 ; lcd_st.clear1 ; lcd_st.waiting ; lcd_st.mode2 ; lcd_st.mode1 ; lcd_st.onoff2 ; lcd_st.onoff1 ; lcd_st.set2 ; lcd_st.set1 ; lcd_st.delay ;
-+----------------+--------------+--------------+--------------+--------------+--------------+--------------+---------------+---------------+----------------+--------------+--------------+---------------+---------------+-------------+-------------+--------------+
-; lcd_st.delay   ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 0            ;
-; lcd_st.set1    ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 1           ; 1            ;
-; lcd_st.set2    ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 1           ; 0           ; 1            ;
-; lcd_st.onoff1  ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 1             ; 0           ; 0           ; 1            ;
-; lcd_st.onoff2  ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 1             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.mode1   ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 1            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.mode2   ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 1            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.waiting ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 1              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.clear1  ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 1             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.clear2  ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 1             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.char1   ; 0            ; 0            ; 0            ; 0            ; 0            ; 1            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.char2   ; 0            ; 0            ; 0            ; 0            ; 1            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.read1   ; 0            ; 0            ; 0            ; 1            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.read2   ; 0            ; 0            ; 1            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.addr1   ; 0            ; 1            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-; lcd_st.addr2   ; 1            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
-+----------------+--------------+--------------+--------------+--------------+--------------+--------------+---------------+---------------+----------------+--------------+--------------+---------------+---------------+-------------+-------------+--------------+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |keypad_de2_i2|LCD_int:lcd|lcd_st                                                                                                                                                                                                                                              ;
++----------------+-------------+-------------+--------------+--------------+--------------+--------------+--------------+--------------+---------------+---------------+----------------+--------------+--------------+---------------+---------------+-------------+-------------+--------------+
+; Name           ; lcd_st.cur2 ; lcd_st.cur1 ; lcd_st.addr2 ; lcd_st.addr1 ; lcd_st.read2 ; lcd_st.read1 ; lcd_st.char2 ; lcd_st.char1 ; lcd_st.clear2 ; lcd_st.clear1 ; lcd_st.waiting ; lcd_st.mode2 ; lcd_st.mode1 ; lcd_st.onoff2 ; lcd_st.onoff1 ; lcd_st.set2 ; lcd_st.set1 ; lcd_st.delay ;
++----------------+-------------+-------------+--------------+--------------+--------------+--------------+--------------+--------------+---------------+---------------+----------------+--------------+--------------+---------------+---------------+-------------+-------------+--------------+
+; lcd_st.delay   ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 0            ;
+; lcd_st.set1    ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 1           ; 1            ;
+; lcd_st.set2    ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 1           ; 0           ; 1            ;
+; lcd_st.onoff1  ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 1             ; 0           ; 0           ; 1            ;
+; lcd_st.onoff2  ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 1             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.mode1   ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 1            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.mode2   ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 1            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.waiting ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 1              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.clear1  ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 1             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.clear2  ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 1             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.char1   ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 1            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.char2   ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 1            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.read1   ; 0           ; 0           ; 0            ; 0            ; 0            ; 1            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.read2   ; 0           ; 0           ; 0            ; 0            ; 1            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.addr1   ; 0           ; 0           ; 0            ; 1            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.addr2   ; 0           ; 0           ; 1            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.cur1    ; 0           ; 1           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
+; lcd_st.cur2    ; 1           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0             ; 0             ; 0              ; 0            ; 0            ; 0             ; 0             ; 0           ; 0           ; 1            ;
++----------------+-------------+-------------+--------------+--------------+--------------+--------------+--------------+--------------+---------------+---------------+----------------+--------------+--------------+---------------+---------------+-------------+-------------+--------------+
 
 
 Encoding Type:  One-Hot
@@ -284,24 +285,21 @@ Encoding Type:  One-Hot
 
 
 Encoding Type:  One-Hot
-+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; State Machine - |keypad_de2_i2|part2b:p2|seqdet                                                                                                                                                              ;
-+----------------+--------------+--------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+--------------+----------------+
-; Name           ; seqdet.seqko ; seqdet.seqok ; seqdet.now4ko ; seqdet.now4ok ; seqdet.now3ko ; seqdet.now3ok ; seqdet.now2ko ; seqdet.now2ok ; seqdet.now1ko ; seqdet.now1ok ; seqdet.start ; seqdet.waiting ;
-+----------------+--------------+--------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+--------------+----------------+
-; seqdet.waiting ; 0            ; 0            ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0            ; 0              ;
-; seqdet.start   ; 0            ; 0            ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 1            ; 1              ;
-; seqdet.now1ok  ; 0            ; 0            ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 1             ; 0            ; 1              ;
-; seqdet.now1ko  ; 0            ; 0            ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 1             ; 0             ; 0            ; 1              ;
-; seqdet.now2ok  ; 0            ; 0            ; 0             ; 0             ; 0             ; 0             ; 0             ; 1             ; 0             ; 0             ; 0            ; 1              ;
-; seqdet.now2ko  ; 0            ; 0            ; 0             ; 0             ; 0             ; 0             ; 1             ; 0             ; 0             ; 0             ; 0            ; 1              ;
-; seqdet.now3ok  ; 0            ; 0            ; 0             ; 0             ; 0             ; 1             ; 0             ; 0             ; 0             ; 0             ; 0            ; 1              ;
-; seqdet.now3ko  ; 0            ; 0            ; 0             ; 0             ; 1             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0            ; 1              ;
-; seqdet.now4ok  ; 0            ; 0            ; 0             ; 1             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0            ; 1              ;
-; seqdet.now4ko  ; 0            ; 0            ; 1             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0            ; 1              ;
-; seqdet.seqok   ; 0            ; 1            ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0            ; 1              ;
-; seqdet.seqko   ; 1            ; 0            ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0             ; 0            ; 1              ;
-+----------------+--------------+--------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+--------------+----------------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |keypad_de2_i2|part2b:p2|seqdet                                                                                                         ;
++----------------+----------------+--------------+-------------+-------------+--------------+--------------+--------------+--------------+----------------+
+; Name           ; seqdet.cfgfail ; seqdet.cfgok ; seqdet.cfg2 ; seqdet.cfg1 ; seqdet.seqko ; seqdet.seqok ; seqdet.entry ; seqdet.start ; seqdet.waiting ;
++----------------+----------------+--------------+-------------+-------------+--------------+--------------+--------------+--------------+----------------+
+; seqdet.waiting ; 0              ; 0            ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 0              ;
+; seqdet.start   ; 0              ; 0            ; 0           ; 0           ; 0            ; 0            ; 0            ; 1            ; 1              ;
+; seqdet.entry   ; 0              ; 0            ; 0           ; 0           ; 0            ; 0            ; 1            ; 0            ; 1              ;
+; seqdet.seqok   ; 0              ; 0            ; 0           ; 0           ; 0            ; 1            ; 0            ; 0            ; 1              ;
+; seqdet.seqko   ; 0              ; 0            ; 0           ; 0           ; 1            ; 0            ; 0            ; 0            ; 1              ;
+; seqdet.cfg1    ; 0              ; 0            ; 0           ; 1           ; 0            ; 0            ; 0            ; 0            ; 1              ;
+; seqdet.cfg2    ; 0              ; 0            ; 1           ; 0           ; 0            ; 0            ; 0            ; 0            ; 1              ;
+; seqdet.cfgok   ; 0              ; 1            ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 1              ;
+; seqdet.cfgfail ; 1              ; 0            ; 0           ; 0           ; 0            ; 0            ; 0            ; 0            ; 1              ;
++----------------+----------------+--------------+-------------+-------------+--------------+--------------+--------------+--------------+----------------+
 
 
 Encoding Type:  One-Hot
@@ -321,34 +319,17 @@ Encoding Type:  One-Hot
 +----------------+----------------+---------------+--------------+--------------+--------------+--------------+----------------+---------------+
 
 
-+---------------------------------------------------------------------------------+
-; Registers Removed During Synthesis                                              ;
-+----------------------------------------+----------------------------------------+
-; Register name                          ; Reason for Removal                     ;
-+----------------------------------------+----------------------------------------+
-; serial_com:serial|s1[19]               ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|s2[19]               ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|prev[19]             ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|msg_st[3]            ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|shreg[9]             ; Stuck at VCC due to stuck port data_in ;
-; serial_com:serial|pre[0]               ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|msg_snap[3]          ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|sent_msg[3]          ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|tx_data[7]           ; Stuck at GND due to stuck port data_in ;
-; serial_com:serial|shreg[0]             ; Merged with serial_com:serial|shreg[8] ;
-; clock_div:cdiv|count[0]                ; Merged with bcnt[0]                    ;
-; Total Number of Removed Registers = 11 ;                                        ;
-+----------------------------------------+----------------------------------------+
-
-
-+------------------------------------------------------------------------------------------------------------------------------------------+
-; Removed Registers Triggering Further Register Optimizations                                                                              ;
-+--------------------------+---------------------------+-----------------------------------------------------------------------------------+
-; Register name            ; Reason for Removal        ; Registers Removed due to This Register                                            ;
-+--------------------------+---------------------------+-----------------------------------------------------------------------------------+
-; serial_com:serial|s1[19] ; Stuck at GND              ; serial_com:serial|s2[19], serial_com:serial|prev[19], serial_com:serial|msg_st[3] ;
-;                          ; due to stuck port data_in ;                                                                                   ;
-+--------------------------+---------------------------+-----------------------------------------------------------------------------------+
++--------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                             ;
++---------------------------------------+----------------------------------------+
+; Register name                         ; Reason for Removal                     ;
++---------------------------------------+----------------------------------------+
+; serial_com:serial|frame[9]            ; Stuck at VCC due to stuck port data_in ;
+; serial_com:serial|tx_data[7]          ; Stuck at GND due to stuck port data_in ;
+; serial_com:serial|frame[0]            ; Merged with serial_com:serial|frame[8] ;
+; clock_div:cdiv|count[0]               ; Merged with bcnt[0]                    ;
+; Total Number of Removed Registers = 4 ;                                        ;
++---------------------------------------+----------------------------------------+
 
 
 +------------------------------------------------------+
@@ -356,12 +337,12 @@ Encoding Type:  One-Hot
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 322   ;
-; Number of registers using Synchronous Clear  ; 17    ;
-; Number of registers using Synchronous Load   ; 4     ;
-; Number of registers using Asynchronous Clear ; 309   ;
+; Total registers                              ; 272   ;
+; Number of registers using Synchronous Clear  ; 5     ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 242   ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 157   ;
+; Number of registers using Clock Enable       ; 129   ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -371,103 +352,76 @@ Encoding Type:  One-Hot
 +-----------------------------------------+---------+
 ; Inverted Register                       ; Fan out ;
 +-----------------------------------------+---------+
-; num[1]                                  ; 12      ;
-; num[3]                                  ; 12      ;
-; num[0]                                  ; 12      ;
-; num[2]                                  ; 12      ;
-; num[5]                                  ; 12      ;
-; num[7]                                  ; 12      ;
-; num[4]                                  ; 12      ;
-; num[6]                                  ; 12      ;
-; num[9]                                  ; 12      ;
-; num[11]                                 ; 12      ;
-; num[8]                                  ; 12      ;
-; num[10]                                 ; 12      ;
-; num[13]                                 ; 11      ;
-; num[15]                                 ; 11      ;
-; num[12]                                 ; 11      ;
-; num[14]                                 ; 11      ;
-; serial_com:serial|txd                   ; 3       ;
-; run                                     ; 10      ;
-; LCD_int:lcd|run_d                       ; 5       ;
-; LCD_int:lcd|counter[4]                  ; 6       ;
-; run2                                    ; 6       ;
-; LCD_int:lcd|run2_d                      ; 1       ;
-; serial_com:serial|shreg[8]              ; 2       ;
-; serial_com:serial|shreg[3]              ; 1       ;
-; serial_com:serial|shreg[1]              ; 1       ;
-; serial_com:serial|shreg[2]              ; 1       ;
-; serial_com:serial|shreg[7]              ; 1       ;
-; serial_com:serial|shreg[5]              ; 1       ;
-; serial_com:serial|shreg[4]              ; 1       ;
-; serial_com:serial|shreg[6]              ; 1       ;
+; part2b:p2|buf_i[1]                      ; 12      ;
+; part2b:p2|buf_i[0]                      ; 12      ;
+; part2b:p2|buf_i[3]                      ; 12      ;
+; part2b:p2|buf_i[2]                      ; 12      ;
+; part2b:p2|buf_i[5]                      ; 12      ;
+; part2b:p2|buf_i[4]                      ; 12      ;
+; part2b:p2|buf_i[7]                      ; 12      ;
+; part2b:p2|buf_i[6]                      ; 12      ;
+; part2b:p2|buf_i[9]                      ; 12      ;
+; part2b:p2|buf_i[8]                      ; 12      ;
+; part2b:p2|buf_i[11]                     ; 12      ;
+; part2b:p2|buf_i[10]                     ; 12      ;
+; part2b:p2|buf_i[13]                     ; 12      ;
+; part2b:p2|buf_i[12]                     ; 12      ;
+; part2b:p2|buf_i[15]                     ; 12      ;
+; part2b:p2|buf_i[14]                     ; 12      ;
+; serial_com:serial|txd                   ; 2       ;
+; run                                     ; 7       ;
+; LCD_int:lcd|run_d                       ; 3       ;
+; LCD_int:lcd|counter[4]                  ; 7       ;
+; run2                                    ; 7       ;
+; LCD_int:lcd|run2_d                      ; 3       ;
+; serial_com:serial|frame[8]              ; 2       ;
+; serial_com:serial|frame[3]              ; 1       ;
+; serial_com:serial|frame[1]              ; 1       ;
+; serial_com:serial|frame[2]              ; 1       ;
+; serial_com:serial|frame[7]              ; 1       ;
+; serial_com:serial|frame[5]              ; 1       ;
+; serial_com:serial|frame[4]              ; 1       ;
+; serial_com:serial|frame[6]              ; 1       ;
+; part2b:p2|init                          ; 2       ;
+; keys_d[1]                               ; 2       ;
+; keys_s[1]                               ; 2       ;
+; keys_d[2]                               ; 1       ;
+; keys_s[2]                               ; 2       ;
 ; shown_num[0]                            ; 1       ;
 ; shown_num[1]                            ; 1       ;
 ; shown_num[2]                            ; 1       ;
 ; shown_num[3]                            ; 1       ;
-; shown_num[5]                            ; 1       ;
 ; shown_num[4]                            ; 1       ;
+; shown_num[5]                            ; 1       ;
 ; shown_num[6]                            ; 1       ;
 ; shown_num[7]                            ; 1       ;
-; shown_num[9]                            ; 1       ;
 ; shown_num[8]                            ; 1       ;
+; shown_num[9]                            ; 1       ;
 ; shown_num[10]                           ; 1       ;
 ; shown_num[11]                           ; 1       ;
-; shown_num[13]                           ; 1       ;
 ; shown_num[12]                           ; 1       ;
+; shown_num[13]                           ; 1       ;
 ; shown_num[14]                           ; 1       ;
 ; shown_num[15]                           ; 1       ;
-; LCD_int:lcd|add[6]                      ; 11      ;
-; LCD_int:lcd|add[4]                      ; 22      ;
-; serial_com:serial|dig_snap[7]           ; 2       ;
-; serial_com:serial|dig_snap[6]           ; 2       ;
-; serial_com:serial|dig_snap[5]           ; 2       ;
-; serial_com:serial|dig_snap[4]           ; 2       ;
-; serial_com:serial|dig_snap[8]           ; 2       ;
-; serial_com:serial|dig_snap[11]          ; 2       ;
-; serial_com:serial|dig_snap[10]          ; 2       ;
-; serial_com:serial|dig_snap[9]           ; 2       ;
-; serial_com:serial|dig_snap[15]          ; 2       ;
-; serial_com:serial|dig_snap[14]          ; 2       ;
-; serial_com:serial|dig_snap[13]          ; 2       ;
-; serial_com:serial|dig_snap[12]          ; 2       ;
-; serial_com:serial|dig_snap[3]           ; 3       ;
-; serial_com:serial|dig_snap[2]           ; 2       ;
-; serial_com:serial|dig_snap[1]           ; 2       ;
-; serial_com:serial|dig_snap[0]           ; 2       ;
-; serial_com:serial|dig_st[12]            ; 4       ;
-; serial_com:serial|dig_st[13]            ; 4       ;
-; serial_com:serial|dig_st[14]            ; 4       ;
-; serial_com:serial|dig_st[15]            ; 4       ;
-; serial_com:serial|dig_st[8]             ; 4       ;
-; serial_com:serial|dig_st[9]             ; 4       ;
-; serial_com:serial|dig_st[10]            ; 4       ;
-; serial_com:serial|dig_st[11]            ; 4       ;
-; serial_com:serial|dig_st[4]             ; 4       ;
-; serial_com:serial|dig_st[5]             ; 4       ;
-; serial_com:serial|dig_st[6]             ; 4       ;
-; serial_com:serial|dig_st[7]             ; 4       ;
-; serial_com:serial|dig_st[0]             ; 4       ;
-; serial_com:serial|dig_st[1]             ; 4       ;
-; serial_com:serial|dig_st[2]             ; 4       ;
-; serial_com:serial|dig_st[3]             ; 4       ;
-; serial_com:serial|sent_dig[1]           ; 1       ;
-; serial_com:serial|sent_dig[0]           ; 1       ;
-; serial_com:serial|sent_dig[3]           ; 1       ;
-; serial_com:serial|sent_dig[2]           ; 1       ;
-; serial_com:serial|sent_dig[5]           ; 1       ;
-; serial_com:serial|sent_dig[4]           ; 1       ;
-; serial_com:serial|sent_dig[7]           ; 1       ;
-; serial_com:serial|sent_dig[6]           ; 1       ;
-; serial_com:serial|sent_dig[9]           ; 1       ;
-; serial_com:serial|sent_dig[8]           ; 1       ;
-; serial_com:serial|sent_dig[11]          ; 1       ;
-; serial_com:serial|sent_dig[10]          ; 1       ;
-; serial_com:serial|sent_dig[13]          ; 1       ;
-; serial_com:serial|sent_dig[12]          ; 1       ;
-; serial_com:serial|sent_dig[15]          ; 1       ;
-; serial_com:serial|sent_dig[14]          ; 1       ;
-; Total number of inverted registers = 96 ;         ;
+; LCD_int:lcd|add[4]                      ; 50      ;
+; LCD_int:lcd|add[7]                      ; 27      ;
+; serial_com:serial|last_digits[3]        ; 2       ;
+; serial_com:serial|last_digits[11]       ; 2       ;
+; serial_com:serial|last_digits[7]        ; 2       ;
+; serial_com:serial|last_digits[15]       ; 2       ;
+; serial_com:serial|last_digits[12]       ; 2       ;
+; serial_com:serial|last_digits[0]        ; 2       ;
+; serial_com:serial|last_digits[8]        ; 2       ;
+; serial_com:serial|last_digits[4]        ; 2       ;
+; serial_com:serial|last_digits[1]        ; 2       ;
+; serial_com:serial|last_digits[9]        ; 2       ;
+; serial_com:serial|last_digits[5]        ; 2       ;
+; serial_com:serial|last_digits[13]       ; 2       ;
+; serial_com:serial|last_digits[14]       ; 2       ;
+; serial_com:serial|last_digits[2]        ; 2       ;
+; serial_com:serial|last_digits[10]       ; 2       ;
+; serial_com:serial|last_digits[6]        ; 2       ;
+; Total number of inverted registers = 69 ;         ;
 +-----------------------------------------+---------+
 
 
@@ -476,28 +430,31 @@ Encoding Type:  One-Hot
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
-; 4:1                ; 13 bits   ; 26 LEs        ; 13 LEs               ; 13 LEs                 ; Yes        ; |keypad_de2_i2|serial_com:serial|baud_cnt[6]              ;
-; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i2|serial_com:serial|bitidx[3]                ;
-; 8:1                ; 4 bits    ; 20 LEs        ; 4 LEs                ; 16 LEs                 ; Yes        ; |keypad_de2_i2|LCD_int:lcd|counter[3]                     ;
-; 13:1               ; 5 bits    ; 40 LEs        ; 20 LEs               ; 20 LEs                 ; Yes        ; |keypad_de2_i2|LCD_int:lcd|add[0]                         ;
-; 12:1               ; 2 bits    ; 16 LEs        ; 14 LEs               ; 2 LEs                  ; Yes        ; |keypad_de2_i2|part1:p1|keycode[3]                        ;
-; 14:1               ; 5 bits    ; 45 LEs        ; 10 LEs               ; 35 LEs                 ; Yes        ; |keypad_de2_i2|serial_com:serial|pos[2]                   ;
-; 46:1               ; 3 bits    ; 90 LEs        ; 30 LEs               ; 60 LEs                 ; Yes        ; |keypad_de2_i2|serial_com:serial|tx_data[0]               ;
-; 3:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |keypad_de2_i2|num[13]                                    ;
-; 3:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |keypad_de2_i2|shown_num[6]                               ;
-; 13:1               ; 2 bits    ; 16 LEs        ; 6 LEs                ; 10 LEs                 ; Yes        ; |keypad_de2_i2|LCD_int:lcd|add[6]                         ;
-; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|msg[0]                           ;
-; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i2|LCD_int:lcd|nib[1]                         ;
-; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|Selector15                       ;
-; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display0|HEX[6] ;
-; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display1|HEX[5] ;
-; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display2|HEX[5] ;
-; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display3|HEX[5] ;
-; 8:1                ; 2 bits    ; 10 LEs        ; 4 LEs                ; 6 LEs                  ; No         ; |keypad_de2_i2|part1:p1|next_st.check1                    ;
-; 7:1                ; 2 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|Selector17                       ;
-; 10:1               ; 2 bits    ; 12 LEs        ; 8 LEs                ; 4 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|Selector19                       ;
-; 13:1               ; 2 bits    ; 16 LEs        ; 10 LEs               ; 6 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|Selector0                        ;
-; 16:1               ; 2 bits    ; 20 LEs        ; 12 LEs               ; 8 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|Selector10                       ;
+; 3:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |keypad_de2_i2|part2b:p2|code_reg[1]                      ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; Yes        ; |keypad_de2_i2|part2b:p2|chg_ok                           ;
+; 4:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |keypad_de2_i2|serial_com:serial|bit_timer[0]             ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i2|serial_com:serial|bit_i[2]                 ;
+; 5:1                ; 5 bits    ; 15 LEs        ; 5 LEs                ; 10 LEs                 ; Yes        ; |keypad_de2_i2|serial_com:serial|char_num[2]              ;
+; 9:1                ; 4 bits    ; 24 LEs        ; 4 LEs                ; 20 LEs                 ; Yes        ; |keypad_de2_i2|LCD_int:lcd|counter[3]                     ;
+; 12:1               ; 2 bits    ; 16 LEs        ; 14 LEs               ; 2 LEs                  ; Yes        ; |keypad_de2_i2|part1:p1|keycode[2]                        ;
+; 16:1               ; 4 bits    ; 40 LEs        ; 40 LEs               ; 0 LEs                  ; Yes        ; |keypad_de2_i2|serial_com:serial|tx_data[3]               ;
+; 22:1               ; 6 bits    ; 84 LEs        ; 42 LEs               ; 42 LEs                 ; Yes        ; |keypad_de2_i2|LCD_int:lcd|add[0]                         ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i2|part2b:p2|buf_i[3]                         ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i2|part2b:p2|buf_i[7]                         ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i2|part2b:p2|buf_i[11]                        ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |keypad_de2_i2|part2b:p2|buf_i[14]                        ;
+; 22:1               ; 2 bits    ; 28 LEs        ; 6 LEs                ; 22 LEs                 ; Yes        ; |keypad_de2_i2|LCD_int:lcd|add[4]                         ;
+; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |keypad_de2_i2|LCD_int:lcd|nib[0]                         ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display0|HEX[5] ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display1|HEX[6] ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display2|HEX[6] ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 4 LEs                ; 2 LEs                  ; No         ; |keypad_de2_i2|hex_disps:displays|BCD7seg:display3|HEX[6] ;
+; 32:1               ; 4 bits    ; 84 LEs        ; 8 LEs                ; 76 LEs                 ; No         ; |keypad_de2_i2|serial_com:serial|Mux66                    ;
+; 8:1                ; 2 bits    ; 10 LEs        ; 10 LEs               ; 0 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|msg[0]                           ;
+; 8:1                ; 2 bits    ; 10 LEs        ; 4 LEs                ; 6 LEs                  ; No         ; |keypad_de2_i2|part1:p1|next_st.wait0                     ;
+; 7:1                ; 2 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; No         ; |keypad_de2_i2|serial_com:serial|Selector7                ;
+; 13:1               ; 2 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; No         ; |keypad_de2_i2|part2b:p2|Selector0                        ;
+; 15:1               ; 2 bits    ; 20 LEs        ; 4 LEs                ; 16 LEs                 ; No         ; |keypad_de2_i2|part2b:p2|Selector7                        ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
 
 
@@ -506,18 +463,9 @@ Encoding Type:  One-Hot
 +----------------+-------+---------------------------------------+
 ; Parameter Name ; Value ; Type                                  ;
 +----------------+-------+---------------------------------------+
-; CLKDIV         ; 5208  ; Signed Integer                        ;
+; bit_period     ; 20    ; Signed Integer                        ;
 +----------------+-------+---------------------------------------+
 Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
-
-
-+-----------------------------------------------+
-; Port Connectivity Checks: "serial_com:serial" ;
-+------------+-------+----------+---------------+
-; Port       ; Type  ; Severity ; Details       ;
-+------------+-------+----------+---------------+
-; message[3] ; Input ; Info     ; Stuck at GND  ;
-+------------+-------+----------+---------------+
 
 
 +------------------------------------------------+
@@ -532,14 +480,23 @@ Note: In order to hide this table in the UI and the text report file, please set
 +------+-------+----------+----------------------+
 
 
-+--------------------------------------------------------------------------------------------------------------------+
-; Port Connectivity Checks: "clock_div:cdiv"                                                                         ;
-+----------+--------+----------+-------------------------------------------------------------------------------------+
-; Port     ; Type   ; Severity ; Details                                                                             ;
-+----------+--------+----------+-------------------------------------------------------------------------------------+
-; q[14..9] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
-; q[7..0]  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
-+----------+--------+----------+-------------------------------------------------------------------------------------+
++-----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "part2b:p2"                                                                           ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+; Port  ; Type   ; Severity ; Details                                                                             ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+; shift ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++-------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "clock_div:cdiv"                                                                          ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
+; Port      ; Type   ; Severity ; Details                                                                             ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
+; q[14..11] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; q[9..0]   ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++-----------+--------+----------+-------------------------------------------------------------------------------------+
 
 
 +-------------------------------+
@@ -548,21 +505,8 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus II Analysis & Synthesis
     Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
-    Info: Copyright (C) 1991-2010 Altera Corporation. All rights reserved.
-    Info: Your use of Altera Corporation's design tools, logic functions 
-    Info: and other software and tools, and its AMPP partner logic 
-    Info: functions, and any output files from any of the foregoing 
-    Info: (including device programming or simulation files), and any 
-    Info: associated documentation or information are expressly subject 
-    Info: to the terms and conditions of the Altera Program License 
-    Info: Subscription Agreement, Altera MegaCore Function License 
-    Info: Agreement, or other applicable license agreement, including, 
-    Info: without limitation, that your use is for the sole purpose of 
-    Info: programming logic devices manufactured by Altera and sold by 
-    Info: Altera or its authorized distributors.  Please refer to the 
-    Info: applicable agreement for further details.
-    Info: Processing started: Wed Dec 02 15:47:01 2026
-Info: Command: quartus_map cdel-module-3 --rev=keypad_de2_i2
+    Info: Processing started: Wed Dec 16 11:05:38 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off cdel-module-3 -c keypad_de2_i2
 Info: Found 2 design units, including 1 entities, in source file keypad_de2_i2.vhd
     Info: Found design unit 1: keypad_de2_i2-arc
     Info: Found entity 1: keypad_de2_i2
@@ -600,6 +544,7 @@ Info: Found 2 design units, including 1 entities, in source file part2b.vhd
     Info: Found design unit 1: part2b-arc
     Info: Found entity 1: part2b
 Info: Elaborating entity "keypad_de2_i2" for the top level hierarchy
+Warning (10036): Verilog HDL or VHDL warning at keypad_de2_i2.vhd(78): object "shift_s" assigned a value but never read
 Info: Elaborating entity "clock_div" for hierarchy "clock_div:cdiv"
 Info: Elaborating entity "CLK_LOCK" for hierarchy "CLK_LOCK:clklk"
 Info: Elaborating entity "CLK_LOCK_altclkctrl_tb8" for hierarchy "CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component"
@@ -646,21 +591,19 @@ Warning: Output pins are stuck at VCC or GND
 Warning: Ignored assignments for entity "cdel-module-3" -- entity does not exist in design
     Warning: Assignment for entity set_global_assignment -name LL_ROOT_REGION ON -entity "cdel-module-3" -section_id "Root Region" was ignored
     Warning: Assignment for entity set_global_assignment -name LL_MEMBER_STATE LOCKED -entity "cdel-module-3" -section_id "Root Region" was ignored
-Warning: Design contains 5 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "KEY[1]"
-    Warning (15610): No output dependent on input pin "KEY[2]"
+Warning: Design contains 3 input pin(s) that do not drive logic
     Warning (15610): No output dependent on input pin "KEY[3]"
     Warning (15610): No output dependent on input pin "DPDT_SW[16]"
     Warning (15610): No output dependent on input pin "DPDT_SW[17]"
-Info: Implemented 942 device resources after synthesis - the final resource count might be different
+Info: Implemented 984 device resources after synthesis - the final resource count might be different
     Info: Implemented 27 input pins
     Info: Implemented 93 output pins
     Info: Implemented 8 bidirectional pins
-    Info: Implemented 812 logic cells
-Info: Quartus II Analysis & Synthesis was successful. 0 errors, 40 warnings
-    Info: Peak virtual memory: 246 megabytes
-    Info: Processing ended: Wed Dec 02 15:47:12 2026
-    Info: Elapsed time: 00:00:11
-    Info: Total CPU time (on all processors): 00:00:12
+    Info: Implemented 854 logic cells
+Info: Quartus II Analysis & Synthesis was successful. 0 errors, 39 warnings
+    Info: Peak virtual memory: 245 megabytes
+    Info: Processing ended: Wed Dec 16 11:05:46 2026
+    Info: Elapsed time: 00:00:08
+    Info: Total CPU time (on all processors): 00:00:09
 
 

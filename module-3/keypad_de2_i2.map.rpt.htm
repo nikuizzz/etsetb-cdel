@@ -10,7 +10,7 @@
 
 <CENTER>
 <H1>Analysis & Synthesis report for keypad_de2_i2</H1>
-<H3>Wed Dec 02 15:47:12 2026<BR>
+<H3>Wed Dec 16 11:05:46 2026<BR>
 Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition</H3>
 </CENTER>
 
@@ -26,21 +26,20 @@ Quartus II Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition</H3>
 <LI><A HREF="#5">Analysis & Synthesis Source Files Read</A></LI>
 <LI><A HREF="#6">Analysis & Synthesis Resource Usage Summary</A></LI>
 <LI><A HREF="#7">Analysis & Synthesis Resource Utilization by Entity</A></LI>
-<LI><A HREF="#8">State Machine - |keypad_de2_i2|serial_com:serial|fst</A></LI>
+<LI><A HREF="#8">State Machine - |keypad_de2_i2|serial_com:serial|itx_state</A></LI>
 <LI><A HREF="#9">State Machine - |keypad_de2_i2|LCD_int:lcd|lcd_st</A></LI>
 <LI><A HREF="#10">State Machine - |keypad_de2_i2|part2b:p2|errcnt</A></LI>
 <LI><A HREF="#11">State Machine - |keypad_de2_i2|part2b:p2|seqdet</A></LI>
 <LI><A HREF="#12">State Machine - |keypad_de2_i2|part1:p1|curr_st</A></LI>
 <LI><A HREF="#13">Registers Removed During Synthesis</A></LI>
-<LI><A HREF="#14">Removed Registers Triggering Further Register Optimizations</A></LI>
-<LI><A HREF="#15">General Register Statistics</A></LI>
-<LI><A HREF="#16">Inverted Register Statistics</A></LI>
-<LI><A HREF="#17">Multiplexer Restructuring Statistics (Restructuring Performed)</A></LI>
-<LI><A HREF="#18">Parameter Settings for User Entity Instance: serial_com:serial</A></LI>
-<LI><A HREF="#19">Port Connectivity Checks: "serial_com:serial"</A></LI>
-<LI><A HREF="#20">Port Connectivity Checks: "hex_disps:displays"</A></LI>
-<LI><A HREF="#21">Port Connectivity Checks: "clock_div:cdiv"</A></LI>
-<LI><A HREF="#22">Analysis & Synthesis Messages</A></LI>
+<LI><A HREF="#14">General Register Statistics</A></LI>
+<LI><A HREF="#15">Inverted Register Statistics</A></LI>
+<LI><A HREF="#16">Multiplexer Restructuring Statistics (Restructuring Performed)</A></LI>
+<LI><A HREF="#17">Parameter Settings for User Entity Instance: serial_com:serial</A></LI>
+<LI><A HREF="#18">Port Connectivity Checks: "hex_disps:displays"</A></LI>
+<LI><A HREF="#19">Port Connectivity Checks: "part2b:p2"</A></LI>
+<LI><A HREF="#20">Port Connectivity Checks: "clock_div:cdiv"</A></LI>
+<LI><A HREF="#21">Analysis & Synthesis Messages</A></LI>
 </OL>
 
 <P><A NAME="1"><HR></A></P>
@@ -69,7 +68,7 @@ applicable agreement for further details.
 <TABLE BORDER="1" cellspacing="1" cellpadding="2">
 <TR valign="middle">
 <TD ALIGN="LEFT">Analysis & Synthesis Status</TH>
-<TD ALIGN="LEFT">Successful - Wed Dec 02 15:47:11 2026</TH>
+<TD ALIGN="LEFT">Successful - Wed Dec 16 11:05:45 2026</TH>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Quartus II Version</TD>
@@ -89,19 +88,19 @@ applicable agreement for further details.
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Total logic elements</TD>
-<TD ALIGN="LEFT">809</TD>
+<TD ALIGN="LEFT">830</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;Total combinational functions</TD>
-<TD ALIGN="LEFT">709</TD>
+<TD ALIGN="LEFT">757</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;Dedicated logic registers</TD>
-<TD ALIGN="LEFT">322</TD>
+<TD ALIGN="LEFT">272</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Total registers</TD>
-<TD ALIGN="LEFT">322</TD>
+<TD ALIGN="LEFT">272</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Total pins</TD>
@@ -592,7 +591,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Estimated Total logic elements</TD>
-<TD ALIGN="LEFT">809</TD>
+<TD ALIGN="LEFT">830</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;</TD>
@@ -600,7 +599,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Total combinational functions</TD>
-<TD ALIGN="LEFT">709</TD>
+<TD ALIGN="LEFT">757</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Logic element usage by number of LUT inputs</TD>
@@ -608,15 +607,15 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;-- 4 input functions</TD>
-<TD ALIGN="LEFT">422</TD>
+<TD ALIGN="LEFT">478</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;-- 3 input functions</TD>
-<TD ALIGN="LEFT">106</TD>
+<TD ALIGN="LEFT">123</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;-- <=2 input functions</TD>
-<TD ALIGN="LEFT">181</TD>
+<TD ALIGN="LEFT">156</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;</TD>
@@ -628,11 +627,11 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;-- normal mode</TD>
-<TD ALIGN="LEFT">630</TD>
+<TD ALIGN="LEFT">696</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;-- arithmetic mode</TD>
-<TD ALIGN="LEFT">79</TD>
+<TD ALIGN="LEFT">61</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;</TD>
@@ -640,11 +639,11 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Total registers</TD>
-<TD ALIGN="LEFT">322</TD>
+<TD ALIGN="LEFT">272</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;-- Dedicated logic registers</TD>
-<TD ALIGN="LEFT">322</TD>
+<TD ALIGN="LEFT">272</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;-- I/O registers</TD>
@@ -664,15 +663,15 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Maximum fan-out</TD>
-<TD ALIGN="LEFT">312</TD>
+<TD ALIGN="LEFT">246</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Total fan-out</TD>
-<TD ALIGN="LEFT">3529</TD>
+<TD ALIGN="LEFT">3558</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Average fan-out</TD>
-<TD ALIGN="LEFT">3.04</TD>
+<TD ALIGN="LEFT">3.07</TD>
 </TR>
 </TABLE>
 <P><A NAME="7"><HR></A></P>
@@ -695,8 +694,8 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">|keypad_de2_i2</TD>
-<TD ALIGN="LEFT">709 (108)</TD>
-<TD ALIGN="LEFT">322 (66)</TD>
+<TD ALIGN="LEFT">757 (92)</TD>
+<TD ALIGN="LEFT">272 (56)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -760,8 +759,8 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;|LCD_int:lcd|</TD>
-<TD ALIGN="LEFT">131 (131)</TD>
-<TD ALIGN="LEFT">31 (31)</TD>
+<TD ALIGN="LEFT">223 (223)</TD>
+<TD ALIGN="LEFT">34 (34)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -786,7 +785,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;|hex_disps:displays|</TD>
-<TD ALIGN="LEFT">28 (0)</TD>
+<TD ALIGN="LEFT">32 (0)</TD>
 <TD ALIGN="LEFT">0 (0)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -799,7 +798,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BCD7seg:display0|</TD>
-<TD ALIGN="LEFT">7 (7)</TD>
+<TD ALIGN="LEFT">8 (8)</TD>
 <TD ALIGN="LEFT">0 (0)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -812,7 +811,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BCD7seg:display1|</TD>
-<TD ALIGN="LEFT">7 (7)</TD>
+<TD ALIGN="LEFT">8 (8)</TD>
 <TD ALIGN="LEFT">0 (0)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -825,7 +824,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BCD7seg:display2|</TD>
-<TD ALIGN="LEFT">7 (7)</TD>
+<TD ALIGN="LEFT">8 (8)</TD>
 <TD ALIGN="LEFT">0 (0)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -838,7 +837,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BCD7seg:display3|</TD>
-<TD ALIGN="LEFT">7 (7)</TD>
+<TD ALIGN="LEFT">8 (8)</TD>
 <TD ALIGN="LEFT">0 (0)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -877,8 +876,8 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;|part2b:p2|</TD>
-<TD ALIGN="LEFT">66 (66)</TD>
-<TD ALIGN="LEFT">18 (18)</TD>
+<TD ALIGN="LEFT">141 (141)</TD>
+<TD ALIGN="LEFT">84 (84)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -890,8 +889,8 @@ Parallel compilation was disabled, but you have multiple processors available. E
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">&nbsp;&nbsp;&nbsp;|serial_com:serial|</TD>
-<TD ALIGN="LEFT">304 (304)</TD>
-<TD ALIGN="LEFT">165 (165)</TD>
+<TD ALIGN="LEFT">197 (197)</TD>
+<TD ALIGN="LEFT">56 (56)</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -905,40 +904,40 @@ Parallel compilation was disabled, but you have multiple processors available. E
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.<br>
 <P><A NAME="8"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
-<TD><H2>State Machine - |keypad_de2_i2|serial_com:serial|fst</H2></TD>
+<TD><H2>State Machine - |keypad_de2_i2|serial_com:serial|itx_state</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
 Encoding Type:&nbsp; One-Hot<br>
 <TABLE BORDER="1" cellspacing="1" cellpadding="2">
 <TR valign="middle" bgcolor="#C0C0C0">
 <TH>Name</TH>
-<TH>fst.f_wait</TH>
-<TH>fst.f_send</TH>
-<TH>fst.f_next</TH>
-<TH>fst.f_idle</TH>
+<TH>itx_state.wait_tx</TH>
+<TH>itx_state.start_tx</TH>
+<TH>itx_state.pick_tx_data</TH>
+<TH>itx_state.idle</TH>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">fst.f_idle</TD>
+<TD ALIGN="LEFT">itx_state.idle</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">fst.f_next</TD>
+<TD ALIGN="LEFT">itx_state.pick_tx_data</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">fst.f_send</TD>
+<TD ALIGN="LEFT">itx_state.start_tx</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">fst.f_wait</TD>
+<TD ALIGN="LEFT">itx_state.wait_tx</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -953,6 +952,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TABLE BORDER="1" cellspacing="1" cellpadding="2">
 <TR valign="middle" bgcolor="#C0C0C0">
 <TH>Name</TH>
+<TH>lcd_st.cur2</TH>
+<TH>lcd_st.cur1</TH>
 <TH>lcd_st.addr2</TH>
 <TH>lcd_st.addr1</TH>
 <TH>lcd_st.read2</TH>
@@ -988,9 +989,13 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.set1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1023,12 +1028,16 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.onoff1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1059,6 +1068,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1067,6 +1078,8 @@ Encoding Type:&nbsp; One-Hot<br>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.mode1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1095,6 +1108,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1105,6 +1120,8 @@ Encoding Type:&nbsp; One-Hot<br>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.waiting</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1131,6 +1148,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1143,6 +1162,8 @@ Encoding Type:&nbsp; One-Hot<br>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.clear2</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1167,6 +1188,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1181,6 +1204,8 @@ Encoding Type:&nbsp; One-Hot<br>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.char2</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1203,6 +1228,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1219,6 +1246,8 @@ Encoding Type:&nbsp; One-Hot<br>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.read2</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
@@ -1239,6 +1268,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.addr1</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1257,7 +1288,51 @@ Encoding Type:&nbsp; One-Hot<br>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">lcd_st.addr2</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">lcd_st.cur1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">lcd_st.cur2</TD>
+<TD ALIGN="LEFT">1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1325,24 +1400,18 @@ Encoding Type:&nbsp; One-Hot<br>
 <TABLE BORDER="1" cellspacing="1" cellpadding="2">
 <TR valign="middle" bgcolor="#C0C0C0">
 <TH>Name</TH>
+<TH>seqdet.cfgfail</TH>
+<TH>seqdet.cfgok</TH>
+<TH>seqdet.cfg2</TH>
+<TH>seqdet.cfg1</TH>
 <TH>seqdet.seqko</TH>
 <TH>seqdet.seqok</TH>
-<TH>seqdet.now4ko</TH>
-<TH>seqdet.now4ok</TH>
-<TH>seqdet.now3ko</TH>
-<TH>seqdet.now3ok</TH>
-<TH>seqdet.now2ko</TH>
-<TH>seqdet.now2ok</TH>
-<TH>seqdet.now1ko</TH>
-<TH>seqdet.now1ok</TH>
+<TH>seqdet.entry</TH>
 <TH>seqdet.start</TH>
 <TH>seqdet.waiting</TH>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">seqdet.waiting</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1362,31 +1431,11 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now1ok</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now1ko</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">seqdet.entry</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1394,107 +1443,61 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now2ok</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now2ko</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now3ok</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now3ko</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now4ok</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">seqdet.now4ko</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">seqdet.seqok</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">seqdet.seqko</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">seqdet.cfg1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">seqdet.cfg2</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">seqdet.cfgok</TD>
+<TD ALIGN="LEFT">0</TD>
+<TD ALIGN="LEFT">1</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1504,11 +1507,8 @@ Encoding Type:&nbsp; One-Hot<br>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">seqdet.seqko</TD>
+<TD ALIGN="LEFT">seqdet.cfgfail</TD>
 <TD ALIGN="LEFT">1</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
-<TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
 <TD ALIGN="LEFT">0</TD>
@@ -1635,72 +1635,27 @@ Encoding Type:&nbsp; One-Hot<br>
 <TH>Reason for Removal</TH>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|s1[19]</TD>
-<TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|s2[19]</TD>
-<TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|prev[19]</TD>
-<TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|msg_st[3]</TD>
-<TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[9]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[9]</TD>
 <TD ALIGN="LEFT">Stuck at VCC due to stuck port data_in</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|pre[0]</TD>
-<TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|msg_snap[3]</TD>
-<TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_msg[3]</TD>
-<TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">serial_com:serial|tx_data[7]</TD>
 <TD ALIGN="LEFT">Stuck at GND due to stuck port data_in</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[0]</TD>
-<TD ALIGN="LEFT">Merged with serial_com:serial|shreg[8]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[0]</TD>
+<TD ALIGN="LEFT">Merged with serial_com:serial|frame[8]</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">clock_div:cdiv|count[0]</TD>
 <TD ALIGN="LEFT">Merged with bcnt[0]</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">Total Number of Removed Registers = 11</TD>
+<TD ALIGN="LEFT">Total Number of Removed Registers = 4</TD>
 <TD ALIGN="LEFT">&nbsp;</TD>
 </TR>
 </TABLE>
 <P><A NAME="14"><HR></A></P>
-<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
-<TD><H2>Removed Registers Triggering Further Register Optimizations</H2></TD>
-<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
-<TABLE BORDER="1" cellspacing="1" cellpadding="2">
-<TR valign="middle" bgcolor="#C0C0C0">
-<TH>Register name</TH>
-<TH>Reason for Removal</TH>
-<TH>Registers Removed due to This Register</TH>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|s1[19]</TD>
-<TD ALIGN="LEFT">Stuck at GND<br>
-due to stuck port data_in</TD>
-<TD ALIGN="LEFT">serial_com:serial|s2[19], serial_com:serial|prev[19], serial_com:serial|msg_st[3]</TD>
-</TR>
-</TABLE>
-<P><A NAME="15"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
 <TD><H2>General Register Statistics</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
@@ -1711,19 +1666,19 @@ due to stuck port data_in</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Total registers</TD>
-<TD ALIGN="LEFT">322</TD>
+<TD ALIGN="LEFT">272</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Number of registers using Synchronous Clear</TD>
-<TD ALIGN="LEFT">17</TD>
+<TD ALIGN="LEFT">5</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Number of registers using Synchronous Load</TD>
-<TD ALIGN="LEFT">4</TD>
+<TD ALIGN="LEFT">0</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Number of registers using Asynchronous Clear</TD>
-<TD ALIGN="LEFT">309</TD>
+<TD ALIGN="LEFT">242</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Number of registers using Asynchronous Load</TD>
@@ -1731,14 +1686,14 @@ due to stuck port data_in</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Number of registers using Clock Enable</TD>
-<TD ALIGN="LEFT">157</TD>
+<TD ALIGN="LEFT">129</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">Number of registers using Preset</TD>
 <TD ALIGN="LEFT">0</TD>
 </TR>
 </TABLE>
-<P><A NAME="16"><HR></A></P>
+<P><A NAME="15"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
 <TD><H2>Inverted Register Statistics</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
@@ -1748,124 +1703,144 @@ due to stuck port data_in</TD>
 <TH>Fan out</TH>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[1]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[1]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[3]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[0]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[0]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[3]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[2]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[2]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[5]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[5]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[7]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[4]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[4]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[7]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[6]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[6]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[9]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[9]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[11]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[8]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[8]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[11]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[10]</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[10]</TD>
 <TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[13]</TD>
-<TD ALIGN="LEFT">11</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[13]</TD>
+<TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[15]</TD>
-<TD ALIGN="LEFT">11</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[12]</TD>
+<TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[12]</TD>
-<TD ALIGN="LEFT">11</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[15]</TD>
+<TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">num[14]</TD>
-<TD ALIGN="LEFT">11</TD>
+<TD ALIGN="LEFT">part2b:p2|buf_i[14]</TD>
+<TD ALIGN="LEFT">12</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">serial_com:serial|txd</TD>
-<TD ALIGN="LEFT">3</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">run</TD>
-<TD ALIGN="LEFT">10</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">LCD_int:lcd|run_d</TD>
-<TD ALIGN="LEFT">5</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
-<TD ALIGN="LEFT">6</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">run2</TD>
-<TD ALIGN="LEFT">6</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">LCD_int:lcd|run2_d</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[8]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[3]</TD>
+<TD ALIGN="LEFT">run</TD>
+<TD ALIGN="LEFT">7</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">LCD_int:lcd|run_d</TD>
+<TD ALIGN="LEFT">3</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">LCD_int:lcd|counter[4]</TD>
+<TD ALIGN="LEFT">7</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">run2</TD>
+<TD ALIGN="LEFT">7</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">LCD_int:lcd|run2_d</TD>
+<TD ALIGN="LEFT">3</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">serial_com:serial|frame[8]</TD>
+<TD ALIGN="LEFT">2</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">serial_com:serial|frame[3]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[1]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[1]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[2]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[2]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[7]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[7]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[5]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[5]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[4]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[4]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|shreg[6]</TD>
+<TD ALIGN="LEFT">serial_com:serial|frame[6]</TD>
 <TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">part2b:p2|init</TD>
+<TD ALIGN="LEFT">2</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">keys_d[1]</TD>
+<TD ALIGN="LEFT">2</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">keys_s[1]</TD>
+<TD ALIGN="LEFT">2</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">keys_d[2]</TD>
+<TD ALIGN="LEFT">1</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">keys_s[2]</TD>
+<TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">shown_num[0]</TD>
@@ -1884,11 +1859,11 @@ due to stuck port data_in</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">shown_num[5]</TD>
+<TD ALIGN="LEFT">shown_num[4]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">shown_num[4]</TD>
+<TD ALIGN="LEFT">shown_num[5]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
@@ -1900,11 +1875,11 @@ due to stuck port data_in</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">shown_num[9]</TD>
+<TD ALIGN="LEFT">shown_num[8]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">shown_num[8]</TD>
+<TD ALIGN="LEFT">shown_num[9]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
@@ -1916,11 +1891,11 @@ due to stuck port data_in</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">shown_num[13]</TD>
+<TD ALIGN="LEFT">shown_num[12]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">shown_num[12]</TD>
+<TD ALIGN="LEFT">shown_num[13]</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
@@ -1932,211 +1907,83 @@ due to stuck port data_in</TD>
 <TD ALIGN="LEFT">1</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">LCD_int:lcd|add[6]</TD>
-<TD ALIGN="LEFT">11</TD>
-</TR>
-<TR valign="middle">
 <TD ALIGN="LEFT">LCD_int:lcd|add[4]</TD>
-<TD ALIGN="LEFT">22</TD>
+<TD ALIGN="LEFT">50</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[7]</TD>
+<TD ALIGN="LEFT">LCD_int:lcd|add[7]</TD>
+<TD ALIGN="LEFT">27</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">serial_com:serial|last_digits[3]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[6]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[11]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[5]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[7]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[4]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[15]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[8]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[12]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[11]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[0]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[10]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[8]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[9]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[4]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[15]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[1]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[14]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[9]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[13]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[5]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[12]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[13]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[3]</TD>
-<TD ALIGN="LEFT">3</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[2]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[14]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[1]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[2]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_snap[0]</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[10]</TD>
 <TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[12]</TD>
-<TD ALIGN="LEFT">4</TD>
+<TD ALIGN="LEFT">serial_com:serial|last_digits[6]</TD>
+<TD ALIGN="LEFT">2</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[13]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[14]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[15]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[8]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[9]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[10]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[11]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[4]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[5]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[6]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[7]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[0]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[1]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[2]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|dig_st[3]</TD>
-<TD ALIGN="LEFT">4</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[1]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[0]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[3]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[2]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[5]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[4]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[7]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[6]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[9]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[8]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[11]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[10]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[13]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[12]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[15]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">serial_com:serial|sent_dig[14]</TD>
-<TD ALIGN="LEFT">1</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">Total number of inverted registers = 96</TD>
+<TD ALIGN="LEFT">Total number of inverted registers = 69</TD>
 <TD ALIGN="LEFT">&nbsp;</TD>
 </TR>
 </TABLE>
-<P><A NAME="17"><HR></A></P>
+<P><A NAME="16"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
 <TD><H2>Multiplexer Restructuring Statistics (Restructuring Performed)</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
@@ -2151,13 +1998,31 @@ due to stuck port data_in</TD>
 <TH>Example Multiplexer Output</TH>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">4:1</TD>
-<TD ALIGN="LEFT">13 bits</TD>
-<TD ALIGN="LEFT">26 LEs</TD>
-<TD ALIGN="LEFT">13 LEs</TD>
-<TD ALIGN="LEFT">13 LEs</TD>
+<TD ALIGN="LEFT">3:1</TD>
+<TD ALIGN="LEFT">16 bits</TD>
+<TD ALIGN="LEFT">32 LEs</TD>
+<TD ALIGN="LEFT">16 LEs</TD>
+<TD ALIGN="LEFT">16 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|baud_cnt[6]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|code_reg[1]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">4:1</TD>
+<TD ALIGN="LEFT">2 bits</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">0 LEs</TD>
+<TD ALIGN="LEFT">Yes</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|chg_ok</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">4:1</TD>
+<TD ALIGN="LEFT">5 bits</TD>
+<TD ALIGN="LEFT">10 LEs</TD>
+<TD ALIGN="LEFT">5 LEs</TD>
+<TD ALIGN="LEFT">5 LEs</TD>
+<TD ALIGN="LEFT">Yes</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|bit_timer[0]</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">5:1</TD>
@@ -2166,25 +2031,25 @@ due to stuck port data_in</TD>
 <TD ALIGN="LEFT">4 LEs</TD>
 <TD ALIGN="LEFT">8 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|bitidx[3]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|bit_i[2]</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">8:1</TD>
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">5 bits</TD>
+<TD ALIGN="LEFT">15 LEs</TD>
+<TD ALIGN="LEFT">5 LEs</TD>
+<TD ALIGN="LEFT">10 LEs</TD>
+<TD ALIGN="LEFT">Yes</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|char_num[2]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">9:1</TD>
 <TD ALIGN="LEFT">4 bits</TD>
-<TD ALIGN="LEFT">20 LEs</TD>
+<TD ALIGN="LEFT">24 LEs</TD>
 <TD ALIGN="LEFT">4 LEs</TD>
-<TD ALIGN="LEFT">16 LEs</TD>
+<TD ALIGN="LEFT">20 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
 <TD ALIGN="LEFT">|keypad_de2_i2|LCD_int:lcd|counter[3]</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">13:1</TD>
-<TD ALIGN="LEFT">5 bits</TD>
-<TD ALIGN="LEFT">40 LEs</TD>
-<TD ALIGN="LEFT">20 LEs</TD>
-<TD ALIGN="LEFT">20 LEs</TD>
-<TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|LCD_int:lcd|add[0]</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">12:1</TD>
@@ -2193,115 +2058,133 @@ due to stuck port data_in</TD>
 <TD ALIGN="LEFT">14 LEs</TD>
 <TD ALIGN="LEFT">2 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|part1:p1|keycode[3]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part1:p1|keycode[2]</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">14:1</TD>
-<TD ALIGN="LEFT">5 bits</TD>
-<TD ALIGN="LEFT">45 LEs</TD>
-<TD ALIGN="LEFT">10 LEs</TD>
-<TD ALIGN="LEFT">35 LEs</TD>
+<TD ALIGN="LEFT">16:1</TD>
+<TD ALIGN="LEFT">4 bits</TD>
+<TD ALIGN="LEFT">40 LEs</TD>
+<TD ALIGN="LEFT">40 LEs</TD>
+<TD ALIGN="LEFT">0 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|pos[2]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|tx_data[3]</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">46:1</TD>
-<TD ALIGN="LEFT">3 bits</TD>
-<TD ALIGN="LEFT">90 LEs</TD>
-<TD ALIGN="LEFT">30 LEs</TD>
-<TD ALIGN="LEFT">60 LEs</TD>
+<TD ALIGN="LEFT">22:1</TD>
+<TD ALIGN="LEFT">6 bits</TD>
+<TD ALIGN="LEFT">84 LEs</TD>
+<TD ALIGN="LEFT">42 LEs</TD>
+<TD ALIGN="LEFT">42 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|tx_data[0]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|LCD_int:lcd|add[0]</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">3:1</TD>
-<TD ALIGN="LEFT">16 bits</TD>
-<TD ALIGN="LEFT">32 LEs</TD>
-<TD ALIGN="LEFT">16 LEs</TD>
-<TD ALIGN="LEFT">16 LEs</TD>
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">4 bits</TD>
+<TD ALIGN="LEFT">12 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|num[13]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|buf_i[3]</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">3:1</TD>
-<TD ALIGN="LEFT">16 bits</TD>
-<TD ALIGN="LEFT">32 LEs</TD>
-<TD ALIGN="LEFT">16 LEs</TD>
-<TD ALIGN="LEFT">16 LEs</TD>
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">4 bits</TD>
+<TD ALIGN="LEFT">12 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|shown_num[6]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|buf_i[7]</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">13:1</TD>
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">4 bits</TD>
+<TD ALIGN="LEFT">12 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">Yes</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|buf_i[11]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">4 bits</TD>
+<TD ALIGN="LEFT">12 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">Yes</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|buf_i[14]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">22:1</TD>
 <TD ALIGN="LEFT">2 bits</TD>
-<TD ALIGN="LEFT">16 LEs</TD>
+<TD ALIGN="LEFT">28 LEs</TD>
 <TD ALIGN="LEFT">6 LEs</TD>
-<TD ALIGN="LEFT">10 LEs</TD>
+<TD ALIGN="LEFT">22 LEs</TD>
 <TD ALIGN="LEFT">Yes</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|LCD_int:lcd|add[6]</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|LCD_int:lcd|add[4]</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">4:1</TD>
+<TD ALIGN="LEFT">4 bits</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">0 LEs</TD>
+<TD ALIGN="LEFT">No</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|LCD_int:lcd|nib[0]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">5:1</TD>
 <TD ALIGN="LEFT">2 bits</TD>
+<TD ALIGN="LEFT">6 LEs</TD>
 <TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">2 LEs</TD>
+<TD ALIGN="LEFT">No</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display0|HEX[5]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">2 bits</TD>
+<TD ALIGN="LEFT">6 LEs</TD>
 <TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">2 LEs</TD>
+<TD ALIGN="LEFT">No</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display1|HEX[6]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">2 bits</TD>
+<TD ALIGN="LEFT">6 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">2 LEs</TD>
+<TD ALIGN="LEFT">No</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display2|HEX[6]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">5:1</TD>
+<TD ALIGN="LEFT">2 bits</TD>
+<TD ALIGN="LEFT">6 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">2 LEs</TD>
+<TD ALIGN="LEFT">No</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display3|HEX[6]</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">32:1</TD>
+<TD ALIGN="LEFT">4 bits</TD>
+<TD ALIGN="LEFT">84 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">76 LEs</TD>
+<TD ALIGN="LEFT">No</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|Mux66</TD>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">8:1</TD>
+<TD ALIGN="LEFT">2 bits</TD>
+<TD ALIGN="LEFT">10 LEs</TD>
+<TD ALIGN="LEFT">10 LEs</TD>
 <TD ALIGN="LEFT">0 LEs</TD>
 <TD ALIGN="LEFT">No</TD>
 <TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|msg[0]</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">4:1</TD>
-<TD ALIGN="LEFT">4 bits</TD>
-<TD ALIGN="LEFT">8 LEs</TD>
-<TD ALIGN="LEFT">8 LEs</TD>
-<TD ALIGN="LEFT">0 LEs</TD>
-<TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|LCD_int:lcd|nib[1]</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">4:1</TD>
-<TD ALIGN="LEFT">4 bits</TD>
-<TD ALIGN="LEFT">8 LEs</TD>
-<TD ALIGN="LEFT">8 LEs</TD>
-<TD ALIGN="LEFT">0 LEs</TD>
-<TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|Selector15</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">5:1</TD>
-<TD ALIGN="LEFT">2 bits</TD>
-<TD ALIGN="LEFT">6 LEs</TD>
-<TD ALIGN="LEFT">4 LEs</TD>
-<TD ALIGN="LEFT">2 LEs</TD>
-<TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display0|HEX[6]</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">5:1</TD>
-<TD ALIGN="LEFT">2 bits</TD>
-<TD ALIGN="LEFT">6 LEs</TD>
-<TD ALIGN="LEFT">4 LEs</TD>
-<TD ALIGN="LEFT">2 LEs</TD>
-<TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display1|HEX[5]</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">5:1</TD>
-<TD ALIGN="LEFT">2 bits</TD>
-<TD ALIGN="LEFT">6 LEs</TD>
-<TD ALIGN="LEFT">4 LEs</TD>
-<TD ALIGN="LEFT">2 LEs</TD>
-<TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display2|HEX[5]</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">5:1</TD>
-<TD ALIGN="LEFT">2 bits</TD>
-<TD ALIGN="LEFT">6 LEs</TD>
-<TD ALIGN="LEFT">4 LEs</TD>
-<TD ALIGN="LEFT">2 LEs</TD>
-<TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|hex_disps:displays|BCD7seg:display3|HEX[5]</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">8:1</TD>
@@ -2310,46 +2193,37 @@ due to stuck port data_in</TD>
 <TD ALIGN="LEFT">4 LEs</TD>
 <TD ALIGN="LEFT">6 LEs</TD>
 <TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|part1:p1|next_st.check1</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part1:p1|next_st.wait0</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">7:1</TD>
 <TD ALIGN="LEFT">2 bits</TD>
 <TD ALIGN="LEFT">8 LEs</TD>
-<TD ALIGN="LEFT">8 LEs</TD>
-<TD ALIGN="LEFT">0 LEs</TD>
-<TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|Selector17</TD>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">10:1</TD>
-<TD ALIGN="LEFT">2 bits</TD>
-<TD ALIGN="LEFT">12 LEs</TD>
-<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
 <TD ALIGN="LEFT">4 LEs</TD>
 <TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|Selector19</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|serial_com:serial|Selector7</TD>
 </TR>
 <TR valign="middle">
 <TD ALIGN="LEFT">13:1</TD>
 <TD ALIGN="LEFT">2 bits</TD>
 <TD ALIGN="LEFT">16 LEs</TD>
-<TD ALIGN="LEFT">10 LEs</TD>
-<TD ALIGN="LEFT">6 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">8 LEs</TD>
 <TD ALIGN="LEFT">No</TD>
 <TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|Selector0</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">16:1</TD>
+<TD ALIGN="LEFT">15:1</TD>
 <TD ALIGN="LEFT">2 bits</TD>
 <TD ALIGN="LEFT">20 LEs</TD>
-<TD ALIGN="LEFT">12 LEs</TD>
-<TD ALIGN="LEFT">8 LEs</TD>
+<TD ALIGN="LEFT">4 LEs</TD>
+<TD ALIGN="LEFT">16 LEs</TD>
 <TD ALIGN="LEFT">No</TD>
-<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|Selector10</TD>
+<TD ALIGN="LEFT">|keypad_de2_i2|part2b:p2|Selector7</TD>
 </TR>
 </TABLE>
-<P><A NAME="18"><HR></A></P>
+<P><A NAME="17"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
 <TD><H2>Parameter Settings for User Entity Instance: serial_com:serial</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
@@ -2360,31 +2234,13 @@ due to stuck port data_in</TD>
 <TH>Type</TH>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">CLKDIV</TD>
-<TD ALIGN="LEFT">5208</TD>
+<TD ALIGN="LEFT">bit_period</TD>
+<TD ALIGN="LEFT">20</TD>
 <TD ALIGN="LEFT">Signed Integer</TD>
 </TR>
 </TABLE>
 Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".<br>
-<P><A NAME="19"><HR></A></P>
-<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
-<TD><H2>Port Connectivity Checks: "serial_com:serial"</H2></TD>
-<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
-<TABLE BORDER="1" cellspacing="1" cellpadding="2">
-<TR valign="middle" bgcolor="#C0C0C0">
-<TH>Port</TH>
-<TH>Type</TH>
-<TH>Severity</TH>
-<TH>Details</TH>
-</TR>
-<TR valign="middle">
-<TD ALIGN="LEFT">message[3]</TD>
-<TD ALIGN="LEFT">Input</TD>
-<TD ALIGN="LEFT">Info</TD>
-<TD ALIGN="LEFT">Stuck at GND</TD>
-</TR>
-</TABLE>
-<P><A NAME="20"><HR></A></P>
+<P><A NAME="18"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
 <TD><H2>Port Connectivity Checks: "hex_disps:displays"</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
@@ -2420,7 +2276,25 @@ Note: In order to hide this table in the UI and the text report file, please set
 <TD ALIGN="LEFT">Stuck at VCC</TD>
 </TR>
 </TABLE>
-<P><A NAME="21"><HR></A></P>
+<P><A NAME="19"><HR></A></P>
+<TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
+<TD><H2>Port Connectivity Checks: "part2b:p2"</H2></TD>
+<TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
+<TABLE BORDER="1" cellspacing="1" cellpadding="2">
+<TR valign="middle" bgcolor="#C0C0C0">
+<TH>Port</TH>
+<TH>Type</TH>
+<TH>Severity</TH>
+<TH>Details</TH>
+</TR>
+<TR valign="middle">
+<TD ALIGN="LEFT">shift</TD>
+<TD ALIGN="LEFT">Output</TD>
+<TD ALIGN="LEFT">Info</TD>
+<TD ALIGN="LEFT">Connected to dangling logic. Logic that only feeds a dangling port will be removed.</TD>
+</TR>
+</TABLE>
+<P><A NAME="20"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
 <TD><H2>Port Connectivity Checks: "clock_div:cdiv"</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
@@ -2432,19 +2306,19 @@ Note: In order to hide this table in the UI and the text report file, please set
 <TH>Details</TH>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">q[14..9]</TD>
+<TD ALIGN="LEFT">q[14..11]</TD>
 <TD ALIGN="LEFT">Output</TD>
 <TD ALIGN="LEFT">Info</TD>
 <TD ALIGN="LEFT">Connected to dangling logic. Logic that only feeds a dangling port will be removed.</TD>
 </TR>
 <TR valign="middle">
-<TD ALIGN="LEFT">q[7..0]</TD>
+<TD ALIGN="LEFT">q[9..0]</TD>
 <TD ALIGN="LEFT">Output</TD>
 <TD ALIGN="LEFT">Info</TD>
 <TD ALIGN="LEFT">Connected to dangling logic. Logic that only feeds a dangling port will be removed.</TD>
 </TR>
 </TABLE>
-<P><A NAME="22"><HR></A></P>
+<P><A NAME="21"><HR></A></P>
 <TABLE WIDTH="100%" BORDER="0"><TR VALIGN="TOP">
 <TD><H2>Analysis & Synthesis Messages</H2></TD>
 <TD ALIGN="RIGHT"><A HREF="#top">Top</a></TD></TR></TABLE>
@@ -2452,21 +2326,8 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus II Analysis & Synthesis
     Info: Version 9.1 Build 350 03/24/2010 Service Pack 2 SJ Web Edition
-    Info: Copyright (C) 1991-2010 Altera Corporation. All rights reserved.
-    Info: Your use of Altera Corporation's design tools, logic functions 
-    Info: and other software and tools, and its AMPP partner logic 
-    Info: functions, and any output files from any of the foregoing 
-    Info: (including device programming or simulation files), and any 
-    Info: associated documentation or information are expressly subject 
-    Info: to the terms and conditions of the Altera Program License 
-    Info: Subscription Agreement, Altera MegaCore Function License 
-    Info: Agreement, or other applicable license agreement, including, 
-    Info: without limitation, that your use is for the sole purpose of 
-    Info: programming logic devices manufactured by Altera and sold by 
-    Info: Altera or its authorized distributors.  Please refer to the 
-    Info: applicable agreement for further details.
-    Info: Processing started: Wed Dec 02 15:47:01 2026
-Info: Command: quartus_map cdel-module-3 --rev=keypad_de2_i2
+    Info: Processing started: Wed Dec 16 11:05:38 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off cdel-module-3 -c keypad_de2_i2
 Info: Found 2 design units, including 1 entities, in source file keypad_de2_i2.vhd
     Info: Found design unit 1: keypad_de2_i2-arc
     Info: Found entity 1: keypad_de2_i2
@@ -2504,6 +2365,7 @@ Info: Found 2 design units, including 1 entities, in source file part2b.vhd
     Info: Found design unit 1: part2b-arc
     Info: Found entity 1: part2b
 Info: Elaborating entity "keypad_de2_i2" for the top level hierarchy
+Warning (10036): Verilog HDL or VHDL warning at keypad_de2_i2.vhd(78): object "shift_s" assigned a value but never read
 Info: Elaborating entity "clock_div" for hierarchy "clock_div:cdiv"
 Info: Elaborating entity "CLK_LOCK" for hierarchy "CLK_LOCK:clklk"
 Info: Elaborating entity "CLK_LOCK_altclkctrl_tb8" for hierarchy "CLK_LOCK:clklk|CLK_LOCK_altclkctrl_tb8:CLK_LOCK_altclkctrl_tb8_component"
@@ -2550,22 +2412,20 @@ Warning: Output pins are stuck at VCC or GND
 Warning: Ignored assignments for entity "cdel-module-3" -- entity does not exist in design
     Warning: Assignment for entity set_global_assignment -name LL_ROOT_REGION ON -entity "cdel-module-3" -section_id "Root Region" was ignored
     Warning: Assignment for entity set_global_assignment -name LL_MEMBER_STATE LOCKED -entity "cdel-module-3" -section_id "Root Region" was ignored
-Warning: Design contains 5 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "KEY[1]"
-    Warning (15610): No output dependent on input pin "KEY[2]"
+Warning: Design contains 3 input pin(s) that do not drive logic
     Warning (15610): No output dependent on input pin "KEY[3]"
     Warning (15610): No output dependent on input pin "DPDT_SW[16]"
     Warning (15610): No output dependent on input pin "DPDT_SW[17]"
-Info: Implemented 942 device resources after synthesis - the final resource count might be different
+Info: Implemented 984 device resources after synthesis - the final resource count might be different
     Info: Implemented 27 input pins
     Info: Implemented 93 output pins
     Info: Implemented 8 bidirectional pins
-    Info: Implemented 812 logic cells
-Info: Quartus II Analysis & Synthesis was successful. 0 errors, 40 warnings
-    Info: Peak virtual memory: 246 megabytes
-    Info: Processing ended: Wed Dec 02 15:47:12 2026
-    Info: Elapsed time: 00:00:11
-    Info: Total CPU time (on all processors): 00:00:12
+    Info: Implemented 854 logic cells
+Info: Quartus II Analysis & Synthesis was successful. 0 errors, 39 warnings
+    Info: Peak virtual memory: 245 megabytes
+    Info: Processing ended: Wed Dec 16 11:05:46 2026
+    Info: Elapsed time: 00:00:08
+    Info: Total CPU time (on all processors): 00:00:09
 </PRE>
 <HR>
 
