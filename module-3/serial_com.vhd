@@ -1,126 +1,169 @@
--- MODULE 3 improvement: RS-232 serial communication (serial_com)
--- Sends to the PC the same message and the same digits that are shown on the LCD.
--- Each time the message or the digits change, one text line is sent:
---     16 characters of the message, a space, the 4 digits (space = empty), CR, LF
---     e.g.  "Enter PIN Code   12  "  (+ CR LF)
--- RS-232 format: 1 start bit, 8 data bits (LSB first), 1 stop bit, no parity.
--- clk must be the keypad clock sclk, the same clock as part2b, so message and digits can be
--- read directly (no synchroniser needed).
--- Bit rate = sclk / CLKDIV. Default CLKDIV = 20 for sclk = q(10) = 50 MHz / 2^11 = 24.41 kHz:
---   24414 / 20 = 1221 bit/s (target 1200, error 1.7 %, fine: the PC samples in the middle of each bit).
--- If sclk changes, change CLKDIV (generic map in the top level): CLKDIV = sclk / 1200.
 library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
 entity serial_com is
-  generic ( CLKDIV : integer := 20 );                      -- clk cycles per bit
+  -- keypad's sclk: 50 MHZ / q(10) ~= 24414 Hz
+  -- 24414 / 20 = 1220 Hz ~= 1200 bit/s (baud rate selected for the RS232 communication)
+  generic ( BIT_PERIOD : integer := 20 );
   port ( clk, nrst : in  std_logic;
-         message   : in  integer range 0 to 9;             -- same msg as the LCD
-         digits    : in  std_logic_vector(15 downto 0);    -- same digits register as the LCD (F = empty)
-         UART_TXD  : out std_logic );                      -- TX pin of the RS-232 port
+         message   : in  integer range 0 to 9;                 -- current LCD message
+         digits    : in  std_logic_vector(15 downto 0);        -- current LCD digits
+         UART_TXD  : out std_logic );                          -- RS232 output 
 end serial_com;
 
 architecture arc of serial_com is
-  -- texts of the messages, same as LCD_int (index 0 = no message)
-  type txt_array is array (0 to 9) of string(1 to 16);
-  constant TXT : txt_array := ( "                ",
-                                "Press * to start",
-                                "Enter PIN Code  ",
-                                "Right Code!     ",
-                                "Wrong Code!     ",
-                                "System Locked   ",
-                                "Enter new code  ",
-                                "Confirm new code",
-                                "Code changed!   ",
-                                "Codes differ!   " );
+  type msg_table is array (0 to 9) of string(1 to 16);
+  constant MESSAGES : msg_table := ( "                ",
+                                     "Press * to start",
+                                     "Enter PIN Code  ",
+                                     "Right Code!     ",
+                                     "Wrong Code!     ",
+                                     "System Locked   ",
+                                     "Enter new code  ",
+                                     "Confirm new code",
+                                     "Code changed!   ",
+                                     "Codes differ!   " );
 
-  -- parallel to serial converter
-  signal txd, busy, tx_start : std_logic;
-  signal tx_data  : std_logic_vector(7 downto 0);
-  signal shreg    : std_logic_vector(9 downto 0);      -- stop & data & start
-  signal baud_cnt : integer range 0 to CLKDIV - 1;
-  signal bitidx   : integer range 0 to 9;
+  -- tx variables
+  signal txd       : std_logic;                         -- value on the RS-232 line (1 = idle)
+  signal tx_busy   : std_logic;
+  signal tx_start  : std_logic;
+  signal tx_data   : std_logic_vector(7 downto 0);
+  signal frame     : std_logic_vector(9 downto 0);      -- stop bit & 8 data bits & start bit
+  signal bit_timer : integer range 0 to BIT_PERIOD - 1;
+  signal bit_i   : integer range 0 to 9;
 
-  -- line sender
-  type fmt_state is (f_idle, f_next, f_send, f_wait);
-  signal fst      : fmt_state;
-  signal pos      : integer range 0 to 23;             -- character of the line being sent
-  signal msg_snap, sent_msg : integer range 0 to 9;
-  signal dig_snap, sent_dig : std_logic_vector(15 downto 0);
+  -- itx variables
+  type itx_state_type is (idle, pick_tx_data, start_tx, wait_tx);
+  signal itx_state   : itx_state_type;
+  signal char_num    : integer range 0 to 23; -- index of the currently sent character (23 in total)
+  signal last_msg    : integer range 0 to 9;
+  signal last_digits : std_logic_vector(15 downto 0);
 begin
   UART_TXD <= txd;
 
-  ---------------- parallel to serial converter ----------------
-  uart_tx : process (clk, nrst)
+  -- tx: writing to RS232 pin through txd
+  tx : process (clk, nrst)
   begin
     if nrst = '0' then
-      txd <= '1'; busy <= '0'; baud_cnt <= 0; bitidx <= 0; shreg <= (others => '1');
-    elsif rising_edge(clk) then
-      if busy = '0' then
-        if tx_start = '1' then
-          shreg <= '1' & tx_data & '0';
-          busy <= '1'; baud_cnt <= 0; bitidx <= 0;
-          txd <= '0';                                  -- start bit
-        end if;
-      elsif baud_cnt = CLKDIV - 1 then                 -- end of one bit
-        baud_cnt <= 0;
-        if bitidx = 9 then busy <= '0'; txd <= '1';    -- end of the stop bit
-        else bitidx <= bitidx + 1; txd <= shreg(bitidx + 1);
-        end if;
-      else
-        baud_cnt <= baud_cnt + 1;
-      end if;
-    end if;
-  end process uart_tx;
+      txd <= '1'; 
+      tx_busy <= '0'; 
+      bit_timer <= 0; 
+      bit_i <= 0; 
+      frame <= (others => '1');
 
-  ---------------- line sender ----------------
-  sender : process (clk, nrst)
-    variable nib : std_logic_vector(3 downto 0);
+    elsif rising_edge(clk) then
+      if tx_busy = '0' then
+        if tx_start = '1' then
+          frame <= '1' & tx_data & '0'; -- stop & data & start
+          tx_busy <= '1';
+          bit_timer <= 0;
+          bit_i <= 0;
+          txd <= '0'; -- '0' start bit
+        end if;
+
+      -- end of one bit reached, 
+      elsif bit_timer = BIT_PERIOD - 1 then
+        bit_timer <= 0;
+
+        -- last bit? not busy anymore, txd = stop & idle bit
+        if bit_i = 9 then
+          tx_busy <= '0'; 
+          txd <= '1';
+
+        -- not last bit? advance to the next one
+        else
+          bit_i <= bit_i + 1; 
+          txd <= frame(bit_i + 1);
+        end if;
+
+      else
+        -- advancing the timer
+        bit_timer <= bit_timer + 1;
+      end if;
+
+    end if;
+  end process tx;
+
+  -- itx (input tx) generates the input values that tx uses to send to through RS232
+  itx : process (clk, nrst)
+    variable digit : std_logic_vector(3 downto 0);
   begin
     if nrst = '0' then
-      fst <= f_idle; pos <= 0; tx_start <= '0'; tx_data <= (others => '0');
-      msg_snap <= 0; dig_snap <= x"FFFF"; sent_msg <= 0; sent_dig <= x"FFFF";
+      itx_state <= idle; 
+      char_num <= 0; 
+      tx_start <= '0'; 
+      tx_data <= (others => '0');
+      last_msg <= 0; 
+      last_digits <= x"FFFF";
     elsif rising_edge(clk) then
       tx_start <= '0';
-      case fst is
-        when f_idle =>                                 -- wait for a change of message or digits
-          if message /= sent_msg or digits /= sent_dig then
-            sent_msg <= message; sent_dig <= digits;
-            msg_snap <= message; dig_snap <= digits; pos <= 0;
-            if message /= 0 then fst <= f_next; end if;
-          end if;
+      
+      case itx_state is
+        -- Idle, waiting for any change
+        when idle =>
+          if message /= last_msg or digits /= last_digits then
+            last_msg <= message; 
+            last_digits <= digits;
+            char_num <= 0;
 
-        when f_next =>                                 -- choose the next character of the line
-          if pos = 23 then
-            fst <= f_idle;
-          else
-            if pos < 16 then
-              tx_data <= std_logic_vector(to_unsigned(character'pos(TXT(msg_snap)(pos + 1)), 8));
-            elsif pos = 16 then
-              tx_data <= x"20";                        -- space
-            elsif pos < 21 then                        -- the 4 digits, leftmost first
-              case pos is
-                when 17     => nib := dig_snap(15 downto 12);
-                when 18     => nib := dig_snap(11 downto 8);
-                when 19     => nib := dig_snap(7 downto 4);
-                when others => nib := dig_snap(3 downto 0);
-              end case;
-              if nib = x"F" then tx_data <= x"20"; else tx_data <= x"3" & nib; end if;
-            elsif pos = 21 then
-              tx_data <= x"0D";                        -- CR
-            else
-              tx_data <= x"0A";                        -- LF
+            if message /= 0 then 
+                itx_state <= pick_tx_data;
             end if;
-            pos <= pos + 1; fst <= f_send;
           end if;
 
-        when f_send =>                                 -- one pulse to the converter
-          tx_start <= '1'; fst <= f_wait;
+        -- Switching between the characters
+        when pick_tx_data =>
+          if char_num < 16 then
+            tx_data <= std_logic_vector(to_unsigned(character'pos(MESSAGES(last_msg)(char_num + 1)), 8));
+            
+          elsif char_num = 16 then
+            tx_data <= x"20"; -- space
 
-        when f_wait =>                                 -- wait until the character is sent
-          if busy = '0' and tx_start = '0' then fst <= f_next; end if;
+          elsif char_num < 21 then
+            case char_num is
+              when 17     => digit := last_digits(15 downto 12);
+              when 18     => digit := last_digits(11 downto 8);
+              when 19     => digit := last_digits(7 downto 4);
+              when others => digit := last_digits(3 downto 0);
+            end case;
+
+            if digit = x"F" then
+              tx_data <= x"20"; -- space
+            else
+              -- converting binary digit to ascii
+              tx_data <= x"3" & digit;
+            end if;
+
+          -- 21 & 22: CR LF
+          elsif char_num = 21 then
+            tx_data <= x"0D";
+          elsif char_num = 22 then
+            tx_data <= x"0A";
+            
+          end if;
+
+          if char_num < 23 then -- advancing to the next character
+            char_num <= char_num + 1;
+            itx_state <= start_tx;
+          else
+            itx_state <= idle; -- we sent the whole message, coming back to idle
+          end if;
+
+        -- Start the transmission & go to wait mode
+        when start_tx =>
+          tx_start <= '1'; 
+          itx_state <= wait_tx;
+
+        -- Waiting until the next character is sent (tx_busy)
+        when wait_tx =>
+          -- we only send the next character when tx is not busy and its not currently sending tx_start
+          if tx_busy = '0' and tx_start = '0' then 
+            itx_state <= pick_tx_data; 
+          end if;
       end case;
     end if;
-  end process sender;
+  end process itx;
+
 end arc;

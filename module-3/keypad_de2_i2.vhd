@@ -54,7 +54,7 @@ architecture arc of keypad_de2_i2 is
   end component;
 
   component serial_com                                         -- MODULE 3 (serial): RS-232 transmitter
-    generic ( CLKDIV : integer := 20 );
+    generic ( BIT_PERIOD : integer := 20 );
     port ( clk, nrst : in  std_logic;
            message   : in  integer range 0 to 9;
            digits    : in  std_logic_vector(15 downto 0);
@@ -202,8 +202,8 @@ begin
   LCD_BLON <= '1';
 
   -- MODULE 3 (serial): the same message and digits as the LCD are sent to the PC
-  -- sclk = q(10) = 24.4 kHz -> CLKDIV = 20 gives 1221 bit/s (target 1200)
+  -- sclk = q(10) = 24.4 kHz -> BIT_PERIOD = 20 gives 1221 bit/s (target 1200)
   serial : serial_com
-    generic map ( CLKDIV => 20 )
+    generic map ( BIT_PERIOD => 20 )
     port map ( clk => sclk, nrst => nrst, message => msg, digits => lcd_digits, UART_TXD => UART_TXD );
 end arc;
