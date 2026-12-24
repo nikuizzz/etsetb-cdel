@@ -1,0 +1,172 @@
+\chapter{Minimum features}
+
+We start from our Module 2 design. Figure~\ref{fig:blocks} shows the system with the changes that we need for Module 3.
+
+\begin{figure}[H]
+  \centering
+  \resizebox{\linewidth}{!}{%
+  \begin{tikzpicture}[
+      blk/.style={draw, thick, minimum width=3cm, minimum height=1.5cm, align=center, font=\small},
+      chg/.style={blk, fill=gray!20},
+      ar/.style={-{Stealth[length=2.2mm]}, thick},
+      sg/.style={font=\footnotesize\ttfamily}]
+    % clocks
+    \node[blk, minimum height=1cm] (div) at (0,3.6) {\texttt{clock\_div}};
+    \node[blk, minimum height=1cm] (lock) at (6.2,3.6) {2 $\times$ \texttt{CLK\_LOCK}};
+    \draw[ar] (-3.6,3.6) -- node[sg, above]{OSC\_50} (div.west);
+    \draw[ar] (div.east) -- node[sg, above]{q[10], q[15]} (lock.west);
+    \draw[ar] ([yshift=2.5mm]lock.east) -- ++(1.2,0) node[sg, right]{sclk \textrm{(24.4\,kHz, all the blocks except \texttt{LCD\_int})}};
+    \draw[ar] ([yshift=-2.5mm]lock.east) -- ++(1.2,0) node[sg, right]{lclk \textrm{(763\,Hz, \texttt{LCD\_int})}};
+    % blocks
+    \node[blk] (p1) at (0,0) {\texttt{part1}\\{\footnotesize keypad reader}};
+    \node[chg] (p2) at (7,0) {\texttt{part2b}\\{\footnotesize sequence detector}};
+    \node[blk] (reg) at (0,-4) {digits register\\{\footnotesize 4 $\times$ 4 bits}};
+    \node[chg] (req) at (7,-4) {LCD request};
+    \node[chg] (lcd) at (13,-4) {\texttt{LCD\_int}\\{\footnotesize LCD controller}};
+    % keypad
+    \draw[ar] (-3.6,0.35) node[sg, above right]{COL} -- ([yshift=3.5mm]p1.west);
+    \draw[ar] ([yshift=-3.5mm]p1.west) -- (-3.6,-0.35) node[sg, below right]{ROW};
+    % part1 -> part2b, register
+    \draw[ar] (p1.east) -- node[sg, above]{key, keycode} (p2.west);
+    \draw[ar] ([xshift=-7mm]p1.south) -- node[sg, left]{key, keycode} ([xshift=-7mm]reg.north);
+    \draw[ar] ([xshift=-7mm]p2.south) -- ++(0,-0.7) -| node[sg, above, pos=0.25]{shift} ([xshift=7mm]reg.north);
+    % switches, leds
+    \draw[ar] (7,2) -- node[sg, right, pos=0.3]{sw \textrm{(SW15..SW0)}} (p2.north);
+    \draw[ar] (p2.east) -- node[sg, above]{good, bad1, bad2, bad3} (13.6,0) node[right, font=\small]{LEDs};
+    % msg
+    \draw[ar] ([xshift=7mm]p2.south) -- ([xshift=7mm]req.north);
+    \fill (7.7,-2) circle (1.7pt);
+    \draw[ar] (7.7,-2) -| node[sg, above, pos=0.25]{msg} (lcd.north);
+    % num
+    \draw[ar] (reg.west) -- node[sg, above]{num} (-3.6,-4) node[left, font=\small, align=center]{HEX3\\to HEX0};
+    \draw[ar] (reg.east) -- node[sg, above, pos=0.3]{num} (req.west);
+    \fill (3.6,-4) circle (1.7pt);
+    \draw[ar] (3.6,-4) -- (3.6,-5.6) -| node[sg, above, pos=0.25]{digits} (lcd.south);
+    % handshake
+    \draw[ar] ([yshift=3mm]req.east) -- node[sg, above]{run, run2} ([yshift=3mm]lcd.west);
+    \draw[ar] ([yshift=-3mm]lcd.west) -- node[sg, below]{busy} ([yshift=-3mm]req.east);
+    \draw[ar] (lcd.east) -- ++(1.2,0) node[right, font=\small]{LCD};
+  \end{tikzpicture}}
+  \caption{Block diagram of the minimum system. The white blocks are untouched. \texttt{KEY(0)} resets all the blocks.}
+  \label{fig:blocks}
+\end{figure}
+
+\section[Key sequences as in Module 2]{The key sequences must be initialised and validated as in Laboratory Module 2}
+
+We will reuse the \texttt{part1} of Module 2 without any new change. As a reminder, it works with a clock of 24.4\,kHz (\texttt{sclk}). We had slowed down this clock in Module 2 to avoid false key detections. The sequence detector also keeps the same states (Figure~\ref{fig:seqdet}).
+
+\begin{figure}[H]
+  \centering
+  \resizebox{\linewidth}{!}{%
+  \begin{tikzpicture}[
+      st/.style={draw, thick, rounded corners=3pt, minimum width=1.7cm, minimum height=0.8cm, font=\small\ttfamily},
+      ar/.style={-{Stealth[length=2mm]}, thick},
+      lb/.style={font=\footnotesize, fill=white, inner sep=1.5pt}]
+    \node[st] (w) at (0,0) {waiting};
+    \node[st] (s) at (2.9,0) {start};
+    \foreach \i/\x in {1/5.8, 2/8.7, 3/11.6, 4/14.5} {
+      \node[st] (o\i) at (\x,1.4) {now\i ok};
+      \node[st] (k\i) at (\x,-1.4) {now\i ko};
+    }
+    \node[st] (ok) at (17.4,1.4) {seqok};
+    \node[st] (ko) at (17.4,-1.4) {seqko};
+    \draw[ar] (-2,0) node[left, font=\footnotesize]{\texttt{nrst}} -- (w);
+    \draw[ar] (w) -- node[above, font=\footnotesize]{`*'} (s);
+    \draw[ar] (s) -- node[lb]{right} (o1);
+    \draw[ar] (s) -- node[lb]{wrong} (k1);
+    \foreach \a/\b in {1/2, 2/3, 3/4} {
+      \draw[ar] (o\a) -- node[above, font=\footnotesize]{right} (o\b);
+      \draw[ar] (o\a) -- node[lb]{wrong} (k\b);
+      \draw[ar] (k\a) -- node[below, font=\footnotesize]{digit} (k\b);
+    }
+    \draw[ar] (o4) -- node[above, font=\footnotesize]{`\#'} (ok);
+    \draw[ar] (k4) -- node[below, font=\footnotesize]{`\#'} (ko);
+    \draw[ar] (ok.north) -- ++(0,0.6) -| node[lb, pos=0.25]{\texttt{good} = 1} (w.north);
+    \draw[ar] (ko.south) -- ++(0,-0.6) -| node[lb, pos=0.25]{less than three errors} (w.south);
+    \draw[ar] (ko.north) -- ++(0,0.5) -- ++(1.5,0) |- (ko.east);
+    \node[font=\footnotesize] at (18.1,-0.25) {locked};
+  \end{tikzpicture}}
+  \caption{State diagram of the sequence detector. From \texttt{start} and all the \texttt{now} states, `*' goes back to \texttt{start} (not drawn).}
+  \label{fig:seqdet}
+\end{figure}
+
+\section[Keys shown on the second line]{Each valid decimal key received must be immediately shown in the second line available on the LCD}
+
+In Module 2 the typed digits are already stored in a register (\texttt{num}) and shown on the 7-segment displays. We have to send this register to the LCD too.
+
+The \texttt{LCD\_int} of Module 2 only writes messages on line 1. We will add two inputs: \texttt{digits}, with the four digits to show, and \texttt{run2}, which asks to write them. \texttt{run2} works like \texttt{run}, which we already use for the messages.
+
+We also need two new states, \texttt{addr1} and \texttt{addr2} (Figure~\ref{fig:lcdfsm}). They move the cursor of the LCD to the beginning of line 2 (address 0x40). Then the four digits are written one by one.
+
+\begin{figure}[H]
+  \centering
+  \resizebox{\linewidth}{!}{%
+  \begin{tikzpicture}[
+      st/.style={draw, thick, rounded corners=3pt, minimum width=1.8cm, minimum height=0.8cm, font=\small\ttfamily, align=center},
+      nw/.style={st, fill=gray!20},
+      ar/.style={-{Stealth[length=2mm]}, thick},
+      lb/.style={font=\footnotesize, fill=white, inner sep=1.5pt, align=center}]
+    \node[st] (in) at (0,0) {delay, set,\\onoff, mode};
+    \node[st] (w) at (3.6,0) {waiting};
+    \node[st] (c1) at (7.6,1.3) {clear1};
+    \node[st] (c2) at (10.4,1.3) {clear2};
+    \node[nw] (a1) at (7.6,-1.3) {addr1};
+    \node[nw] (a2) at (10.4,-1.3) {addr2};
+    \node[st] (h1) at (13.6,0) {char1};
+    \node[st] (h2) at (16.6,0) {char2};
+    \node[st] (r) at (16.6,-3.2) {read1,\\read2};
+    \draw[ar] (-2,0) node[left, font=\footnotesize]{\texttt{nrst}} -- (in);
+    \draw[ar] (in) -- (w);
+    \draw[ar] (w) -- node[lb]{\texttt{run} falls} (c1);
+    \draw[ar] (w) -- node[lb]{\texttt{run2} falls} (a1);
+    \draw[ar] (c1) -- (c2);
+    \draw[ar] (a1) -- (a2);
+    \draw[ar] (c2) -- (h1);
+    \draw[ar] (a2) -- (h1);
+    \draw[ar] (h1) -- (h2);
+    \draw[ar] (h2) -- (r);
+    \draw[ar] ([yshift=2mm]r.east) -- ++(0.7,0) |- ([yshift=-2mm]r.east);
+    \node[font=\footnotesize, right] at (18.25,-3.2) {LCD busy};
+    \draw[ar] ([yshift=2mm]r.west) -| node[lb, pos=0.75]{next character} (h1.south);
+    \draw[ar] ([yshift=-2mm]r.west) -| node[lb, pos=0.25]{last character} (w.south);
+  \end{tikzpicture}}
+  \caption{State diagram of \texttt{LCD\_int}. The new states are in grey.}
+  \label{fig:lcdfsm}
+\end{figure}
+
+Each time \texttt{num} changes, the top level puts \texttt{run2} at 0 and waits for \texttt{busy} = 1. We need to wait because the clock of the LCD (763\,Hz) is slower than \texttt{sclk}. A new message clears all the LCD, so the digits must be written again after it.
+
+\section[Secret sequence on the switches]{The secret sequence will be configured using the toggle switches}
+
+In Module 2 we already added a way to change the secret sequence with the keypad. For this, we replaced the four constants of the code (1, 2, 4, 8) with four signals, \texttt{code1} to \texttt{code4}. The new digits were first saved in \texttt{new\_code1} to \texttt{new\_code4}, and copied to \texttt{code1} to \texttt{code4} when the user pressed `\#' to apply the new code. Now we only have to connect these signals to the switches SW15 to SW0. Each digit uses four switches, in binary.
+
+\texttt{part2b} will have a new input \texttt{sw} of 16 bits. In the top level we connect it to the switches, which are called \texttt{DPDT\_SW} in the pin assignment file:
+
+{\small
+\begin{verbatim}
+sw => DPDT_SW(15 downto 0)
+\end{verbatim}
+}
+
+Then, in \texttt{part2b}, each digit takes its four bits:
+
+{\small
+\begin{verbatim}
+code1 <= sw(15 downto 12);
+code2 <= sw(11 downto 8);
+code3 <= sw(7 downto 4);
+code4 <= sw(3 downto 0);
+\end{verbatim}
+}
+
+A switch gives `1' when it is up and `0' when it is down. For example, the bit \texttt{code1(3)} is the value of SW15 and \texttt{code1(0)} is the value of SW12. To have 1 as the first digit, we put SW12 up and SW15, SW14 and SW13 down.
+
+The complete sequence 1248 is 0001 0010 0100 1000. The values from 10 to 15 must not be used, because they cannot be typed on the keypad.
+
+\section[The `*' key cleans the LCD]{The `*' key is also used to clean the LCD}
+
+In Module 2, `*' already empties the register \texttt{num}: the four digits become F. In \texttt{LCD\_int}, we will write a space when a digit is F. So when `*' is pressed, line 2 is filled with spaces.
+
+\section[Only the 4-digit sequence is shown]{Only the 4-digit sequence must be shown in the LCD}
+
+A digit is added to \texttt{num} only when \texttt{shift} = 1. \texttt{part2b} activates \texttt{shift} only for the keys 0 to 9 during a sequence, so the control keys (A to D, `*' and `\#') are never shown. The register stops after four digits, so a fifth digit is ignored.

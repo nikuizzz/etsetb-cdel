@@ -1,0 +1,50 @@
+\chapter{LCD example}
+
+\section{Why are some instructions split into two states?}
+
+The LCD reads an instruction on the falling edge of the enable signal \texttt{E} (\texttt{LCD\_EN}). So for each instruction we need \texttt{E} = 1 and then \texttt{E} = 0, with the same data on the bus. The FSM is a Moore machine, so its outputs only change when the state changes. This is why it needs two states per instruction (Figure~\ref{fig:enable}):
+\begin{itemize}
+  \item in the first state (\texttt{set1}, \texttt{onoff1}, \dots) the instruction is on the bus and \texttt{E} = 1;
+  \item in the second state (\texttt{set2}, \texttt{onoff2}, \dots) the instruction does not change and \texttt{E} = 0. The LCD takes the instruction at this moment.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[thick, font=\footnotesize\ttfamily, x=1.05cm, y=1cm]
+    \foreach \x/\n in {0/set1, 2/set2, 4/onoff1, 6/onoff2} \node at (\x+1,2.95) {\n};
+    \foreach \x in {0,2,4,6,8} \draw[thin, dashed, gray] (\x,-0.1) -- (\x,2.7);
+    \node[left] at (-0.3,2.1) {E};
+    \draw (0,2.4) -- (2,2.4) -- (2,1.8) -- (4,1.8) -- (4,2.4) -- (6,2.4) -- (6,1.8) -- (8,1.8);
+    \draw[-{Stealth[length=2.2mm]}, red] (2,2.4) -- (2,1.95);
+    \draw[-{Stealth[length=2.2mm]}, red] (6,2.4) -- (6,1.95);
+    \node[left] at (-0.3,1.2) {RS, R/W};
+    \draw (0,0.95) -- (8,0.95) ; \node[fill=white, inner sep=1.5pt] at (4,1.22) {00};
+    \node[left] at (-0.3,0.3) {DB[7..0]};
+    \draw (0.1,0.6) -- (3.9,0.6) -- (4.1,0) -- (7.9,0);
+    \draw (0.1,0) -- (3.9,0) -- (4.1,0.6) -- (7.9,0.6);
+    \node[fill=white, inner sep=1.5pt] at (2,0.3) {001111XX};
+    \node[fill=white, inner sep=1.5pt] at (6,0.3) {00001111};
+  \end{tikzpicture}
+  \caption{Two instructions sent to the LCD. The red arrows show when the LCD reads the bus.}
+  \label{fig:enable}
+\end{figure}
+
+\texttt{charw1}--\texttt{charw2} work the same way, but with \texttt{RS} = 1 because we write a character and not an instruction.
+
+\section{What is the meaning of the \texttt{waitkey} state?}
+
+It is the idle state. The LCD is already initialised and the FSM waits for the user to press \texttt{KEY[1]}. The button is active low, so the FSM stays in \texttt{waitkey} while \texttt{key}~=~1. When \texttt{key}~=~0, it goes to \texttt{charw1} and writes the character `\#'.
+
+The outputs are already \texttt{RS} = 1, \texttt{R/W} = 0 and \texttt{E} = 1, so the next write is prepared. The data bus is in high impedance.
+
+The FSM checks the level of the button and not its edge. If we keep the button pressed, `\#' is written many times. In our design we have to avoid this.
+
+\section{What does the system do in \texttt{readbf1}--\texttt{readbf2}?}
+
+It waits until the LCD has finished writing the character. While the LCD is working it does not accept a new instruction, and it shows this with the busy flag on \texttt{DB(7)}.
+
+In these two states the FPGA leaves the bus in high impedance, with \texttt{RS} = 0 and \texttt{R/W} = 1 (read busy flag). \texttt{E} is 0 in \texttt{readbf1} and 1 in \texttt{readbf2}. Then:
+\begin{itemize}
+  \item if \texttt{DB(7)} = 1, the LCD is busy. The FSM goes from one state to the other, so \texttt{E} keeps changing and the flag is read again;
+  \item if \texttt{DB(7)} = 0, the LCD is free. The FSM goes to \texttt{mode1}, \texttt{mode2} and back to \texttt{waitkey}.
+\end{itemize}
