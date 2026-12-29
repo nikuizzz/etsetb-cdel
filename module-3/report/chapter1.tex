@@ -28,7 +28,7 @@ Figure~\ref{fig:m3-block} shows the block diagram of the top level, \texttt{modu
   \item \texttt{module3} connects the blocks. It also contains the trick mode, the edge detection of the pushbuttons and the handshake with the LCD.
 \end{itemize}
 
-The 50~MHz clock is divided by \texttt{clock\_div}. The keypad, \texttt{part2b} and \texttt{serial\_com} use $50\,\mathrm{MHz}/2^{11} = 24.4$~kHz, and the LCD uses $50\,\mathrm{MHz}/2^{16} = 763$~Hz. The keypad clock was first 97.7~kHz, but some keys were then read incorrectly: \texttt{*} was sometimes read as \texttt{1}, which is in the same column, probably because the keypad lines did not have enough time to settle. The clock was therefore slowed down.
+The 50~MHz clock is divided by \texttt{clock\_div}. The blocks \texttt{part1}, \texttt{part2b} and \texttt{serial\_com} use $50\,\mathrm{MHz}/2^{11} = 24.4$~kHz, and the LCD uses $50\,\mathrm{MHz}/2^{16} = 763$~Hz. The keypad clock was first 97.7~kHz, but some keys were then read incorrectly: \texttt{*} was sometimes read as \texttt{1}, which is in the same column, probably because the keypad lines did not have enough time to settle. The clock was therefore slowed down.
 
 \section{Secret sequence}
 
@@ -122,6 +122,154 @@ lcd_digits <= cur_code_s when trick = '1' else num;
 \end{verbatim}
 
 The other keys are ignored while the trick mode is on, so the sequence being typed is not modified.
+
+\section{RS-232 communication}
+\label{sec:m3-serial}
+
+The goal of the RS-232 interface is to send the messages from the board to the console of the PC, through the serial port. We want to see on the PC the same message and the same digits as on the LCD. This is done in the block \texttt{serial\_com}.
+
+We separated the problem in two processes in the code:
+\begin{enumerate}
+  \item \texttt{itx}: we go through the current message and choose the character to send;
+  \item \texttt{tx}: we take the output of \texttt{itx} as input and send this character bit by bit on the serial port, in the 10-bit format start-data-stop.
+\end{enumerate}
+
+\texttt{tx\_data} is the output of \texttt{itx} and the input of \texttt{tx}. \texttt{itx} sets \texttt{tx\_start} to \texttt{1} when it has finished writing into \texttt{tx\_data}, and \texttt{tx} listens to it to start transmitting. When it starts transmitting, it sets \texttt{tx\_busy} to \texttt{1} until the very end of the transmission. When \texttt{tx\_busy} goes back to \texttt{0}, the cycle ends and \texttt{itx} sends a new character, if any.
+
+\subsection{Choosing the characters: \texttt{itx}}
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+      st/.style={draw, thick, rounded corners=3pt, minimum width=2.4cm, minimum height=0.9cm, font=\small\ttfamily},
+      ar/.style={-{Stealth[length=2mm]}, thick},
+      lb/.style={font=\footnotesize, align=center}]
+    \node[st] (i) at (0,0) {idle};
+    \node[st] (p) at (5.2,0) {pick\_tx\_data};
+    \node[st] (s) at (10.4,0) {start\_tx};
+    \node[st] (w) at (10.4,-2.2) {wait\_tx};
+    \draw[ar] (-2.2,0) -- node[lb, above]{\texttt{nrst}} (i);
+    \draw[ar] ([yshift=2mm]i.east) -- node[lb, above]{message or\\digits changed} ([yshift=2mm]p.west);
+    \draw[ar] ([yshift=-2mm]p.west) -- node[lb, below]{23 characters\\sent} ([yshift=-2mm]i.east);
+    \draw[ar] (p) -- node[lb, above]{character\\ready} (s);
+    \draw[ar] (s) -- node[lb, right]{\texttt{tx\_start} = 1} (w);
+    \draw[ar] (w.west) -| node[lb, below, pos=0.25]{\texttt{tx\_busy} = 0} (p.south);
+  \end{tikzpicture}
+  \caption{State diagram of \texttt{itx}.}
+  \label{fig:m3-itx}
+\end{figure}
+
+\texttt{itx} constantly looks at the current message and the digits. If anything changes, it saves the new values and goes from the \texttt{idle} state to the \texttt{pick\_tx\_data} state:
+
+\medskip
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+when idle =>
+  if message /= last_msg or digits /= last_digits then
+    last_msg <= message;
+    last_digits <= digits;
+    char_num <= 0;
+    if message /= 0 then
+      itx_state <= pick_tx_data;
+    end if;
+  end if;
+\end{verbatim}
+\end{minipage}
+\medskip
+
+The \texttt{pick\_tx\_data} state writes the character to send into \texttt{tx\_data}, in ASCII. For example, for the digits we only have to put a 3 before the digit, because the ASCII code of 0 is \texttt{0x30}, the code of 1 is \texttt{0x31}, and so on:
+
+\medskip
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+tx_data <= x"3" & digit;
+\end{verbatim}
+\end{minipage}
+\medskip
+
+There are 23 characters to send (16 for the text, 1 for the space, 4 for the digits and 2 for the line break), so we constantly check if we have reached the end of the line:
+
+\medskip
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+if char_num < 23 then       -- advancing to the next character
+  char_num <= char_num + 1;
+  itx_state <= start_tx;
+else                        -- we sent the whole message
+  itx_state <= idle;
+end if;
+\end{verbatim}
+\end{minipage}
+\medskip
+
+If we did, \texttt{itx} goes back to \texttt{idle} and waits for the next change in the message or the digits. If we still have characters to send, \texttt{itx} goes into the \texttt{start\_tx} state, waits for \texttt{tx} to send the data (\texttt{tx\_busy}) and starts over.
+
+\subsection{Sending a character: \texttt{tx}}
+
+\subsubsection{Format}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.75\textwidth]{figures/rs232_frame.png}
+  \caption{RS-232 line when the character E is sent.}
+  \label{fig:m3-frame}
+\end{figure}
+
+Each character is sent with 10 bits: 1 start bit (always \texttt{0}), then 8 data bits and 1 stop bit (always \texttt{1}). When nothing is sent, the line stays at \texttt{1}.
+
+In the code, we put the 10 bits together in the signal \texttt{frame}:
+
+\medskip
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+frame <= '1' & tx_data & '0';   -- stop & data & start
+\end{verbatim}
+\end{minipage}
+\medskip
+
+\subsubsection{Bit rate}
+\label{sec:m3-bitrate}
+
+The bit rate that we chose is 1200 bit/s, which is slow but enough for the short messages that we are sending. As we are using the clock of the main module, at 24.4~kHz, we have to divide it by 20 to get the right speed:
+\[
+  \frac{24414~\mathrm{Hz}}{20} = 1221~\mathrm{bit/s}
+\]
+This means that each bit must stay on the line during 20 clock periods. This value is defined in the constant \texttt{BIT\_PERIOD}.
+
+As the PC reads each bit in the middle, the small error that we get is acceptable and we are still able to read the message.
+
+\subsubsection{Sending the bits}
+
+We write the bit to send in the signal \texttt{txd}, which is connected to the output pin \texttt{UART\_TXD}, the one that goes to the serial port of the board:
+
+\medskip
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+UART_TXD <= txd;
+\end{verbatim}
+\end{minipage}
+\medskip
+
+At each clock edge, we increase \texttt{bit\_timer}, which counts the 20 clock periods. If we have not reached the end of the bit yet, we keep the same bit. If we have reached it, we advance to the next bit. If it was the last bit, we set \texttt{tx\_busy} to \texttt{0} and \texttt{txd} to \texttt{1}, which corresponds to the stop bit and to the idle line:
+
+\medskip
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+elsif bit_timer = BIT_PERIOD - 1 then   -- end of one bit
+  bit_timer <= 0;
+  if bit_i = 9 then                     -- last bit
+    tx_busy <= '0';
+    txd <= '1';
+  else                                  -- next bit
+    bit_i <= bit_i + 1;
+    txd <= frame(bit_i + 1);
+  end if;
+else
+  bit_timer <= bit_timer + 1;
+end if;
+\end{verbatim}
+\end{minipage}
+\medskip
 
 \chapter{Results on the DE2 board}
 
@@ -256,4 +404,28 @@ The displayed value comes from \texttt{code\_reg} and not directly from the swit
   \includegraphics[width=0.34\textwidth]{figures/IMG_6806_trick.jpg}
   \caption{Secret sequence shown in the trick mode.}
   \label{fig:m3-trick}
+\end{figure}
+
+\section{RS-232 communication}
+
+We connect the board's RS-232 port to the PC via a USB-to-serial adapter. With the Arduino IDE serial monitor set to 1200 baud (cf. part~\ref{sec:m3-bitrate}), we are able to correctly see the messages and the digits visible on the LCD, in the serial console (Figure~\ref{fig:m3-serial}).
+
+% TODO: when the images are ready, put them in figures/, then in (a) and (b)
+% delete the \fbox line and uncomment the \includegraphics line.
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[b]{0.46\textwidth}
+    \centering
+    \fbox{\rule{0pt}{3.3cm}\hspace{0.9\textwidth}}\\
+    %\includegraphics[width=\textwidth]{figures/serial_lcd.jpg}\\
+    (a) LCD
+  \end{minipage}\quad
+  \begin{minipage}[b]{0.46\textwidth}
+    \centering
+    \fbox{\rule{0pt}{3.3cm}\hspace{0.9\textwidth}}\\
+    %\includegraphics[width=\textwidth]{figures/serial_monitor.png}\\
+    (b) Serial monitor of the Arduino IDE
+  \end{minipage}
+  \caption{Same message and digits on the LCD and on the PC.}
+  \label{fig:m3-serial}
 \end{figure}
