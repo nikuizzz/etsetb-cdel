@@ -1,0 +1,259 @@
+% Laboratory Module 3 - final report (body only, no extra package needed)
+% Figures are in figures/
+
+\chapter{Introduction}
+
+This report describes the final design of Laboratory Module 3: a sequence detector on the DE2 board (EP2C35F672) that reads a keypad, compares a 4-digit code with a secret sequence, and shows the messages and the typed digits on the LCD. It is built on the system of Laboratory Module 2.
+
+The minimum features of the lab guide are implemented in \texttt{part2b.vhd} and \texttt{LCD\_int.vhd}. Four improvements were added: a cursor to edit the digits, the change of the secret sequence with the keypad, a trick mode and the RS-232 communication (\texttt{serial\_com.vhd}). All the blocks are connected in \texttt{module3.vhd}.
+
+\chapter{System design}
+
+\section{Overview}
+
+Figure~\ref{fig:m3-block} shows the block diagram of the top level, \texttt{module3.vhd}. The blocks that are new or modified with respect to Module 2 are in blue.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/m3_block_diagram.pdf}
+  \caption{Block diagram of \texttt{module3}. Blue blocks are new or modified. The clock divider and the reset are not drawn.}
+  \label{fig:m3-block}
+\end{figure}
+
+\begin{itemize}
+  \item \texttt{part1} scans the keypad and gives \texttt{key} and \texttt{keycode[3..0]}.
+  \item \texttt{part2b} stores the secret sequence and the typed digits, checks them, counts the errors and selects the message to display.
+  \item \texttt{LCD\_int} writes the message on the first line of the LCD and the digits on the second line.
+  \item \texttt{serial\_com} sends the same message and digits to the PC.
+  \item \texttt{module3} connects the blocks. It also contains the trick mode, the edge detection of the pushbuttons and the handshake with the LCD.
+\end{itemize}
+
+The 50~MHz clock is divided by \texttt{clock\_div}. The keypad, \texttt{part2b} and \texttt{serial\_com} use $50\,\mathrm{MHz}/2^{11} = 24.4$~kHz, and the LCD uses $50\,\mathrm{MHz}/2^{16} = 763$~Hz. The keypad clock was first 97.7~kHz, but some keys were then read incorrectly: \texttt{*} was sometimes read as \texttt{1}, which is in the same column, probably because the keypad lines did not have enough time to settle. The clock was therefore slowed down.
+
+\section{Secret sequence}
+
+In Module 2 the secret sequence was a constant. It is now stored in a 16-bit register, \texttt{code\_reg}, with 4 bits per digit. Switches \texttt{SW15..SW12} give the first digit and \texttt{SW3..SW0} the last one.
+
+The register is loaded from the switches after a reset, and each time a switch moves:
+
+\begin{verbatim}
+sw_d <= sw;
+if init = '1' or sw /= sw_d then
+  code_reg <= sw; init <= '0';
+elsif seqdet = cfgok then
+  code_reg <= newc1;
+end if;
+\end{verbatim}
+
+A switch movement is detected by comparing the switches with their value one clock period before (\texttt{sw\_d}). The switches are not copied continuously, because a sequence changed with the keypad would then be overwritten at the next clock edge. As a result, the last action decides: either a switch or the keypad.
+
+\section{Digit buffer}
+
+The typed digits are stored in \texttt{part2b}, in a 16-bit buffer \texttt{buf} made of four 4-bit positions. The value \texttt{F} means that a position is empty. Each decimal key is written at the position given by \texttt{cur}, which then moves one position to the right. The control keys are never written in the buffer, so they are never displayed.
+
+The \texttt{*} key fills the buffer with \texttt{F}, which clears the second line of the LCD. The signal \texttt{full} is \texttt{1} when the four positions contain a digit. A sequence can only be validated in that case.
+
+\section{Sequence detector}
+
+Figure~\ref{fig:m3-seqdet} shows the state diagram of \texttt{seqdet}. In Module 2 each digit was checked when it was typed, with eight states (\texttt{now1ok} to \texttt{now4ko}). These states are replaced by a single state, \texttt{entry}: the whole buffer is compared with \texttt{code\_reg} when \texttt{\#} is pressed. This is necessary to let the user correct a digit before the evaluation.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{figures/m3_seqdet.pdf}
+  \caption{State diagram of \texttt{seqdet}. Blue states are new in Module 3. \texttt{code} stands for \texttt{code\_reg}.}
+  \label{fig:m3-seqdet}
+\end{figure}
+
+The error counter \texttt{errcnt} keeps its four states, \texttt{err0} to \texttt{err3}. A wrong sequence moves it to the next state and a right sequence returns it to \texttt{err0}. In \texttt{err3} the system is locked until the reset. Only the detection of the error changes, since it is now done on the whole buffer.
+
+\section{LCD interface}
+
+\texttt{LCD\_int} already wrote a message on the first line when \texttt{run} fell. A second request, \texttt{run2}, was added to write the digits on the second line. The state diagram is shown in Figure~\ref{fig:m3-lcd}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{figures/m3_lcd_fsm.pdf}
+  \caption{Simplified state diagram of \texttt{LCD\_int}. Each circle groups the states of one operation. Blue states are new in Module 3.}
+  \label{fig:m3-lcd}
+\end{figure}
+
+When \texttt{run2} falls:
+\begin{enumerate}
+  \item \texttt{addr1} and \texttt{addr2} set the DDRAM address to \texttt{0x40}, the beginning of the second line;
+  \item the four digits are written with the existing \texttt{char} and \texttt{read} states. The ASCII code is \texttt{0x30} plus the digit, or a space if the position is empty;
+  \item \texttt{addr3} and \texttt{addr4} set the address to \texttt{0x40} plus the cursor position, so that the blinking cursor of the LCD is placed on the right digit.
+\end{enumerate}
+
+The LCD clock is much slower than the system clock, so a one-clock pulse could be missed. The top level therefore uses a handshake: \texttt{run} or \texttt{run2} stays at \texttt{0} until \texttt{LCD\_int} answers with \texttt{busy = 1}. The top level also stores the message, digits and cursor already shown, and sends a request only when one of them changes. A message has priority over the digits. Since a message starts by clearing the LCD, the second line is always written again after it.
+
+\chapter{Improvements}
+
+\section{Cursor}
+
+Two pushbuttons move the cursor to the left and to the right during the entry of a sequence. The pushbuttons are active low. The top level detects their falling edge and generates a pulse of one clock period (\texttt{mvl} or \texttt{mvr}), so each press moves the cursor by one position only.
+
+The next decimal key overwrites the digit under the cursor. The sequence can therefore be corrected before it is validated with \texttt{\#}.
+
+\section{Change of the secret sequence}
+
+The command follows the example of the lab guide:
+
+\begin{center}
+\texttt{*} \ old code \ \texttt{B} \ new code \ \texttt{\#} \ new code \ \texttt{\#}
+\end{center}
+
+Key \texttt{B} is used as \texttt{ENTER}. Four states were added to \texttt{seqdet}:
+\begin{itemize}
+  \item \texttt{cfg1}: the new code is typed. It is stored in \texttt{newc1} when \texttt{\#} is pressed;
+  \item \texttt{cfg2}: the new code is typed again and compared with \texttt{newc1};
+  \item \texttt{cfgok}: both codes are equal, and \texttt{code\_reg} is loaded with the new code;
+  \item \texttt{cfgfail}: the codes are different, and the secret sequence does not change.
+\end{itemize}
+
+A wrong old code counts as an error, so this command cannot be used to guess the sequence without limit. The \texttt{*} key cancels the change.
+
+\section{Tricking}
+
+Key \texttt{A} switches the trick mode on and off. In this mode the second line of the LCD shows the secret sequence in use instead of the typed digits:
+
+\begin{verbatim}
+key_eff    <= key_s and not trick;
+lcd_digits <= cur_code_s when trick = '1' else num;
+\end{verbatim}
+
+The other keys are ignored while the trick mode is on, so the sequence being typed is not modified.
+
+\chapter{Results on the DE2 board}
+
+In all the photographs the switches are set to \texttt{0010 0010 0010 0010}, that is, the sequence 2222. The LCD shows the message on the first line and the digits on the second one. The seven-segment displays show the content of the digit buffer, so they can be compared with the LCD.
+
+\section{Sequence detection}
+
+Figure~\ref{fig:m3-start} shows the start of a sequence. After the reset, \texttt{seqdet} is in \texttt{waiting} and the LCD shows \textit{Press * to start}. When \texttt{*} is pressed, the detector goes through \texttt{start} to \texttt{entry} and the message changes to \textit{Enter PIN Code}. The buffer contains \texttt{FFFF}: the second line is empty, the seven-segment displays are off and the cursor is on the first position.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6803_start.jpg}\\
+    (a) After the reset
+  \end{minipage}\quad
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6804_enter_pin.jpg}\\
+    (b) After \texttt{*}
+  \end{minipage}
+  \caption{Start of a sequence.}
+  \label{fig:m3-start}
+\end{figure}
+
+Figure~\ref{fig:m3-check} shows both results of the evaluation, after four digits and \texttt{\#}. In (a), the code 2222 is equal to the sequence set with the switches: the message is \textit{Right Code!} and all the green LEDs turn on. In (b), the code 0707 is different: the message is \textit{Wrong Code!} and the red LEDs 12 to 17 turn on. This group of six LEDs corresponds to \texttt{bad1}, so the error counter is in \texttt{err1}.
+
+In both cases the digits on the LCD are the same as on the seven-segment displays, and \texttt{\#} is not displayed. The digits also stay visible after the evaluation, because the buffer is only cleared by the next \texttt{*}. This confirms that the second line is written again after the new message, which starts by clearing the LCD.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[b]{0.46\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6808_right_code.jpg}\\
+    (a) Right code
+  \end{minipage}\quad
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6807_wrong_code.jpg}\\
+    (b) Wrong code
+  \end{minipage}
+  \caption{Evaluation of a sequence.}
+  \label{fig:m3-check}
+\end{figure}
+
+\section{Cursor}
+
+In Figure~\ref{fig:m3-cursor} the sequence 4545 has been typed. In (a), the cursor is on the fourth digit: after the last digit it stays there, since there is no fifth position. In (b), it has been moved two positions to the left and is on the second digit.
+
+The digits are the same in both photographs, so moving the cursor does not modify the buffer. The message is still \textit{Enter PIN Code} although four digits are typed: the sequence is not evaluated until \texttt{\#} is pressed, which leaves time to correct it. The next decimal key would replace the second digit.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[b]{0.44\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6815_cursor_before.jpg}\\
+    (a) Cursor on the fourth digit
+  \end{minipage}\quad
+  \begin{minipage}[b]{0.44\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6816_cursor_moved.jpg}\\
+    (b) Cursor on the second digit
+  \end{minipage}
+  \caption{Cursor moved with the pushbuttons.}
+  \label{fig:m3-cursor}
+\end{figure}
+
+\section{Change of the secret sequence}
+
+Figure~\ref{fig:m3-change} shows the change of the sequence from 2222 to 1234:
+\begin{itemize}
+  \item in (a), the old code 2222 has been validated with \texttt{B}. The detector is in \texttt{cfg1} and the buffer has been cleared to receive the new code;
+  \item in (b), the new code has been validated with \texttt{\#} and typed a second time. The detector is in \texttt{cfg2} and waits for the last \texttt{\#};
+  \item in (c), both entries are equal. The register is loaded and the message \textit{Code changed!} stays on the LCD until the next \texttt{*};
+  \item in (d), the code 1234 is typed as a normal sequence and accepted.
+\end{itemize}
+
+Photograph (d) is the most important one: 1234 is accepted while the switches are still set to 2222. The register therefore keeps the sequence entered with the keypad, and the switches do not overwrite it as long as they are not moved.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6809_new_code.jpg}\\
+    (a) Old code accepted with \texttt{B}
+  \end{minipage}\quad
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6810_confirm_code.jpg}\\
+    (b) Confirmation
+  \end{minipage}\\[6pt]
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6811_code_changed.jpg}\\
+    (c) Sequence changed
+  \end{minipage}\quad
+  \begin{minipage}[b]{0.46\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6812_right_new_code.jpg}\\
+    (d) New sequence accepted
+  \end{minipage}
+  \caption{Change of the secret sequence from 2222 to 1234.}
+  \label{fig:m3-change}
+\end{figure}
+
+Figure~\ref{fig:m3-differ} shows the opposite case. The new code is 4545, but the confirmation is different. The message is \textit{Codes differ!} and \texttt{code\_reg} is not loaded, so the previous sequence remains valid. The red LEDs stay off, because a wrong confirmation is not counted as an error.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6813_new_code_typed.jpg}\\
+    (a) New code 4545
+  \end{minipage}\quad
+  \begin{minipage}[b]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{figures/IMG_6814_codes_differ.jpg}\\
+    (b) Different confirmation
+  \end{minipage}
+  \caption{Change rejected.}
+  \label{fig:m3-differ}
+\end{figure}
+
+\section{Tricking}
+
+In Figure~\ref{fig:m3-trick} the trick mode has been switched on with \texttt{A} after \texttt{*}. The second line shows 2222, the sequence set with the switches. The seven-segment displays are off, which proves that these digits have not been typed: the buffer is still empty, and only the digits sent to the LCD have changed.
+
+The displayed value comes from \texttt{code\_reg} and not directly from the switches. After a change with the keypad, the trick mode therefore shows the new sequence.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.34\textwidth]{figures/IMG_6806_trick.jpg}
+  \caption{Secret sequence shown in the trick mode.}
+  \label{fig:m3-trick}
+\end{figure}
