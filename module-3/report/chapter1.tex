@@ -410,22 +410,9 @@ The displayed value comes from \texttt{code\_reg} and not directly from the swit
 
 We connect the board's RS-232 port to the PC via a USB-to-serial adapter. With the Arduino IDE serial monitor set to 1200 baud (cf. part~\ref{sec:m3-bitrate}), we are able to correctly see the messages and the digits visible on the LCD, in the serial console (Figure~\ref{fig:m3-serial}).
 
-% TODO: when the images are ready, put them in figures/, then in (a) and (b)
-% delete the \fbox line and uncomment the \includegraphics line.
 \begin{figure}[H]
   \centering
-  \begin{minipage}[b]{0.46\textwidth}
-    \centering
-    \fbox{\rule{0pt}{3.3cm}\hspace{0.9\textwidth}}\\
-    %\includegraphics[width=\textwidth]{figures/serial_lcd.jpg}\\
-    (a) LCD
-  \end{minipage}\quad
-  \begin{minipage}[b]{0.46\textwidth}
-    \centering
-    \fbox{\rule{0pt}{3.3cm}\hspace{0.9\textwidth}}\\
-    %\includegraphics[width=\textwidth]{figures/serial_monitor.png}\\
-    (b) Serial monitor of the Arduino IDE
-  \end{minipage}
-  \caption{Same message and digits on the LCD and on the PC.}
+  \includegraphics[width=\textwidth]{figures/serial_monitor.jpg}
+  \caption{Messages and digits received in the serial monitor of the Arduino IDE.}
   \label{fig:m3-serial}
 \end{figure}

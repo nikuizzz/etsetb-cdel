@@ -16,7 +16,7 @@ It contains the whole lab: the minimum features and all the improvements. The bi
 
 ## Improvements
 - Cursor (lab mate): KEY(1) = left, KEY(2) = right; the digits are kept in a buffer in `part2b` and checked on `#`.
-  `LCD_int` port `cursor` (0..3); after the 4 digits, states `cur1/cur2` put the blinking cursor at 0x40 + cursor.
+  `LCD_int` port `cursor` (0..3); after the 4 digits, states `addr3/addr4` put the blinking cursor at 0x40 + cursor.
 - Code change (lab mate): `* old_code B new_code # new_code #` (B = ENTER). Messages 6..9 in `part2b` and `LCD_int`.
 - Trick mode (lab mate): key A toggles it; line 2 then shows the secret code.
 - RS-232 `serial_com.vhd` (us): sends the same message and digits as the LCD (`message => msg`, `digits => lcd_digits`). Each time message or digits change it sends one line: 16 characters of the message, a space, the 4 digits (space = empty), CR, LF.
@@ -24,7 +24,7 @@ It contains the whole lab: the minimum features and all the improvements. The bi
   - Format 8N1 (1 start bit, 8 data bits LSB first, 1 stop bit, no parity), clock `sclk` (same clock as `part2b`, no synchroniser needed).
   - Bit rate = sclk / BIT_PERIOD. With sclk = q(10) = 50 MHz / 2^11 = 24.4 kHz and `BIT_PERIOD => 20`: 1221 bit/s (target 1200, error 1.7 %). **If sclk changes, change the generic `BIT_PERIOD` in the top level (= sclk / 1200).**
   - The table `MESSAGES` in `serial_com.vhd` must have the same texts as `LCD_int`: 1 Press * to start, 2 Enter PIN Code, 3 Right Code!, 4 Wrong Code!, 5 System Locked, 6 Enter new code, 7 Confirm new code, 8 Code changed!, 9 Codes differ!.
-- `LCD_int.vhd`: the lab mate's version was not on Git, so it was completed by us (port `cursor`, `message` range 0 to 9, texts of messages 6..9, states `cur1/cur2`).
+- `LCD_int.vhd`: the lab mate's version was not on Git, so it was completed by us (port `cursor`, `message` range 0 to 9, texts of messages 6..9, states `addr3/addr4`).
 
 ## Tests
 - Quartus functional simulation of `serial_com` alone.

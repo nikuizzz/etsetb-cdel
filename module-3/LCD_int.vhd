@@ -20,7 +20,7 @@ architecture behaviour of LCD_int is
    type lcd_machine is ( delay, set1, set2, onoff1, onoff2, mode1, mode2,
 						waiting, clear1, clear2, char1, char2, read1, read2,
 						addr1, addr2,                               -- MODULE 3: new states, "set DDRAM address" command (go to line 2)
-						cur1, cur2 );                               -- MODULE 3 (cursor): new states, "set DDRAM address" command (put the cursor on its digit)
+						addr3, addr4 );                               -- MODULE 3 (cursor): new states, "set DDRAM address" command (put the cursor on its digit)
    signal lcd_st 	: lcd_machine;
    signal lcdctrl 	: std_logic_vector(2 downto 0);
    signal data		: std_logic_vector(7 downto 0);
@@ -102,7 +102,7 @@ go2 <= run2 & run2_d;                                -- MODULE 3: falling edge d
         when read1  => if DB_LCD(7)='1' then
 							lcd_st <= read2;
 						elsif line2 = '1' and counter = 3 then                 -- MODULE 3 (cursor): 4 digits written (was: or-ed with counter = 16)
-							lcd_st <= cur1;                                     -- MODULE 3 (cursor): then put the cursor on its digit (was: waiting)
+							lcd_st <= addr3;                                     -- MODULE 3 (cursor): then put the cursor on its digit (was: waiting)
 							counter <= 0;
 						elsif counter = 16 then                                -- end of a message
 							lcd_st <= waiting;
@@ -115,7 +115,7 @@ go2 <= run2 & run2_d;                                -- MODULE 3: falling edge d
         when read2  => if DB_LCD(7)='1' then
 							lcd_st <= read1;
 						elsif line2 = '1' and counter = 3 then                 -- MODULE 3 (cursor): 4 digits written (was: or-ed with counter = 16)
-							lcd_st <= cur1;                                     -- MODULE 3 (cursor): then put the cursor on its digit (was: waiting)
+							lcd_st <= addr3;                                     -- MODULE 3 (cursor): then put the cursor on its digit (was: waiting)
 							counter <= 0;
 						elsif counter = 16 then                                -- end of a message
 							lcd_st <= waiting;
@@ -126,8 +126,8 @@ go2 <= run2 & run2_d;                                -- MODULE 3: falling edge d
 							add <= add+1;
 							end if;
 	    -------- Cursor on line 2 ---------------                             -- MODULE 3 (cursor): new block
-        when cur1   => lcd_st <= cur2;                                       -- MODULE 3 (cursor): set DDRAM address 0x40 + cursor, first half
-        when cur2   => lcd_st <= waiting;                                    -- MODULE 3 (cursor): second half, the blinking cursor is now on its digit
+        when addr3   => lcd_st <= addr4;                                       -- MODULE 3 (cursor): set DDRAM address 0x40 + cursor, first half
+        when addr4   => lcd_st <= waiting;                                    -- MODULE 3 (cursor): second half, the blinking cursor is now on its digit
      end case;
     end if;
   end process LCD_FSM;
@@ -143,8 +143,8 @@ LEN  <= lcdctrl(0);
 LON  <= '1';
 
 with lcd_st select
-	lcdctrl <= "001" when set1|onoff1|mode1|clear1|addr1|cur1,      -- MODULE 3: addr1 and cur1 are commands, like clear1
-			"000" when set2|onoff2|mode2|clear2|addr2|cur2,         -- MODULE 3: addr2 and cur2 are commands, like clear2
+	lcdctrl <= "001" when set1|onoff1|mode1|clear1|addr1|addr3,      -- MODULE 3: addr1 and addr3 are commands, like clear1
+			"000" when set2|onoff2|mode2|clear2|addr2|addr4,         -- MODULE 3: addr2 and addr4 are commands, like clear2
 			"101" when char1,
 			"100" when char2,
 			"010" when read1,
@@ -160,7 +160,7 @@ with lcd_st select
 		"00000001" when clear1|clear2,
 		"00000110" when mode1|mode2,
 		"11000000" when addr1|addr2,                                 -- MODULE 3: set DDRAM address 0x40 = beginning of line 2
-		curaddr    when cur1|cur2,                                   -- MODULE 3 (cursor): set DDRAM address 0x40 + cursor
+		curaddr    when addr3|addr4,                                   -- MODULE 3 (cursor): set DDRAM address 0x40 + cursor
 		"00000010" when others;
 
 -- MODULE 3 (cursor): "set DDRAM address" command = 1 + 7-bit address; line 2 starts at 0x40, so 0xC0 + cursor
