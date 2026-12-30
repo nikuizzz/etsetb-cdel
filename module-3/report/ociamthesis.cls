@@ -132,8 +132,6 @@
 \vspace*{1ex}
     { Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona \par}
     
-\vspace*{1ex}
-    {Supervisor: \\Pons Nin Joan \par}
 
         
 \vspace*{25mm}
